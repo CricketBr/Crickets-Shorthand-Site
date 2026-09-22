@@ -1514,6 +1514,11 @@ Tricky! `b` = able, `ab` = ab
 
 This is only in Revised, and I don't like it. (It's also the opposite of Gregg, where longer words usually get longer abbreviations.) (Cricket)
 
+I think it's actually using the BL ("reverse B") char — so "able, ble AB, BL". Thus table is shown written TBL and tab TAB. (George)
+
+(My Orthic is so rusty that I'm going to note your comment, but not think it through. Cricket)
+
+
 #### -ACITY `ac`
 ![shorthand image](assets/revised-split/acity-r19.jpg){: .rev}\
 Revised: capacity, pertinacity, veracity,

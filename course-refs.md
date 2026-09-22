@@ -187,6 +187,7 @@ also speeds after 1 yr and summary of Iannizzi
 Sevier, Russel Leon. *A comparison of student dictation speed in first year shorthand when taught by the micromolar approach and the early new-matter approach.* , MS Thesis\
 Montana State University - Bozeman, College of Professional Schools, 1972\
 <https://scholarworks.montana.edu/items/e0909689-9d75-4d81-a384-fae8579a08a3>
+<https://scholarworks.montana.edu/handle/1/11418>
 
 Shelton, Thomas. *Tachyography or Short Writing: The Most Easie Exact and Speedie. First Composed by Thomas Shelton and now by him Newly Corrected & Enlarged*.\
 London, 1710.\
