@@ -1778,7 +1778,7 @@ A mix of levels, starting with FW and adding Abbreviations.
 ![Preface to the Orthic New Testament](assets/new-test-preface.png)
 
 
-It could doubtless be considered "ultra vires" to write a preface to an edition of any portion\
+It would doubtless be considered "ultra vires" to write a preface to an edition of any portion\
 of the Bible: but I think it is excusable to write a few words in sending out the first portion of Scripture\
 written in the Cambridge system of shorthand, commonly called "Orthic." It was borne in upon me\
 by many members of our Society that were a text book written for the use of students of the system, great

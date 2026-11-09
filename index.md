@@ -23,6 +23,8 @@ Comments and corrections are more than welcome.
 
 A series of steps for learning shorthand, especially if you don't have a teacher to guide you.
 
+Currently in the middle of a very large rewrite.
+
 ### [Course Extras](cr-shorthand-course-extras.md)
 
 Mostly long quotes and details from other books that are useful but also distracting.
@@ -31,13 +33,13 @@ Mostly long quotes and details from other books that are useful but also distrac
 
 Because the first one, with all the reasons and references, is too long.
 
-### [Tips - Deprecated](cr-shorthand-tips.md)
+### [Tips](cr-shorthand-tips.md)
 
-A collection of tips I've accumulated over the years. Replaced by Cricket's Shorthand Course.
+A collection of tips I've accumulated over the years. Will eventually be replaced by Cricket's Shorthand Course.
 
 ### [Swem's Systematic Speed Course](swem-systematic-speed-course.md)
 
-Start this after you reach 80wpm for 5 minutes on unseen material. Cricket's Course has instructions for a modified version starting at 60wpm for 1 minute.
+Swem intends for students who have reached 80wpm for 5 minutes on unseen material. It can be used, with modifications, at 60wpm for 1 minute.
 
 ## Orthic Consolidated
 
@@ -102,9 +104,9 @@ You are welcome to copy and share the files exactly as presented here. All the f
 ## Site Map
 
 * Cricket’s Shorthand Course
-  * [Course](cr-shorthand-course.md)
+  * [Course](cr-shorthand-course.md) -- A work in progress
   * Course Summary – Not Started
-  * [Tips - Deprecated](cr-shorthand-tips.md)
+  * [Tips](cr-shorthand-tips.md)
 * Orthic Consolidated
   * [Reference](orth-cnsl-ref.md)
   * Study Lists – Not Started

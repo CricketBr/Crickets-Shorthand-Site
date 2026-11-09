@@ -2,7 +2,7 @@
 
 ## To Do Or Consider
 
-- check all files have licence statement and links to orig files, not just link to a page that has them.
+- check all files have license statement and links to orig files, not just link to a page that has them.
 
 - change full page image structure -- keep orig in folder named orig, and put cropped full page in -bits.
     - rename split -> bits ??
@@ -23,6 +23,8 @@
 - fix css -- make it absolute path
 
 - move Sources to sep file and include it? Or just link to it? Do I need to force people to download it if they save the page?
+
+- change from borders to source and level in caption under image
 
 
 
@@ -75,3 +77,7 @@ also early march/late apr in response to my "flip the switch" question
 
 
 add search feature!
+
+
+prev/next pages, automated
+https://jekyllrb.com/docs/collections/

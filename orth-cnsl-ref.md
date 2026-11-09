@@ -5,8 +5,7 @@ rev: 2025-07-11 154
 ---
 # Orthic Consolidated – Reference
 
-Being an Improved and Expanded Consolidation of Various Books with Clarifications, Additions, Warnings and Opinions of the Author and Others who Might Comment.<br/>
-For those who have already read the Manual or Revised, not including Reporting.
+Being an Improved and Expanded Consolidation of Various Books with Clarifications, Additions, Warnings and Opinions of the Author and Others who Might Comment. For those who have already read the Manual or Revised, not including Reporting.
 {: .subtitle}
 
 Contact information and canonical copy of this document is at [Cricket's Shorthand Site](https://cricketbr.github.io/Crickets-Shorthand-Site/) . Comments and corrections welcome!
@@ -150,7 +149,7 @@ Teaching has aged into Public Domain.
 Orthographic Cursive Shorthand (Orthic); The Cambridge System; Revised, Extended and Improved\
 Hugh L Callendar; E Clarey, 1911\
 [Scanned at orthic.shorthand.fun under Resources](https://orthic.shorthand.fun/assets/teaching/pt2/Teaching%20of%20Orthic%20Pt%202%201896%20Stevens.pdf)\
-[Scanned at National Archives of Australia](https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=3408323)\ 
+[Scanned at National Archives of Australia](https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=3408323)\
 Some of Clarey's explanations and examples are good. Some of his additions and changes are not. His penmanship style is very different, and worth experimenting with.
 Revised has aged into Public Domain.
 {: .rev}
@@ -186,20 +185,23 @@ Use the joining rules for Fully Written unless otherwise specified.
 
 Letters in brackets are compound letters or slurs.
 
-* A caret `^` signals raising, as in `^e` for “the”. This is a half-step (the height of a `c`, `s`, or `e`) up from the letter just written.
-* A dot `.` signals a disjoin or butting up of two outlines for mode 2. This should be written markedly smaller than a word space.
-* An underscore `_` signals lowering, as in `_t` for the “-ight” ending. This is a half-step down.
-* A `* `signals a dot, as in `*plex` for “complex”.
-* An uppercase letter often signals a double-sized version of that letter, as in the a`V` “adv-“ prefix. (ee is written as such, though, being treated as a vowel combo rather than a double-sized e.)
+* Caret `^` signals raising, as in `^e` for “the”. This is a half-step (the height of a `c`, `s`, or `e`) up from the letter just written.
+* Dot `.` signals a disjoin or butting up of two outlines for mode 2. This should be written markedly smaller than a word space.
+* Underscore `_` signals lowering, as in `_t` for the “-ight” ending. This is a half-step down.
+
+* *Asterisk`* `signals a dot, as in `*plex` for “complex”.
+* Uppercase letter often signals a double-sized version of that letter, as in the a`V` “adv-“ prefix. (ee is written as such, though, being treated as a vowel combo rather than a double-sized e.)
   * `B` for the “falling” vertical b
   * `D` for the double-wide td/dt/dd blend
   * `M `for the mb blend
   * `N` for the double-wide nm/mn/mm blend
   * `V` for the dv blend (a v that is as wide as a d)
   * `Y` for the -ing stroke. (See below for `G1` and `G2` to distinguish curved and straight -ing.)
-* A `:` signals a diaresis - a sharp join in vowels rather than a smooth join, as in fiasko `fi:asco`, where an i then an a is written rather than an ai join. It signals double consonants thar are both written, as in ordinary style moment m:mt
-* A double letter signals a dotted letter, as in comment comment. `ee` signals the blended vowel combo "ee".
-* `i` is strictly reserved for dotted i. When the dot is omitted, the letter is notated as e.
+* Colon `:` signals a diaresis - a sharp join in vowels rather than a smooth join, as in fiasko `fi:asco`, where `i` then `a` is written rather than an `ai` join. It signals double consonants thar are both written, as in ordinary style moment `m:mt`
+* Double letter signals a dotted letter, as in comment. 
+
+  * `ee` signals the blended vowel combo "ee".
+* `i` is strictly reserved for dotted i. When the dot is omitted, the letter is notated as `e`.
 
 I have added a few more. 
 * `G1` is straight line, `G2` is curved. "1" is straight, "2" is curved.
