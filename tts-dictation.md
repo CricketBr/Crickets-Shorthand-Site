@@ -9,11 +9,11 @@ rev: 2026-12-04 WIP
 Contact cricket@onebit.ca with suggestions or corrections.
 
 [https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/
-]
+]()
 
 x
 
-(https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/)
+[](https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/)
 
 
 ## Table of Contents
@@ -75,8 +75,9 @@ Updated 2026-12-04
 
 To get slow WPM on TTS software like JAWS, NVDA, or Balabolka that is SAPI 5 compatible, use SAPI 5 XML or SSML tags. This can be used to simulate staccato speech or avoid getting the drunk slurred speech effect, for a more natural flow.
 
-Using Find & Replace, replace every (space) with todo format the curly brackets 1\
-`\{\{Pause=M\}\}`\
+Using Find & Replace, replace every (space) with 
+todo format the curly brackets . It should be `Pause=M`, surrounded by 2 curly brackets.
+`{{Pause=M}}`\
 or\
 `<silence msec="M"/>`
 
