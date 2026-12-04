@@ -38,7 +38,7 @@ Unless you are preparing for an exam, or comparing speeds with others, it doesn'
 Most examiners share copies of previous exams. Use them! Aim to be 20wpm faster than the exam. You will write slower under stress.
 
 ### Natural Reader
-<www.naturalreaders.com/online> todo testing link format
+[](www.naturalreaders.com/online) todo testing link format 1
 
 - Freemium.
 - 50-900wpm. (Yes, 900.)
