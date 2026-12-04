@@ -69,10 +69,12 @@ To get slow WPM on TTS software like JAWS, NVDA, or Balabolka that is SAPI 5 com
 
 Using Find & Replace, replace every (space) with 
 todo format the curly brackets . It should be\
-`Pause=M`, surrounded by 2 sets of curly brackets.
+`Pause=M`, surrounded by 2 sets of curly brackets
+
 start testing 3
 ` {{Pause=M}} `\
 stop testing
+
 or\
 `<silence msec="M"/>` where M is the length of pause in milliseconds.
 
