@@ -11,7 +11,7 @@ Contact cricket@onebit.ca with suggestions or corrections.
 [https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/
 ]()
 
-x
+y
 
 [](https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/)
 
