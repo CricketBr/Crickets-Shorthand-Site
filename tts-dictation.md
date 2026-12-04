@@ -38,7 +38,7 @@ Unless you are preparing for an exam, or comparing speeds with others, it doesn'
 Most examiners share copies of previous exams. Use them! Aim to be 20wpm faster than the exam. You will write slower under stress.
 
 ### Natural Reader
-(www.naturalreaders.com/online)
+<www.naturalreaders.com/online> todo testing link format
 
 - Freemium.
 - 50-900wpm. (Yes, 900.)
@@ -56,7 +56,7 @@ Most examiners share copies of previous exams. Use them! Aim to be 20wpm faster 
 Updated 2026-12-04
 
 ### Balabolka Portable
-https://portableapps.com/apps/accessibility/balabolka-portable
+[portableapps.com/apps/accessibility/balabolka-portable](https://portableapps.com/apps/accessibility/balabolka-portable)
 
 - Free.
 - As low as 60wpm. Lower is too distorted.
@@ -67,7 +67,7 @@ https://portableapps.com/apps/accessibility/balabolka-portable
 
 To get slow WPM on TTS software like JAWS, NVDA, or Balabolka that is SAPI 5 compatible, use SAPI 5 XML or SSML tags. This can be used to simulate staccato speech or avoid getting the drunk slurred speech effect, for a more natural flow.
 
-Using Find & Replace, replace every (space) with todo\
+Using Find & Replace, replace every (space) with todo format the curly brackets 1\
 `\{\{Pause=M\}\}`\
 or\
 `<silence msec="M"/>`
@@ -156,6 +156,7 @@ https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_le
 
 - Record your own voice at a known speed. The math is easiest at 100wpm, but dictation is easier at 60wpm. Many shorthand books mark each group of 20 words,and have tables for how many seconds per group for each speed.
 - Open the file with a program such as AudaCity, VLC, or YouTube.
+- todo add links to the programs
 - Do a bit of math and adjust playback speed.
 
 `Target WPM = (Recorded WPM) x (Playback Speed in %) / 100`
