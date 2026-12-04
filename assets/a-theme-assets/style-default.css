@@ -1,5 +1,5 @@
 .cssrev::after {
-    content: " 2025-07-15, 155";
+    content: " 2026-12-04, 156";
 }
 
 :root {
@@ -430,6 +430,7 @@ blockquote {
 
 ul li {
     padding-bottom: 2.5em;
+    margin-bottom: 5em;
 }
 
 
