@@ -12,7 +12,7 @@ They all sound terrible at slow speeds, but some are better than others. Speech 
 
 Some are just interfaces to software that's often part of the browser or operating system. I've tried to show that, but sometimes it's hard to detect.
 
-## A Note on Calibration
+### A Note on Calibration
 
 Authors disagree on how to count words. Pitman uses 1 word = 1 word. Gregg uses 1.4 syllables per word. Long words with brief forms are easier than short words, but long words without brief forms are harder. A court reporter will have different brief forms than newspaper reporter. Early exercises with limited vocabulary are harder than later exercises that have common phrases.
 
@@ -22,7 +22,7 @@ Unless you are preparing for an exam, or comparing speeds with others, it doesn'
 
 Most examiners share copies of previous exams. Use them! Aim to be 20wpm faster than the exam. You will write slower under stress.
 
-## qwertysteno.com
+### qwertysteno.com
 
 - Inactive as of late 2026.
 - 40wpm and higher. 
@@ -30,7 +30,7 @@ Most examiners share copies of previous exams. Use them! Aim to be 20wpm faster 
 
 Updated 2026-12-04
 
-## www.naturalreaders.com/online
+### www.naturalreaders.com/online
 
 - Freemium.
 - 50-900wpm. (Yes, 900.)
@@ -47,7 +47,7 @@ Updated 2026-12-04
 
 Updated 2026-12-04
 
-## Record Your Own and use AudaCity or YouTube to adjust Speed
+### Record Your Own and use AudaCity or YouTube to adjust Speed
 
 Record your own voice.
 
@@ -55,7 +55,7 @@ details needed
 
 
 
-## comparison list
+### Comparison Checklist
 
 
 I plan to include:

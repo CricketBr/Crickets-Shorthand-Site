@@ -428,7 +428,9 @@ blockquote {
     font-size: 80%;
 }
 
-.ul 
+ul li {
+    padding-bottom: 125%;
+}
 
 
 /* Reminders
