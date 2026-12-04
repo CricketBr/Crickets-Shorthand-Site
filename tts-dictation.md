@@ -38,7 +38,7 @@ Unless you are preparing for an exam, or comparing speeds with others, it doesn'
 Most examiners share copies of previous exams. Use them! Aim to be 20wpm faster than the exam. You will write slower under stress.
 
 ### Natural Reader
-www.naturalreaders.com/online
+(www.naturalreaders.com/online)
 
 - Freemium.
 - 50-900wpm. (Yes, 900.)
@@ -67,9 +67,9 @@ https://portableapps.com/apps/accessibility/balabolka-portable
 
 To get slow WPM on TTS software like JAWS, NVDA, or Balabolka that is SAPI 5 compatible, use SAPI 5 XML or SSML tags. This can be used to simulate staccato speech or avoid getting the drunk slurred speech effect, for a more natural flow.
 
-Using Find & Replace, replace every (space) with todo
-`{{Pause=M}}`
-or
+Using Find & Replace, replace every (space) with todo\
+`\{\{Pause=M\}\}`\
+or\
 `<silence msec="M"/>`
 
 where M is the length of pause in milliseconds.
