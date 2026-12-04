@@ -1,7 +1,7 @@
 ---
 layout: default
-title: TTS Dictation
-rev: 2026-12-04 WIP
+title: CSW Dictation Programs
+rev: 2026-12-04, WIP, formal tracking not started
 ---
 
 # Dictation Software List
@@ -9,11 +9,14 @@ rev: 2026-12-04 WIP
 Contact cricket@onebit.ca with suggestions or corrections.
 
 ## Table of Contents
-{: .no_toc}
 
-* toc
-{:toc}
 
+<--
+    {: .no_toc}
+
+    * toc
+    {:toc}
+-->
 ### General Notes
 
 They all sound terrible at slow speeds, but some are better than others. Speech can be slowed by extending each sound, or by adding or increasing gaps. When we speak, we rarely leave gaps between words, and sounds are influenced by the sounds on either sides. Computers don't do that easily. Some words are hard to understand at slow speeds -- but if you're writing that slowly, you will be repeating the same passage several times.
@@ -68,10 +71,11 @@ Updated 2026-12-04
 To get slow WPM on TTS software like JAWS, NVDA, or Balabolka that is SAPI 5 compatible, use SAPI 5 XML or SSML tags. This can be used to simulate staccato speech or avoid getting the drunk slurred speech effect, for a more natural flow.
 
 Using Find & Replace, replace every (space) with 
-todo format the curly brackets . It should be\
-`Pause=M`, surrounded by 2 sets of curly brackets
+todo format the curly brackets .
 
-start testing 4
+First method is `Pause=M`, surrounded by 2 sets of curly brackets, but the website formatting isn't working.
+
+start testing 5\
 ` {{Pause=M}} `\
 stop testing
 
@@ -164,7 +168,7 @@ todo: Summarize features
 
 
 
-### Record Your Own and Use Software adjust Speed
+### Record Your Own and Use Software To Adjust Speed
 
 - Record your own voice at a known speed. The math is easiest at 100wpm, but dictation is easier at 60wpm. Many shorthand books mark each group of 20 words,and have tables for how many seconds per group for each speed.
 - Open the file with a program such as [Audacity](https://www.audacityteam.org/), [VLC - website](https://www.videolan.org/vlc/download-windows.html), [VLC - Windows store](https://apps.microsoft.com/detail/xpdm1zw6815mqm), or [YouTube](youtube.com).
@@ -173,7 +177,7 @@ todo: Summarize features
 
 `Target WPM = (Recorded WPM) x (Playback Speed in %) / 100`
 
-### qwertysteno
+### Qwertysteno
 
 [qwertysteno.com]()
 
