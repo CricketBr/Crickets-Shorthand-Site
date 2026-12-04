@@ -10,10 +10,7 @@ Finally! All in one place and with human-readable URLs.
 
 Still a work in progress. Plans will probably change.
 
-Comments and corrections are more than welcome.
-
-
-
+Comments and corrections are more than welcome. See contact info below.
 
 
 
@@ -36,6 +33,10 @@ Because the first one, with all the reasons and references, is too long.
 ### [Tips](cr-shorthand-tips.md)
 
 A collection of tips I've accumulated over the years. Will eventually be replaced by Cricket's Shorthand Course.
+
+### [Dictation Software List](tts-dictation.md)
+
+A list of dictation software suitable for practicing shorthand (or not suitable, with reasons).
 
 ### [Swem's Systematic Speed Course](swem-systematic-speed-course.md)
 
@@ -107,6 +108,7 @@ You are welcome to copy and share the files exactly as presented here. All the f
   * [Course](cr-shorthand-course.md) -- A work in progress
   * Course Summary – Not Started
   * [Tips](cr-shorthand-tips.md)
+  * 
 * Orthic Consolidated
   * [Reference](orth-cnsl-ref.md)
   * Study Lists – Not Started
