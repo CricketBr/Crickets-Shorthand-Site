@@ -105,8 +105,12 @@ It will take considerable effort beyond that.
 
 And this is based on regular, paced practice, twenty minutes each day.
 
-20x30x6 = 60
+20min x 30days x 6months = 60 hrs
 
+
+https://www.reddit.com/r/shorthand/comments/ztj6nd/i_learnt_teeline_at_80_wpm_in_2_months/
+
+3hrs x 60 days = 80 hrs
 
 https://www.reddit.com/r/shorthand/comments/1e1i1y0/for_those_of_you_that_studied_shorthand_in_an/
 Pratt -- 6 months of speedbuilding, after 4 months of theory, dictation only twice per passage

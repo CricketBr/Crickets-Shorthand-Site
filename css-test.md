@@ -240,10 +240,12 @@ There should be whitespace between paragraphs. We recommend including a README, 
 
 ### Here is an unordered list:
 
-*   Item foo
+*   Item foo 
   *   Item bar
     *   Item baz
 *   Item zip
+* long long paragraph long long paragraph long long paragraph long long paragraph long long paragraph long long paragraph long long paragraph long long paragraph long long paragraph long long paragraph 
+* long long paragraph long long paragraph long long paragraph long long paragraph long long paragraph long long paragraph long long paragraph long long paragraph long long paragraph long long paragraph long long paragraph long long paragraph 
 
 ### And an ordered list:
 

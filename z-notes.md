@@ -28,6 +28,7 @@
 
 
 
+
 ## Reminders of Decisions and Tips
 
 Site pdf to go , to extract original scans from pdf
