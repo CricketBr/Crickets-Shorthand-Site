@@ -8,14 +8,6 @@ rev: 2026-12-04 WIP
 
 Contact cricket@onebit.ca with suggestions or corrections.
 
-[https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/
-]()
-
-y
-
-[](https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/)
-
-
 ## Table of Contents
 {: .no_toc}
 
@@ -46,7 +38,7 @@ Unless you are preparing for an exam, or comparing speeds with others, it doesn'
 Most examiners share copies of previous exams. Use them! Aim to be 20wpm faster than the exam. You will write slower under stress.
 
 ### Natural Reader
-[www.naturalreaders.com/online](www.naturalreaders.com/online) todo testing link format 1
+[www.naturalreaders.com/online]()
 
 - Freemium.
 - 50-900wpm. (Yes, 900.)
@@ -64,7 +56,7 @@ Most examiners share copies of previous exams. Use them! Aim to be 20wpm faster 
 Updated 2026-12-04
 
 ### Balabolka Portable
-[portableapps.com/apps/accessibility/balabolka-portable](https://portableapps.com/apps/accessibility/balabolka-portable)
+[portableapps.com/apps/accessibility/balabolka-portable]()
 
 - Free.
 - As low as 60wpm. Lower is too distorted.
@@ -76,12 +68,18 @@ Updated 2026-12-04
 To get slow WPM on TTS software like JAWS, NVDA, or Balabolka that is SAPI 5 compatible, use SAPI 5 XML or SSML tags. This can be used to simulate staccato speech or avoid getting the drunk slurred speech effect, for a more natural flow.
 
 Using Find & Replace, replace every (space) with 
-todo format the curly brackets . It should be `Pause=M`, surrounded by 2 curly brackets.
-`{{Pause=M}}`\
+todo format the curly brackets . It should be\
+`Pause=M`, surrounded by 2 sets of curly brackets.
+start testing
+` {{Pause=M}} `\
+stop testing
 or\
-`<silence msec="M"/>`
+`<silence msec="M"/>` where M is the length of pause in milliseconds.
 
-where M is the length of pause in milliseconds.
+
+
+
+
 
 Check whatever works in your current TTS program/engine - some programs or TTS engines only support one and not the other.
 
@@ -91,13 +89,13 @@ Run the text text prepared like this, and adjust the pauses by find & replacing 
 If you want to have more control, you can instead replace (two spaces) with the Pause tag surrounded by spaces, and leave only one space between words you want to keep together. (Or use hyphens, they might work too depending on your TTS engine.)
 
 The SAPI 5 specification has many other different tags for other situations - like placing emphasis on a word, spelling out an abbreviation, changing pronunciation, altering volume and pitch, switching to a different voice to simulate conversations, and more. You can check it out over here:
-[https://learn.microsoft.com/en-us/previous-versions/windows/desktop/ms717077(v=vs.85)](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/ms717077(v=vs.85))
+[https://learn.microsoft.com/en-us/previous-versions/windows/desktop/ms717077(v=vs.85)]()
 
 #### From Another Discord User
-I found a solution in the program Balabolka: I put periods after each word and adjusted the number of pauses between sentences and  played it at normal speed. This slows it down and doesn’t have dragged out words.
+I found a solution in the program Balabolka: I put periods after each word and adjusted the number of pauses between sentences and played it at normal speed. This slows it down and doesn’t have dragged out words.
 
 ### Dictation Flow
-[www.dictationflow.com](www.dictationflow.com)
+[www.dictationflow.com]()
 
 - Free. Browser-based.
 - 15-150wpm.
@@ -111,9 +109,9 @@ advice for speed ranges
 
 
 ### The Read Time
-[https://chromewebstore.google.com/detail/hieogbibhnhplofpndgbfficihlgahfa?utm_source=item-share-cb](https://chromewebstore.google.com/detail/hieogbibhnhplofpndgbfficihlgahfa?utm_source=item-share-cb)
+[https://chromewebstore.google.com/detail/hieogbibhnhplofpndgbfficihlgahfa?utm_source=item-share-cb]()
 
-[https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/](https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/)
+[https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/]()
 
 
 - Free Chrome extension. 
@@ -123,16 +121,18 @@ advice for speed ranges
 
 ### SpeechNote
 
-https://flathub.org/de/apps/net.mkiol.SpeechNote
+[https://flathub.org/de/apps/net.mkiol.SpeechNote]()
 
-https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/
+[https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/]()
 
 - Free.
 - Linux.
 - Calibration is by silence between words, not wpm.
 - Reddit conversation has advice on making it sound good at lower speeds.
 
-### kilianjn.github.io/stenotation
+### Stenotation
+
+[kilianjn.github.io/stenotation]()
 
 - Free.
 - 10-200wpm.
@@ -142,36 +142,38 @@ https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_le
 - Can download mp3.
 - Can select text on screen and read just that bit.
 
-Updated 2026-12-04. Last dev comment on Reddit Nov 2026. https://www.reddit.com/r/shorthand/comments/1y345b2/shorthand_dictation_program/
+Updated 2026-12-04.
 
-
-
-
-### https://chromewebstore.google.com/detail/the-read-time-speed-readi/hieogbibhnhplofpndgbfficihlgahfa
+### The Read Time
+[https://chromewebstore.google.com/detail/the-read-time-speed-readi/hieogbibhnhplofpndgbfficihlgahfa]()
 
 todo: Summarize features
 
-https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/
+[https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/]()
 
 
-### https://flathub.org/de/apps/net.mkiol.SpeechNote
+### SpeechNote
+
+[https://flathub.org/de/apps/net.mkiol.SpeechNote]()
 
 todo: Summarize features
 
-https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/
+[https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/]()
 
 
 
 ### Record Your Own and Use Software adjust Speed
 
 - Record your own voice at a known speed. The math is easiest at 100wpm, but dictation is easier at 60wpm. Many shorthand books mark each group of 20 words,and have tables for how many seconds per group for each speed.
-- Open the file with a program such as AudaCity, VLC, or YouTube.
+- Open the file with a program such as [Audacity](https://www.audacityteam.org/), [VLC - website](https://www.videolan.org/vlc/download-windows.html), [VLC - Windows store](https://apps.microsoft.com/detail/xpdm1zw6815mqm), or [YouTube](youtube.com).
 - todo add links to the programs
 - Do a bit of math and adjust playback speed.
 
 `Target WPM = (Recorded WPM) x (Playback Speed in %) / 100`
 
-### qwertysteno.com
+### qwertysteno
+
+[qwertysteno.com]()
 
 - Inactive as of late 2026.
 - 40wpm and higher. 
