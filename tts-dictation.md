@@ -67,7 +67,7 @@ https://portableapps.com/apps/accessibility/balabolka-portable
 
 To get slow WPM on TTS software like JAWS, NVDA, or Balabolka that is SAPI 5 compatible, use SAPI 5 XML or SSML tags. This can be used to simulate staccato speech or avoid getting the drunk slurred speech effect, for a more natural flow.
 
-Using Find & Replace, replace every   (space) with
+Using Find & Replace, replace every (space) with todo
 `{{Pause=M}}`
 or
 `<silence msec="M"/>`
