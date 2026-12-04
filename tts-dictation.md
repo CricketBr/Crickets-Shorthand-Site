@@ -8,6 +8,14 @@ rev: 2026-12-04 WIP
 
 Contact cricket@onebit.ca with suggestions or corrections.
 
+## Table of Contents
+{: .no_toc}
+
+* toc
+{:toc}
+
+### General Notes
+
 They all sound terrible at slow speeds, but some are better than others. Speech can be slowed by extending each sound, or by adding or increasing gaps. When we speak, we rarely leave gaps between words, and sounds are influenced by the sounds on either sides. Computers don't do that easily. Some words are hard to understand at slow speeds -- but if you're writing that slowly, you will be repeating the same passage several times.
 
 All screen readers sound decent between 100 and 200wpm, which is what most non-shorthand listeners expect.
