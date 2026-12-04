@@ -8,6 +8,14 @@ rev: 2026-12-04 WIP
 
 Contact cricket@onebit.ca with suggestions or corrections.
 
+[https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/
+]
+
+x
+
+(https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/)
+
+
 ## Table of Contents
 {: .no_toc}
 
@@ -38,7 +46,7 @@ Unless you are preparing for an exam, or comparing speeds with others, it doesn'
 Most examiners share copies of previous exams. Use them! Aim to be 20wpm faster than the exam. You will write slower under stress.
 
 ### Natural Reader
-[](www.naturalreaders.com/online) todo testing link format 1
+[www.naturalreaders.com/online](www.naturalreaders.com/online) todo testing link format 1
 
 - Freemium.
 - 50-900wpm. (Yes, 900.)
@@ -82,13 +90,13 @@ Run the text text prepared like this, and adjust the pauses by find & replacing 
 If you want to have more control, you can instead replace (two spaces) with the Pause tag surrounded by spaces, and leave only one space between words you want to keep together. (Or use hyphens, they might work too depending on your TTS engine.)
 
 The SAPI 5 specification has many other different tags for other situations - like placing emphasis on a word, spelling out an abbreviation, changing pronunciation, altering volume and pitch, switching to a different voice to simulate conversations, and more. You can check it out over here:
-https://learn.microsoft.com/en-us/previous-versions/windows/desktop/ms717077(v=vs.85) 
+[https://learn.microsoft.com/en-us/previous-versions/windows/desktop/ms717077(v=vs.85)](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/ms717077(v=vs.85))
 
 #### From Another Discord User
 I found a solution in the program Balabolka: I put periods after each word and adjusted the number of pauses between sentences and  played it at normal speed. This slows it down and doesn’t have dragged out words.
 
 ### Dictation Flow
-www.dictationflow.com
+[www.dictationflow.com](www.dictationflow.com)
 
 - Free. Browser-based.
 - 15-150wpm.
@@ -102,9 +110,10 @@ advice for speed ranges
 
 
 ### The Read Time
-https://chromewebstore.google.com/detail/hieogbibhnhplofpndgbfficihlgahfa?utm_source=item-share-cb
+[https://chromewebstore.google.com/detail/hieogbibhnhplofpndgbfficihlgahfa?utm_source=item-share-cb](https://chromewebstore.google.com/detail/hieogbibhnhplofpndgbfficihlgahfa?utm_source=item-share-cb)
 
-https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/
+[https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/](https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/)
+
 
 - Free Chrome extension. 
 - Once installed you can mark text, right click and use it for your shorthand practice.
