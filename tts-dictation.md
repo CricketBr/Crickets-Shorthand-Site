@@ -8,9 +8,9 @@ rev: 2026-12-04, WIP, formal tracking not started
 
 Contact cricket@onebit.ca with suggestions or corrections.
 
-## Table of Contents
-    * toc
-    {:toc}
+### Table of Contents
+* toc
+{:toc}
 
 ### General Notes
 
