@@ -2,7 +2,7 @@ all the yaml stuff
 
 # Cricket's Random Exercise Generator
 
-toc
+toc todo
 
 ## Introduction
 

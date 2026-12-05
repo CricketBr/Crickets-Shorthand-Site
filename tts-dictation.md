@@ -1,4 +1,4 @@
----
+--
 layout: default
 title: CSW Dictation Programs
 rev: 2026-12-04, WIP, formal tracking not started
@@ -9,14 +9,9 @@ rev: 2026-12-04, WIP, formal tracking not started
 Contact cricket@onebit.ca with suggestions or corrections.
 
 ## Table of Contents
-
-
-<--
-    {: .no_toc}
-
     * toc
     {:toc}
--->
+
 ### General Notes
 
 They all sound terrible at slow speeds, but some are better than others. Speech can be slowed by extending each sound, or by adding or increasing gaps. When we speak, we rarely leave gaps between words, and sounds are influenced by the sounds on either sides. Computers don't do that easily. Some words are hard to understand at slow speeds -- but if you're writing that slowly, you will be repeating the same passage several times.
@@ -189,7 +184,15 @@ Updated 2026-12-04
 
 ### Choosing Speed {#speed-choice}
 
-Todo: move this to another page; it will be referred to often
+Todo: move this to another page; it will be referred to often.
+
+Most modern textbooks have recordings of the early passages at 40, 50, and 60wpm. Copy it once from the text, then take at 40 until you can do it almost perfectly, then at 50, and maybe even 60. Some stay at those speeds for all the theory. Others do half the theory at those speeds, then increase to 50,60,70, and finish the theory at 60,70,80.
+
+You will be a few words behind the speaker. This distance will change, as some words are faster to write than others. If you get more than 5-10 words behind, the bad outline was probably several words before you noticed the problem.
+
+If 40 is too fast, then you don't know the material well enough for dictation. Copy the passage and practice problem words, then try dictation again. If you cannot build it to at least 50wpm, or the middle recording, try it again slowly, but also try the faster speed. Often the faster speed highlights problems, and "kicks your hand into a higher gear."
+
+Very important: If you attempt a faster dictation, follow it with a speed you can manage.
 
 Most of your practice should be slow enough for 98% accuracy, but fast enough to force you to pay attention. Vary between those speeds.
 
@@ -209,7 +212,7 @@ New material will be slower than practiced material.
 
 Only use material from the textbook until the textbook says it's safe to use other material. That will avoid confusion and practicing wrong outlines. Practice does not make perfect -- it makes permanent!
 
-At first, start each passage by reading the shorthand, then copying it, then building speed to your current best.
+At first, start each passage by reading the shorthand, then copying it, then building speed to your current best, or the textbook's recommendation, or the second-fastest recording from the textbook.
 
 The next stage is slow dictation, checking it very carefully against the text, then building speed. The first dictation is to test your memory, not to build speed.
 
