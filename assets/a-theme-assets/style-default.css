@@ -411,7 +411,7 @@ code,
     overflow: scroll;
     font-size: 100%;
     background-color: var(--colTable);
-    border: solid 1px var(--colBkg);
+    border: 1px solid var(--colBkg);
 }
 
 .serif {
@@ -420,7 +420,7 @@ code,
 
 blockquote {
     margin-left: 2ex;
-    border-left: 1px solid var(--colBorders);
+    border-left: 1px solid (--colBorders);
     padding-left: 2ex
 }
 
