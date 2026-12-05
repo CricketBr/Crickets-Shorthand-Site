@@ -72,8 +72,16 @@ todo format the curly brackets .
 
 First method is `Pause=M`, surrounded by 2 sets of curly brackets, but the website formatting isn't working.
 
-start testing 5\
-` {{Pause=M}} `\
+start testing 6\
+
+raw
+
+{% raw %} {{Pause=M}} {% endraw %}\
+
+extra set of braces
+
+{{ "{{ Whatever }}" }}
+
 stop testing
 
 or\
@@ -101,7 +109,7 @@ I found a solution in the program Balabolka: I put periods after each word and a
 [www.dictationflow.com]()
 
 - Free. Browser-based.
-- 15-150wpm.
+- 15-150wpm claimed.
 - Copy text to the screen or upload file (including some PDFs and images). No saving text to the site.
 - Site has advice on speedbuilding.
 - Appears to be an interface for TTS that come with the computer or phone.
@@ -115,7 +123,6 @@ advice for speed ranges
 [https://chromewebstore.google.com/detail/hieogbibhnhplofpndgbfficihlgahfa?utm_source=item-share-cb]()
 
 [https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/]()
-
 
 - Free Chrome extension. 
 - Once installed you can mark text, right click and use it for your shorthand practice.
@@ -138,7 +145,7 @@ advice for speed ranges
 [kilianjn.github.io/stenotation]()
 
 - Free.
-- 10-200wpm.
+- 10-200wpm claimed.
 - Variety of settings and voices.
 - Program made using AI.
 - Skips some words in some cases. See Reddit thread for report and reply.
@@ -179,7 +186,7 @@ todo: Summarize features
 [qwertysteno.com]()
 
 - Inactive as of late 2026.
-- 40wpm and higher. 
+- 40wpm and higher. Slowest still sounded decent.
 - Free account let you upload text files.
 
 Updated 2026-12-04
