@@ -72,13 +72,15 @@ todo format the curly brackets .
 
 First method is `Pause=M`, surrounded by 2 sets of curly brackets, but the website formatting isn't working.
 
-start testing 8
+start testing 9
 
 raw -- {% raw %} {{Pause=M}} {% endraw %}
 
 raw and single tick -- `{% raw %} {{Pause=M}} {% endraw %}`
 
 extra set of braces -- {{ "{{ Pause=M }}" }}
+
+html code <code>{{Pause=M}} </code>
 
 stop testing
 
