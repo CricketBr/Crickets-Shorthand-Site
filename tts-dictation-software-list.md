@@ -1,4 +1,4 @@
---
+---
 layout: default
 title: CSW Dictation Programs
 rev: 2026-12-04, WIP, formal tracking not started
@@ -61,7 +61,7 @@ Updated 2026-12-04
 - Free.
 - As low as 60wpm. Lower is too distorted.
 - Uses TTS already on your computer.
-- Rate set by SAPI instructions -- as simple as 
+- Rate set by SAPI instructions (vaguely similar to xml) 
 
 #### From Discord User
 
@@ -72,29 +72,17 @@ todo format the curly brackets .
 
 First method is `Pause=M`, surrounded by 2 sets of curly brackets, but the website formatting isn't working.
 
-start testing 7\
+start testing 8
 
-raw
+raw -- {% raw %} {{Pause=M}} {% endraw %}
 
-{% raw %} {{Pause=M}} {% endraw %}
+raw and single tick -- `{% raw %} {{Pause=M}} {% endraw %}`
 
-raw and single tick
-
-`{% raw %} {{Pause=M}} {% endraw %}`
-
-extra set of braces
-
-{{ "{{ Pause=M }}" }}
+extra set of braces -- {{ "{{ Pause=M }}" }}
 
 stop testing
 
-or\
-`<silence msec="M"/>` where M is the length of pause in milliseconds.
-
-
-
-
-
+or `<silence msec="M"/>` where M is the length of pause in milliseconds.
 
 Check whatever works in your current TTS program/engine - some programs or TTS engines only support one and not the other.
 
@@ -147,40 +135,39 @@ advice for speed ranges
 ### Stenotation
 
 [kilianjn.github.io/stenotation]()
+[https://apps.apple.com/app/stenotation/id6449030118]()
+
+[https://www.reddit.com/r/shorthand/comments/1y345b2/shorthand_dictation_program/]()
+[https://www.reddit.com/r/shorthand/comments/13exuye/my_shorthand_dictation_app_stenotation_now/]()
 
 - Free.
 - 10-200wpm claimed.
 - Variety of settings and voices.
-- Program made using AI.
-- Skips some words in some cases. See Reddit thread for report and reply.
+- Skips some words in some cases. May sound a bit "jumpy." See Reddit threads for report and reply. Dev is working on it.
 - Can download mp3.
 - Can select text on screen and read just that bit.
 
 Updated 2026-12-04.
 
 ### The Read Time
-[https://chromewebstore.google.com/detail/the-read-time-speed-readi/hieogbibhnhplofpndgbfficihlgahfa]()
+[https://chromewebstore.google.com/detail/the-read-time-speed-readi/hieogbibhnhplofpndgbfficihlgahfa]()\
+[https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/]()
 
 todo: Summarize features
 
-[https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/]()
 
 
 ### SpeechNote
-
-[https://flathub.org/de/apps/net.mkiol.SpeechNote]()
+[https://flathub.org/de/apps/net.mkiol.SpeechNote]()\
+[https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/]()
 
 todo: Summarize features
 
-[https://www.reddit.com/r/FastWriting/comments/1r71syo/shorthand_practice_tool_lets_you_read_word_for/]()
-
-
-
 ### Record Your Own and Use Software To Adjust Speed
 
-- Record your own voice at a known speed. The math is easiest at 100wpm, but dictation is easier at 60wpm. Many shorthand books mark each group of 20 words,and have tables for how many seconds per group for each speed.
+- Record your own voice at a known speed and save as an MP3. The math is easiest at 100wpm, but dictation is easier at 60wpm. Many shorthand books mark each group of 20 words, and have tables for how many seconds per group for each speed.
 - Open the file with a program such as [Audacity](https://www.audacityteam.org/), [VLC - website](https://www.videolan.org/vlc/download-windows.html), [VLC - Windows store](https://apps.microsoft.com/detail/xpdm1zw6815mqm), or [YouTube](youtube.com).
-- todo add links to the programs
+    - Audacity lets you record and play back, saving in its internal format or as MP3.
 - Do a bit of math and adjust playback speed.
 
 `Target WPM = (Recorded WPM) x (Playback Speed in %) / 100`
@@ -190,7 +177,7 @@ todo: Summarize features
 [qwertysteno.com]()
 
 - Inactive as of late 2026.
-- 40wpm and higher. Slowest still sounded decent.
+- 40wpm and higher. Slowest sounded decent.
 - Free account let you upload text files.
 
 Updated 2026-12-04
