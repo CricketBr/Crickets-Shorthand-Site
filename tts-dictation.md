@@ -9,12 +9,14 @@ rev: 2026-12-04, WIP, formal tracking not started
 Contact cricket@onebit.ca with suggestions or corrections.
 
 ### Table of Contents
+{: .no_toc}
+
 * toc
 {:toc}
 
 ### General Notes
 
-They all sound terrible at slow speeds, but some are better than others. Speech can be slowed by extending each sound, or by adding or increasing gaps. When we speak, we rarely leave gaps between words, and sounds are influenced by the sounds on either sides. Computers don't do that easily. Some words are hard to understand at slow speeds -- but if you're writing that slowly, you will be repeating the same passage several times.
+They all sound terrible at slow speeds, but some are better than others. Speech can be slowed by extending each sound, or by adding or increasing gaps. When we speak, we rarely leave gaps between words, and sounds are influenced by the sounds on either sides. Computers don't do that easily. Some words are hard to understand at slow speeds -- but if you're writing slowly enough for that to be a problem, you will be repeating the same passage several times.
 
 All screen readers sound decent between 100 and 200wpm, which is what most non-shorthand listeners expect.
 
@@ -185,6 +187,12 @@ Updated 2026-12-04
 ### Choosing Speed {#speed-choice}
 
 Todo: move this to another page; it will be referred to often.
+
+Write as neatly as you can at the current speed. Do not be careless at any speed.
+
+The goal is legible. Does it follow the theory? Can someone else read it? Many systems are fairly flexible, as long as you know the points that aren't flexible. Eg Gregg lines don't have to be exactly 2,4,6mm, but it has to be clear if a line is short, medium or long.
+
+Always proof-read. Often you will find mistakes you did not see during dictation.
 
 Most modern textbooks have recordings of the early passages at 40, 50, and 60wpm. Copy it once from the text, then take at 40 until you can do it almost perfectly, then at 50, and maybe even 60. Some stay at those speeds for all the theory. Others do half the theory at those speeds, then increase to 50,60,70, and finish the theory at 60,70,80.
 
