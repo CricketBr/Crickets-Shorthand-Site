@@ -1,10 +1,10 @@
 ---
 layout: default
-title: CSW Dictation Programs
+title: CSW Dictation Program List
 rev: 2026-12-04, WIP, formal tracking not started
 ---
 
-# Dictation Software List
+# Dictation Program List
 
 Contact cricket@onebit.ca with suggestions or corrections.
 

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: CSW Homepage
-rev: 2025-07-23 157
+rev: 2026-12-04 158
 ---
 
 # Cricket's Shorthand Site
@@ -34,13 +34,13 @@ Because the first one, with all the reasons and references, is too long.
 
 A collection of tips I've accumulated over the years. Will eventually be replaced by Cricket's Shorthand Course.
 
-### [Dictation Software List](tts-dictation-programs.md)
+### [Dictation Program List](tts-dictation-program-list.md)
 
 A list of dictation software suitable for practicing shorthand (or not suitable, with reasons).
 
 ### [Swem's Systematic Speed Course](swem-systematic-speed-course.md)
 
-Swem intends for students who have reached 80wpm for 5 minutes on unseen material. It can be used, with modifications, at 60wpm for 1 minute.
+Swem intends this for students who have reached 80wpm for 5 minutes on unseen material. It can be used, with modifications, at 60wpm for 1 minute.
 
 ## Orthic Consolidated
 
@@ -50,7 +50,7 @@ Swem intends for students who have reached 80wpm for 5 minutes on unseen materia
 
 The four Orthic books were written by three different authors on two continents. Instead of issuing a revised manual, books 2 and 3 (Supplement and Teaching) only show changes to the system. They move rules around, add some, and change others. The 4th (Revised), written many years later, is the complete system but has some significant differences.
 
-This page combines all the rules from all the books, except Reporting Style. It is *not* intended as an introduction to Orthic. The Manual or Revised is best for that. (I recommend the Manual. Anything Revised does differently just feels wrong to anyone who started with the Manual.) (Some of the more useful Reporting rules are included.)
+This page combines all the rules from all the books, except parts of Reporting Style. It is *not* intended as an introduction to Orthic. Teaching or Revised is best for that, even though it's awkward. It says, "Read this section of this the Manual, and This section of the Supplement, and here are a few more changes," (Anything Revised does differently just feels wrong to anyone who started with the the first books.)
 
 Hopefully it creates more clarity than confusion.
 
