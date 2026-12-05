@@ -34,7 +34,7 @@ Because the first one, with all the reasons and references, is too long.
 
 A collection of tips I've accumulated over the years. Will eventually be replaced by Cricket's Shorthand Course.
 
-### [Dictation Software List](tts-dictation-software-list.md)
+### [Dictation Software List](tts-dictation-programs.md)
 
 A list of dictation software suitable for practicing shorthand (or not suitable, with reasons).
 
