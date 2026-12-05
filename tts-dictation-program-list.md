@@ -67,26 +67,7 @@ Updated 2026-12-04
 
 To get slow WPM on TTS software like JAWS, NVDA, or Balabolka that is SAPI 5 compatible, use SAPI 5 XML or SSML tags. This can be used to simulate staccato speech or avoid getting the drunk slurred speech effect, for a more natural flow.
 
-Using Find & Replace, replace every (space) with 
-todo format the curly brackets .
-
-First method is `Pause=M`, surrounded by 2 sets of curly brackets, but the website formatting isn't working.
-
-start testing 12
-
-raw -- {% raw %} {{Pause=M}} {% endraw %} EOL
-
-raw inside single tick -- `{% raw %} {{Pause=M}} {% endraw %}` EOL
-
-extra set of braces -- {{ "{{ Pause=M }}" }} EOL
-
-html code <code>{{Pause=M}} </code> EOL
-
-code within raw block-- {% raw %} <code> {{Pause=M}} </code> {% endraw %} 
-
-stop testing
-
-or `<silence msec="M"/>` where M is the length of pause in milliseconds.
+Using Find & Replace, replace every (space) with {% raw %} <code> {{Pause=M}} </code> {% endraw %} or `<silence msec="M"/>` where M is the length of pause in milliseconds.
 
 Check whatever works in your current TTS program/engine - some programs or TTS engines only support one and not the other.
 

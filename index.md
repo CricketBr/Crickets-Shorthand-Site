@@ -108,6 +108,7 @@ You are welcome to copy and share the files exactly as presented here. All the f
   * [Course](cr-shorthand-course.md) -- A work in progress
   * Course Summary – Not Started
   * [Tips](cr-shorthand-tips.md)
+  * [Dictation Program List](tts-dictation-program-list.md)
   * 
 * Orthic Consolidated
   * [Reference](orth-cnsl-ref.md)
