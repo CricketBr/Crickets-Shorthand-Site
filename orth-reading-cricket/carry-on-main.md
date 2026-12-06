@@ -5,6 +5,8 @@ rev: 2025-07-17, 157
 ---
 # Carry On Jeeves in Orthic
 
+Writing in progress.
+
 Written in shorthand by Cricket. Rev {{page.rev}}
 
 Canonical copy, contact and license at <https://cricketbr.github.io/Crickets-Shorthand-Site>
