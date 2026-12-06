@@ -37,7 +37,7 @@ We will make a reasonable effort at accuracy, but no promises.
 
 Proof-reading another writer’s work, looking up rules if needed, is a good way to review the theory.
 
-Send all comments to cricketbeautiful@gmail.com, or one of the addresses on https://cricketbr.github.io/Crickets-Shorthand-Site/ .
+Send all comments to one of the addresses listed under Contacts, in the menu or site map.
 
 All useful comments will be sent to the writer. Corrections will be added to the site in a way that makes sense at the time. Writers will *not* be expected to rewrite the entire page!
 

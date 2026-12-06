@@ -6,7 +6,7 @@ rev: 2026-12-04, WIP, formal tracking not started
 
 # Dictation Program List
 
-Contact cricketbeautiful@gmail.com with suggestions or corrections.
+Send all comments and additions to the Contacts listed in the menu or site map.
 
 ### Table of Contents
 {: .no_toc}

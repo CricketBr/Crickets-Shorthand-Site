@@ -2597,14 +2597,6 @@ Revised, page 23: neighbor, nevertheless, next, nor, notwithstanding, number, ob
 * Table of Contents
 {:toc}
 
-## Contact
-
-* cricketbeautiful@gmail.com
-* Discord International Shorthand Society @cricket
-* Reddit u/CrBr
-* GitHub @CricketBr
-* [GitHub Issues](https://github.com/CricketBr/Crickets-Shorthand-Site/issues)
-
 <a id="revision-history"></a>
 
 ## Revision History

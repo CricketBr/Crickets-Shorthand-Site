@@ -1,12 +1,14 @@
 ---
 layout: default
 title: CSW - Shorthand Course
-rev: 2025-07-23, 157
+rev: 2025-12-06
 ---
 
 # Cricket’s Shorthand Course
 
 ## Recent Revisions
+
+2026-12-06: changed contact info
 
 2025-07-17: Lots of changes to Preparation and Endurance.
 
