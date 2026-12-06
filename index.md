@@ -130,7 +130,7 @@ You are welcome to copy and share the files exactly as presented here. All the f
 ## Contact
 
 You can reach me at:
-* cricket@onebit.ca
+* cricketbeautiful@gmail.ca
 * Discord International Shorthand Society @cricket
 * Reddit u/CrBr
 * GitHub @CricketBr

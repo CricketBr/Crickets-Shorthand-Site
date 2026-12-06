@@ -6,7 +6,7 @@ rev: 2026-12-04, WIP, formal tracking not started
 
 # Dictation Program List
 
-Contact cricket@onebit.ca with suggestions or corrections.
+Contact cricketbeautiful@gmail.com with suggestions or corrections.
 
 ### Table of Contents
 {: .no_toc}

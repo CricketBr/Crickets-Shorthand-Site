@@ -2599,7 +2599,7 @@ Revised, page 23: neighbor, nevertheless, next, nor, notwithstanding, number, ob
 
 ## Contact
 
-* cricket@onebit.ca
+* cricketbeautiful@gmail.com
 * Discord International Shorthand Society @cricket
 * Reddit u/CrBr
 * GitHub @CricketBr
