@@ -19,7 +19,7 @@ I'll build speed for each passage, so might also share that version.
 
 It's a plan, in pencil, as all good plans are.
 
-Line numbers are on [GitHub](https://github.com/CricketBr/Crickets-Shorthand-Site/blob/main/assets/carry-on-jeeves-orthic/jeeves-carry-on.txt). Text from Project Gutenberg. License included in the file. (Other formats are on [Project Gutenberg](https://www.gutenberg.org/ebooks/65974).)
+Original text is on [Project Gutenberg](https://www.gutenberg.org/ebooks/65974).)
 
 All Comments Welcome.
 
