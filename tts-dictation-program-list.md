@@ -155,7 +155,9 @@ todo: Summarize features
     - Audacity lets you record and play back, saving in its internal format or as MP3.
 - Do a bit of math and adjust playback speed.
 
-`Target WPM = (Recorded WPM) x (Playback Speed in %) / 100`
+`Target WPM = (Recorded WPM) x (Playback Speed in %) / 100%`
+Rearranged:
+`Playback Speed in % = (Target WPM) / (Recorded WPM) x 100%`
 
 ### Qwertysteno
 
