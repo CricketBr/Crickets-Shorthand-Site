@@ -12,7 +12,10 @@ Still a work in progress. Plans will probably change.
 
 Comments and corrections are more than welcome. See contact info below.
 
-
+## Full Table of Contents
+{: .no_toc}
+* toc
+{:toc}
 
 ## Cricket's Shorthand Course
 
@@ -32,7 +35,7 @@ Because the first one, with all the reasons and references, is too long.
 
 ### [Tips](cr-shorthand-tips.md)
 
-A collection of tips I've accumulated over the years. Will eventually be replaced by Cricket's Shorthand Course.
+A collection of tips I've accumulated over the years. Will eventually be replaced by Cricket's Shorthand Course. (Note to Self: Also check GDrive version for comments.)
 
 ### [Dictation Program List](tts-dictation-program-list.md)
 
@@ -58,9 +61,7 @@ Hopefully it creates more clarity than confusion.
 
 Lists of words by rule, created as Cricket needs them.
 
-### [Words from Examples](orth-cnsl-words-examples.md)
 
-All the words used as examples and in longer passages. Includes Aesop's Fables and <!-- cspell:disable --> Dufferin's Speech <!-- cspell:enable -->, but not Psalms or New Testament. Useful to look up examples.
 
 ### Orthic Consolidated Reverse Rules -- Not Started
 
@@ -81,8 +82,8 @@ Written in Shorthand by Cricket. Starts with Fully Written Style and adds rules 
 
 * [Reading Material on Orthic Shorthand Site (orthic.shorthand.fun)](https://orthic.shorthand.fun/reading) 
 
-* [Words from Examples](orth-cns-words-examples.md)\
-All the original material (Manual, Supplement, Teaching, Revised, and several documents written by Callendar, Stevens and Clarey), and typed transcript. (New Testament and Psalms have links, but are not typed. They're very long!)
+* [Words from Examples](orth-cnsl-words-examples.md)\
+All the words used as examples and in longer passages. Includes Aesop's Fables and <!-- cspell:disable --> Dufferin's Speech <!-- cspell:enable -->, but not Psalms or New Testament. Useful to look up examples.
 
 <a id="papers-lists">
 
