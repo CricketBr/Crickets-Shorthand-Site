@@ -3,7 +3,7 @@
 
 # Un-Deprecated. 
 
-# [Don't Use Cricket's Shorthand Course](cr-shorthand-course.md)
+# [Don't Use Cricket's Shorthand Course](course/cr-shorthand-course.md)
 (An attempt at a major revision was a disaster. More work needed. It has all these tips, and more, but it's way too long.)
 
 
@@ -22,7 +22,7 @@ Canonical copy and license at
 
 Since I seem to give the same advice often, here it is in one convenient place. Some of it is from personal experience. Some is from too many hours spent reading books and websites about teaching shorthand. (While it may make the hours spent actually studying more efficient, it does not effectively replace them.)
 
-[Cricket's Shorthand Course](cr-shorthand-course.md) was written some years after this. It will, hopefully, work with any shorthand book. It gives advice on when to start copying, and then when to start dictation, and how to build speed. You may find that more useful.
+[Cricket's Shorthand Course](course/cr-shorthand-course.md) was written some years after this. It will, hopefully, work with any shorthand book. It gives advice on when to start copying, and then when to start dictation, and how to build speed. You may find that more useful.
 
 This page is long, convoluted, frequently-edited, and only suitable for people who learn the way I do. Some of the advice is contradictory. Follow some of it some days, and the rest of it other days. A bit of variety is good. Some ways will work better on new material, some on old, some on tired days, some on alert days.
 
@@ -375,4 +375,4 @@ Reddit Shorthand, especially u/BerylPratt.
 2025-06-08: 
 * Move to GitHub site.
 * Major reorganization.
-* Suggestion to use [Cricket's Shorthand Course](cr-shorthand-course.md)
+* Suggestion to use [Cricket's Shorthand Course](course/cr-shorthand-course.md)

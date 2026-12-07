@@ -19,13 +19,13 @@ Comments and corrections are more than welcome. See contact info below.
 
 ## Cricket's Shorthand Course
 
-### [Course](cr-shorthand-course.md)
+### [Course](course/cr-shorthand-course.md)
 
 A series of steps for learning shorthand, especially if you don't have a teacher to guide you.
 
 Currently in the middle of a very large rewrite.
 
-### [Course Extras](cr-shorthand-course-extras.md)
+### [Course Extras](course/cr-shorthand-course-extras.md)
 
 Mostly long quotes and details from other books that are useful but also distracting.
 
@@ -33,7 +33,7 @@ Mostly long quotes and details from other books that are useful but also distrac
 
 Because the first one, with all the reasons and references, is too long.
 
-### [Tips](cr-shorthand-tips.md)
+### [Tips](course/cr-shorthand-tips.md)
 
 A collection of tips I've accumulated over the years. Will eventually be replaced by Cricket's Shorthand Course. (Note to Self: Also check GDrive version for comments.)
 
@@ -108,9 +108,9 @@ You are welcome to copy and share the files exactly as presented here. All the f
 ## Site Map
 
 * Cricket’s Shorthand Course
-  * [Course](cr-shorthand-course.md) -- A work in progress
+  * [Course](course/cr-shorthand-course.md) -- A work in progress
   * Course Summary – Not Started
-  * [Tips](cr-shorthand-tips.md)
+  * [Tips](course/cr-shorthand-tips.md)
   * [Dictation Program List](tts-dictation-program-list.md)
   * 
 * Orthic Consolidated

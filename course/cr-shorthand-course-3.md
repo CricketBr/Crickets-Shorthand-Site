@@ -684,7 +684,7 @@ Here is the same sentence written in Pitman by four different writers in a speed
 Ref: WL James , ["The Speed Contest", The Shorthand Writer, v. 8, n. 1, p. 722 - 751. (Oct. 1912)](https://babel.hathitrust.org/cgi/pt?id=hvd.hn4ap3&seq=530)
 1912 National Convention of the National Association of Shorthand Writers -- check previous ref zzz 
 
-![Same sentence, different writers.](assets/course-assets/same-text-dif-writers.png)
+![Same sentence, different writers.](course/course-assets/same-text-dif-writers.png)
 
 zzz resize image, reformat words, check overall format.
 

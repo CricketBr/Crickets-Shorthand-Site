@@ -37,37 +37,37 @@ Rendered into Markdown and annotated by Jeremy W Sherman.\
 The Manual has aged into Public Domain.\
 Jeremy's work is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/).
 
-![alt text](assets/manual-cropped/0cover.png){: .def}
+![alt text](orthic/manual-cropped/0cover.png){: .def}
 
-![alt text](assets/manual-cropped/0intro2.png){: .def}\
+![alt text](orthic/manual-cropped/0intro2.png){: .def}\
 This is an artifact of the pdf-extractor used to get the images.
 
-![alt text](assets/manual-cropped/0intro1.png){: .def}
+![alt text](orthic/manual-cropped/0intro1.png){: .def}
 
-![alt text](assets/manual-cropped/m001.png){: .def}
+![alt text](orthic/manual-cropped/m001.png){: .def}
 
-![alt text](assets/manual-cropped/m002.png){: .def}
+![alt text](orthic/manual-cropped/m002.png){: .def}
 
-![alt text](assets/manual-cropped/m003.png){: .def}
+![alt text](orthic/manual-cropped/m003.png){: .def}
 
 ### Alphabet
 
 ab, act, bad, cabby, adder, fed, left, get, hit, city, jug, luck, like, melt, know, proof, plate, query, roller, sort, trust, upper, wavy, wow, exit, eyes, size
 
-![alt text](assets/manual-cropped/m004.png){: .def}
+![alt text](orthic/manual-cropped/m004.png){: .def}
 
 ### General Rules for Writing
 
 odd, too, sleep, sup, re-enter, \
 <!-- cspell:disable-next-line -->Oölite, Deä, create, Leo, fiasco, serious, fuel, poem,
 
-![alt text](assets/manual-cropped/m005.png){: .def}
+![alt text](orthic/manual-cropped/m005.png){: .def}
 
 ins, ins, against, epitaph\
 <!-- cspell:disable-next-line -->lawsuit, Woolwich, virgin\
 Jack, Clay, S.E., L.S.W.R.
 
-![alt text](assets/manual-cropped/m006.png){: .def}
+![alt text](orthic/manual-cropped/m006.png){: .def}
 
 
 ### How to Write and Join the Characters
@@ -78,14 +78,14 @@ B: bd, rob’d, robbed, bj, object, bl, able, br, bray, bs, absurd, bt, subtract
 
 C: chair, Christ, ache, ahead, ck, suckle, cl, close, cr, crutch, ct, act
 
-![alt text](assets/manual-cropped/m007.png){: .def}
+![alt text](orthic/manual-cropped/m007.png){: .def}
 
 
 D: dge, judge, dj, dle, fiddle, dr, dread, dv, dw, dwell
 
 E: thus  seat, seas, eat, real, pearl, years, seat, seas, eat, real, pearl, years
 
-![alt text](assets/manual-cropped/m008.png){: .def}
+![alt text](orthic/manual-cropped/m008.png){: .def}
 
 
 F: if, ft, soft, fd, puff’d, fl, rifle, fr, afraid, fs, skiffs 
@@ -100,7 +100,7 @@ J:
 
 K:
 
-![alt text](assets/manual-cropped/m009.png){: .def}
+![alt text](orthic/manual-cropped/m009.png){: .def}
 
 <!-- cspell:disable-next-line -->L:  black, bread, 	clay, crow, 	addle, dry, 	flow, fro, 	glad, grade, 	play, pray, 	little, litre, 	slay, Israël, 	held, herd, 	world, already, \
     lf, half, lk, walk, lp, help, lt, wilt, lv, salve,
@@ -109,7 +109,7 @@ M: mp, imply, mb, limb, ms
 
 N: ng, singer, nsp, inspect, nc, since, nch, inches, nd, India, nf, infer, nj, injury, nl, unless, ns, sense, nt, sent, nk, sink, nqu, inquest, nv, invent
 
-![alt text](assets/manual-cropped/m010.png){: .def}
+![alt text](orthic/manual-cropped/m010.png){: .def}
 
 O: oar, or, oak, oi, toil, ou, out, oy, boys, 
 
@@ -119,13 +119,13 @@ Q: esquire
 
 R: fierce, rd, rt, rf, rk, work, rn, learn, rp, rs, rv 
 
-![alt text](assets/manual-cropped/m011.png){: .def}
+![alt text](orthic/manual-cropped/m011.png){: .def}
 
 <!-- cspell:disable-next-line -->S: S.E., shed, Tisri, shred, school, sc, scent, sk, sl, slew, sm, sn, sp, sphere, squ, square, st, still, sw, answer
 
 T: with, both, tch, sketch, tle, turtle, tr, truth, tw, two
 
-![alt text](assets/manual-cropped/m012.png){: .def}
+![alt text](orthic/manual-cropped/m012.png){: .def}
 
 U: seen, sun, ua, guard, ui, suit, 
 
@@ -139,9 +139,9 @@ Y: yacht, yet, yore, yule
 
 Z: daze, Fitz, puzzle
 
-![alt text](assets/manual-cropped/m013.png){: .def}
+![alt text](orthic/manual-cropped/m013.png){: .def}
 
-![alt text](assets/manual-cropped/m014.png){: .def}
+![alt text](orthic/manual-cropped/m014.png){: .def}
 
 ### Specimen of Fully Written Style
 
@@ -152,7 +152,7 @@ The ability to write any word in full just as it is spelt, is (8) of the greates
 Even when thus written in full the system is very brief as contrasted (12) with ordinary writing. For practical purposes a still further increase (13) of brevity may be effected without any sacrifice of clearness, by (14) the use of shorter out-lines for such words as and, the, (15) for, to, etc., which occur so often in every page of English (16), and by the employment of a few other simple methods of (17) abbreviation, which are illustrated in the sections that follow, (18) and which constitute the ordinary style of Cursive.
 
 
-![alt text](assets/manual-cropped/m015.png){: .def}
+![alt text](orthic/manual-cropped/m015.png){: .def}
 
 ### Abbreviations
 
@@ -162,7 +162,7 @@ applied, tries, easiest, happiest
 
 ### Abbreviate Common Endings
 
-![alt text](assets/manual-cropped/m016.png){: .def}
+![alt text](orthic/manual-cropped/m016.png){: .def}
 
 <!-- cspell:disable -->
 ed, used, us'd, kissed, kiss'd, stirred, stirr'd\
@@ -184,7 +184,7 @@ ward, ard, towards
 
 ### General Method
 
-![alt text](assets/manual-cropped/m017.png){: .def}
+![alt text](orthic/manual-cropped/m017.png){: .def}
 
 different, different, difference, acknowledge, especially, circumstance, extraordinary, representative
 
@@ -194,11 +194,11 @@ able to do, as it is, I am not, I have had, I shall be very, to be, ought to hav
 
 ### Abbreviations for Common Words
 
-![alt text](assets/manual-cropped/m018.png){: .def}
+![alt text](orthic/manual-cropped/m018.png){: .def}
 
 about, always, am, I’m,  amount, an, a, and, any, are, were, be, been, because, between, but, can, can be, child, could, do, does, down, ever,  for,  form, friend, good, great, have, had, made, might, more, most, not, can't, nothing, of, of the, on,  only, one, once, perhaps, right, round,  self, selves, shall, she, should,  themselves, therefore, thing, thing, throughout, to, into, under, week, would, which,  with, you, yours 
 
-![alt text](assets/manual-cropped/m019.png){: .def}
+![alt text](orthic/manual-cropped/m019.png){: .def}
 
 ### Specimen of Ordinary Style
 
@@ -216,7 +216,7 @@ With the exception that the method of spelling adopted is orthographic instead o
 
 The characters of the alphabet are for the most part the same as in Phonetic Cursive; but the change of spelling has made it necessary to rearrange some of them.
 
-![alt text](assets/manual-cropped/m020.png){: .def}
+![alt text](orthic/manual-cropped/m020.png){: .def}
 
 Advantage has been taken of this rearrangement to introduce several improvements in matters of detail, which have been suggested by the experience of teachers. The general style of the writing has been made even more flowing and lineal than before. The awkward back-slope \ has been eliminated from the alphabet, and restricted to use in terminations, where it is comparatively harmless. [Jeremy: It’s used for -ing.]
 
@@ -226,7 +226,7 @@ The system is strictly alphabetic. A letter is always represented by its alphabe
 
 In learning the system the student should work straight through the alphabet and following pages, writing and analysing every example as he comes to it. By the time he reaches [the end of the joining rules] he will thus have become thoroughly familiar with the alphabet. He will then be able to read through the specimen [of the fully-written style], every word of which is spelt in full.
 
-![alt text](assets/manual-cropped/m021.png){: .def}
+![alt text](orthic/manual-cropped/m021.png){: .def}
 
 ### Specimen of Ordinary Style, From Macaulay's History
 
@@ -238,7 +238,7 @@ It is time that this description of the England which Charles the Second governe
 
 The great criterion of the state of the common people is the amount of their wages; and as four-fifths of the common people were, in the seventeenth century, employed in agriculture, it is especially important to ascertain what were then the wages of the agricultural 
 
-![alt text](assets/manual-cropped/m022.png){: .def}
+![alt text](orthic/manual-cropped/m022.png){: .def}
 
 industry. On this subject we have the means of arriving at conclusions sufficiently exact for our purpose.
 
@@ -246,10 +246,10 @@ It seems clear that the wages of labour, estimated in money, were, in 1685, not 
 
 The produce of tropical countries, of mines, and of machinery, was positively dearer than at present. Among the commodities for which the labourer would have had to pay higher in 1685 than his posterity now pay, were sugar, salt, coals, candles, soap, shoes, stockings, and generally all articles of clothing and all articles of bedding. It may be added, that the old coats and blankets would have been, not only more costly, but less serviceable, than the modern fabrics.
 
-![alt text](assets/manual-cropped/m023.png){: .def}
+![alt text](orthic/manual-cropped/m023.png){: .def}
 
 
-![alt text](assets/manual-cropped/m024.png){: .def}
+![alt text](orthic/manual-cropped/m024.png){: .def}
 
 ### St John II
 
@@ -287,7 +287,7 @@ The produce of tropical countries, of mines, and of machinery, was positively de
 
 
 
-![alt text](assets/manual-cropped/m025.png){: .def}
+![alt text](orthic/manual-cropped/m025.png){: .def}
 
 
 14 And found in the temple those that sold oxen and sheep and doves, and the changers of money sitting:
@@ -320,19 +320,19 @@ The produce of tropical countries, of mines, and of machinery, was positively de
 
 <!-- cspell:enable -->
 
-![alt text](assets/manual-cropped/m026.png){: .def}
+![alt text](orthic/manual-cropped/m026.png){: .def}
 
-![alt text](assets/manual-cropped/m027.png){: .def}
-
-Foreign languages not done.
-
-![alt text](assets/manual-cropped/m028.png){: .def}
-
-![alt text](assets/manual-cropped/m029.png){: .def}
+![alt text](orthic/manual-cropped/m027.png){: .def}
 
 Foreign languages not done.
 
-![alt text](assets/manual-cropped/m030.png){: .def}
+![alt text](orthic/manual-cropped/m028.png){: .def}
+
+![alt text](orthic/manual-cropped/m029.png){: .def}
+
+Foreign languages not done.
+
+![alt text](orthic/manual-cropped/m030.png){: .def}
 
 
 
@@ -378,7 +378,7 @@ adequately in the present publication, (9) but we will proceed to give a few hin
    - shtnd = shorthand,
    - chil = which will.
 
-    ![alt text](assets/manual-cropped/m031.png){: .def}
+    ![alt text](orthic/manual-cropped/m031.png){: .def}
 
 
 
@@ -434,7 +434,7 @@ adequately in the present publication, (9) but we will proceed to give a few hin
 
      <!-- cspell:enable -->
 
-![alt text](assets/manual-cropped/m032.png){: .def}
+![alt text](orthic/manual-cropped/m032.png){: .def}
 
 ### Reporting Style (Moderately Abbreviated)
 From [Orthic Shorthand Site, Manual, key-9](https://orthic.shorthand.fun/manual#key-9), transcribed by Jeremy&nbsp;W&nbsp;Sherman.
@@ -467,7 +467,7 @@ What are the two greatest and most pressing needs of our time? I think most men 
 provision of healthy decent dwellings in our large towns at fair rents, and in the country facilities for the \
 labourer to obtain a small plot of land which he may be able to work.
 <!-- cspell:enable -->
-![alt text](assets/manual-cropped/m033.png){: .def}
+![alt text](orthic/manual-cropped/m033.png){: .def}
 
 ## Supplement, Written by Callendar
 
@@ -480,25 +480,25 @@ The Supplement has aged into Public Domain.\
 Rendered into Markdown and annotated by Jeremy W Sherman.\
 Jeremy's work is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/).
 
-![alt text](assets/supp-cropped/s11.png){: .def}
+![alt text](orthic/supp-cropped/s11.png){: .def}
 
 ### Examples of Abbreviations
 
 <!-- cspell:disable-next-line -->Supplement: able, ably, above, according, acqu, adj, advantage, after, afternoon, afraid, ages, agent, also, already, announce, appropriate, apparent, arrange, arrive, -ation, -ational, baptist, be, being, been, before, believed, better, best, bishop, (bp), body, (bdy), both, (bth), by, thy, caught, changes, ch(ur)ch, church, circum-, circumstance, com-, con-, come, came, command, comment, common, compound, comprehend, concerning, conserve, consideration, counter-, country, course, (crs), court, (crt), dear, (dr), different, -ce, difference, difficult, each, (ea), editor, else, endeavour, even, (e’en), evening, event, every, 
 
-![alt text](assets/supp-cropped/s12.png){: .def}
+![alt text](orthic/supp-cropped/s12.png){: .def}
 
 
 <!-- cspell:disable-next-line -->Supplement: evident, evil, executor, except, (ex), exercise, (exe), extraordinary, favour, -fection, -fication, foreign, forgive, forth, forward, found, from, -ge, general, gives, given, -gn, -gram, half, hand, head, help, (lp), him, his, important, -ce, importance, inch, ind(ivi)dual, individual, interest, -ism, ive, judge, just, justice, king, kingdom, know, known, knowledge, lady, language, large, largest, letter, little, lord, make, makes, magnify, mb, mp, member, mis-, mistake, much, much-more, much more, month, must, morning, mortgage, nation, nearest, necessary, neighbour, -ness, goodness, nevertheless, next, (nst), 
 
-![alt text](assets/supp-cropped/s13.png){: .def}
+![alt text](orthic/supp-cropped/s13.png){: .def}
 
 
 Supplement: notwithstanding, number, obedient, opportunity, over, (o’er), page, pages, paper, part, party, particular, peculiar, people, perceives, person, philo-, philosophy, plaintiff, point, practice, practical, preconceived, present, private, promise, property, public,  publish, quite, religion, report, respectively, satisfy, satisfactory, saviour, scarcely, school, scribe, script, selves, serves, servant, several, sir, sirs, -ship, worship, short, shorthand, sign, signify, solicitor, some, sometimes, source, special, spirit, state, strength, strong, such, such-as, super, supra, superior, take, taken, transact, trustee, very, verify, -wise, otherwise, wisdom, word, work, world, young 
 
 
 
-![alt text](assets/supp-cropped/s14.png){: .def}
+![alt text](orthic/supp-cropped/s14.png){: .def}
 
 All text from [Orthic Shorthand Site, Supplement](https://orthic.shorthand.fun/supplement) , transcribed by Jeremy W Sherman.
 
@@ -526,7 +526,7 @@ Longhand abbreviations directly usable.
 
 Another very practical advantage of Orthic is that all the familiar longhand abbreviations can be at once utilised.
 
-![alt text](assets/supp-cropped/s15.png){: .def}
+![alt text](orthic/supp-cropped/s15.png){: .def}
 
 ### Specimen: Ordinary Style, Abbreviated, plate 2
 
@@ -544,7 +544,7 @@ It is much more difficult to find sufficient stenographic material for a complet
 
 As early as 1887 the author fully recognised the advantages of an orthographic basis in point of simplicity, and had made many unsuccessful attempts to construct such a system; but at the time of writing the introduction of the Manual he did not fully realise the difficulties that phonetic spelling presents to the majority of students. He was therefore content to abandon his orthographic labours, and to acquiesce in the generally prevailing opinion (as expressed in the Manual, p. 19) that a system of shorthand to be simple, consistent and complete must be phonetic, since it is almost impossible to make a system represent consistently and simply the endless variety of combinations in the common spelling. A correction in the above passage suggested by two 
 
-![alt text](assets/supp-cropped/s16.png){: .def}
+![alt text](orthic/supp-cropped/s16.png){: .def}
 
 ### Specimen: Ordinary Style, Abbreviated, plate 3
 
@@ -563,7 +563,7 @@ Ordinary Style
 The Ordinary Style of Orthic is intended for general use and for purposes of correspondence and communication between different writers of the system. The rules have been made as simple and definite as possible, so that any word can be correctly written in one way only. It is particularly desirable that writers should keep as far as possible to the ordinary style in correspondence, and that they should not introduce reporting abbreviations of their own devising. In reporting or taking notes for private use much greater latitude may be naturally allowed.
 
 
-![alt text](assets/supp-cropped/s17.png){: .def}
+![alt text](orthic/supp-cropped/s17.png){: .def}
 
 ### Specimen: Notes on Reporting, Callendar
 
@@ -579,7 +579,7 @@ Modes
 
 (16) The use of modes (1) and (3) (except in the special cases (17) already given) should be almost entirely restricted to the expression of _V_ and _G_ respectively. (18) Many students appear to have misunderstood the principles of their application and some have even (19) gone so far as to write all words beginning with _p, b_ or _v_ above the line omitting 
 
-![alt text](assets/supp-cropped/s18.png){: .def}
+![alt text](orthic/supp-cropped/s18.png){: .def}
 
 (page 2, line 1) the initial letter. This is manifestly absurd. The initial letter of a word is (2) usually the most important for its identification and should therefore be retained — except in (3) one special case namely that of a com(mo)n prefix. Such-a prefix being common to a large class (4) of words is a less use for purpose of identification and may therefore be (5) suitably expressed by the method of supra-linear writing.
 
@@ -624,7 +624,7 @@ Short Vowels
 
 T may generally be slurred in-the terminations ty (20) and th, thus duy = duty, wih = with, ohr = other.
 
-![alt text](assets/supp-cropped/s19.png){: .def}
+![alt text](orthic/supp-cropped/s19.png){: .def}
 
 (page 3, line 1) Examples of other slurs are;
 
@@ -682,7 +682,7 @@ Lastly
 (17) The most important rule of all in reporting practice is never to use a mode or an (18) abbreviation that causes hesitation or waste of time, not to worry about trifles; and to practise (19) writing from dictation and transcribing till your notes become perfectly fluent and cursive and legible. (20) A study of-the examples which follow will probably be more useful than many pages of hints.
 <!-- cspell:enable -->
 
-![alt text](assets/supp-cropped/s20.png){: .def}
+![alt text](orthic/supp-cropped/s20.png){: .def}
 
 <!-- cspell:disable-next-line -->
 ### Specimen: Notes of a Speech by Lord Dufferin an St Andrews, Probably Reporting
@@ -700,7 +700,7 @@ He impressed upon them strongly the necessity of attending to their health, main
 Regarding the acquisition of languages, he was inclined to range himself on the side of those who would retain not only Latin but also Greek as an essential part of the education of every gentleman. Nay, if one were to be compulsorily admitted, he would prefer dropping Latin rather than Greek, for the literature of Greece had been the quarry out of which the brightest gems in the writings of their modern authors had been extracted. He adverted to the necessity of their acquiring a knowledge of, at all events, one modern European language, and there could not be any doubt that that language should be French, for not only was its literature the
 
 
-![alt text](assets/supp-cropped/s22.png){: .def}
+![alt text](orthic/supp-cropped/s22.png){: .def}
 
 Key to Page 2
 
@@ -712,7 +712,7 @@ With regard to public speaking, the first essential principle was undoubtedly pr
 
 His Lordship concluded by mentioning two further rules of conduct — namely, the cultivation of the spirit of justice, and, of the sentiment of chivalry. The secret of lifelong happiness was not, as was generally said, to keep one’s illusions as long as possible, but to preserve the conviction that one’s “illusions” were the only realities, and that their destruction was tantamount to their becoming the victims of a vain and empty dream. But with knightly purity and white-robed justice for their companions, the magic light would neither waver nor fade from their path.
 
-![alt text](assets/supp-cropped/s24.png){: .def}
+![alt text](orthic/supp-cropped/s24.png){: .def}
 
 ### Specimen: Verbatim Report of a Speech, Probably Reporting
 
@@ -728,7 +728,7 @@ With respect to our foreign affairs, there is always a certain difficulty and re
 
 <!-- cspell:disable-next-line -->But, at all events, whatever we may think of domestic affairs, with respect to Foreign affairs I will speak only of the present what I know; and with respect to the present I will say that there is not on the horizon a single speck of a cloud which contains within it anything injurious to the prospects of peace. In fact, it seems to me that the warfare of nations, if you are to judge by the interest they take in the subject, is slowly changing its object and its field, and that it is the industrial competition which chiefly occupies in these days the chancellaries and diplomacies. The great subjects of consideration are those Treaties of Commerce which are to expire next year; the great question is what tariffs will the various nations adopt with regard to each other. And though, with respect to material warfare, I think we can hold out to you the most promising anticipations, as far as our present prospects go, with respect to this industrial warfare, which has for its weapons protective legislation, and has for its prize the markets of various countries, I am afraid we must be content to occupy for a time a peculiar and isolated position.
 
-![alt text](assets/supp-cropped/s25.png){: .def}
+![alt text](orthic/supp-cropped/s25.png){: .def}
 
 ## Teaching Part One, Written by Stevens
 
@@ -738,35 +738,35 @@ W Stevens, 1896\
 [Teaching 1, Typed at orthic.shorthand.fun](https://orthic.shorthand.fun/teaching-pt1)\
 [Teaching 2, Typed at orthic.shorthand.fun](https://orthic.shorthand.fun/teaching-pt2)\
 [Teaching 1&2 in same file, Scanned at google books](https://www.google.ca/books/edition/The_teaching_of_orthic_shorthand/lGJlvMiWQfUC)\
-[Teaching 1, Scanned at orthic.shorthand.fun](https://orthic.shorthand.fun/assets/teaching/pt1/Teaching%20of%20Orthic%20Pt%201%201896%20Stevens.pdf)\
-[Teaching 2, Scanned at orthic.shorthand.fun](https://orthic.shorthand.fun/assets/teaching/pt2/Teaching%20of%20Orthic%20Pt%202%201896%20Stevens.pdf)\
+[Teaching 1, Scanned at orthic.shorthand.fun](https://orthic.shorthand.fun/orthic/teaching/pt1/Teaching%20of%20Orthic%20Pt%201%201896%20Stevens.pdf)\
+[Teaching 2, Scanned at orthic.shorthand.fun](https://orthic.shorthand.fun/orthic/teaching/pt2/Teaching%20of%20Orthic%20Pt%202%201896%20Stevens.pdf)\
 Teaching Part One is Fully Written, Ordinary and Abbreviated. Part Two is Reporting.  It has many examples of what happens if you don't follow the rules.\
 Rendered into Markdown and annotated by Jacob <!-- cspell:disable-next-line -->Moena.\
 Teaching has aged into Public Domain.
 
-![alt text](assets/teach-1-cropped/t100a.jpg){: .def}
-![alt text](assets/teach-1-cropped/t100b.jpg){: .def}
+![alt text](orthic/teach-1-cropped/t100a.jpg){: .def}
+![alt text](orthic/teach-1-cropped/t100b.jpg){: .def}
 
-![alt text](assets/teach-1-cropped/t101.jpg){: .def}
+![alt text](orthic/teach-1-cropped/t101.jpg){: .def}
 ### Preface
 
-![alt text](assets/teach-1-cropped/t102.jpg){: .def}
+![alt text](orthic/teach-1-cropped/t102.jpg){: .def}
 ### Lesson One
 
-![alt text](assets/teach-1-cropped/t103.jpg){: .def}
+![alt text](orthic/teach-1-cropped/t103.jpg){: .def}
 
 ### Lesson Two
 <!-- cspell:disable -->
 foot, reed, reid
 
-![alt text](assets/teach-1-cropped/t104.jpg){: .def}
+![alt text](orthic/teach-1-cropped/t104.jpg){: .def}
 
 demr, fear, year, Ealing, meal, mail\
 day, may\
 oar, Laon\
 ye, obey
 
-![alt text](assets/teach-1-cropped/t105.jpg){: .def}
+![alt text](orthic/teach-1-cropped/t105.jpg){: .def}
 
 ### Lesson Three
 
@@ -781,7 +781,7 @@ rh\
 rh\
 ph, sh
 
-![alt text](assets/teach-1-cropped/t106.jpg){: .def}
+![alt text](orthic/teach-1-cropped/t106.jpg){: .def}
 
 who\
 sp, ps, sps\
@@ -789,7 +789,7 @@ wo, ow\
 owing, owing, wd, wd\
 cow, cows\
 
-![alt text](assets/teach-1-cropped/t107.jpg){: .def}
+![alt text](orthic/teach-1-cropped/t107.jpg){: .def}
 
 ### Lesson Four
 
@@ -798,7 +798,7 @@ it\
 the\
 although
 
-![alt text](assets/teach-1-cropped/t108.jpg){: .def}
+![alt text](orthic/teach-1-cropped/t108.jpg){: .def}
 
 and\
 used, us'd\
@@ -810,7 +810,7 @@ useful, beautiful\
 -ity, -ly, pity, city, truly, duly\
 -less\
 
-![alt text](assets/teach-1-cropped/t109.jpg){: .def}
+![alt text](orthic/teach-1-cropped/t109.jpg){: .def}
 
 -ness\
 -ment\
@@ -822,7 +822,7 @@ useful, beautiful\
 
 ever
 
-![alt text](assets/teach-1-cropped/t110.jpg){: .def}
+![alt text](orthic/teach-1-cropped/t110.jpg){: .def}
 
 round, sound, count, counter, county, country
 
@@ -832,23 +832,23 @@ party
 
 ### Lesson Six
 
-![alt text](assets/teach-1-bits/t111.jpg){: .def}
+![alt text](orthic/teach-1-bits/t111.jpg){: .def}
 
 although\
 eve, given loved, evident, conceived, ever, 
 
-![alt text](assets/teach-1-bits/t12.jpg){: .def}
+![alt text](orthic/teach-1-bits/t12.jpg){: .def}
 
 give, love, rove\
 be-, be (dot), behold, been, better, best, by, bring, thing\
 
-![alt text](assets/teach-1-bits/t113.jpg){: .def}
+![alt text](orthic/teach-1-bits/t113.jpg){: .def}
 
 ### Lesson Seven
 
 <!-- cspell:disable-next-line -->I commend, different, difference, ultimo, interest, ight, 
 
-![alt text](assets/teach-1-bits/t114.jpg){: .def}
+![alt text](orthic/teach-1-bits/t114.jpg){: .def}
 
 foreign, age, magnify, take, taking, sake
 
@@ -856,13 +856,13 @@ foreign, age, magnify, take, taking, sake
 
 member, man
 
-![alt text](assets/teach-1-bits/t115.jpg){: .def}
+![alt text](orthic/teach-1-bits/t115.jpg){: .def}
 
 count, county, final, upper
 
 ### Lesson Nine
 
-![alt text](assets/teach-1-bits/t116.jpg){: .def}
+![alt text](orthic/teach-1-bits/t116.jpg){: .def}
 
 I should have been, with a view to, able to do so, as soon as
 
@@ -873,21 +873,21 @@ See Teaching Part One for Sources and Licenses.
 
 [Orthic Shorthand Site, Teaching Part Two](https://orthic.shorthand.fun/teaching-pt2)
 
-![alt text](assets/teach-2-cropped/t200front.jpg){: .def}
+![alt text](orthic/teach-2-cropped/t200front.jpg){: .def}
 
-![alt text](assets/teach-2-cropped/t200pref.jpg){: .def}
+![alt text](orthic/teach-2-cropped/t200pref.jpg){: .def}
 
-![alt text](assets/teach-2-cropped/t201.jpg){: .def}
+![alt text](orthic/teach-2-cropped/t201.jpg){: .def}
 
 Bible, but, it is probably that the baby will cry but I am not sure.
 
-![alt text](assets/teach-2-cropped/t202.jpg){: .def}
+![alt text](orthic/teach-2-cropped/t202.jpg){: .def}
 
 baby will cry but I am not sure.\
 was, I was, it was, that was, nothing was, if it was\
 I have, do have, will have, all that can be said we have said.
 
-![alt text](assets/teach-2-cropped/t203.jpg){: .def}
+![alt text](orthic/teach-2-cropped/t203.jpg){: .def}
 
 not having, not being\
 to have been, could have been, he might have had\
@@ -895,14 +895,14 @@ narrower, borrow, borrowing, sorrow, sorrowful\
 I think they might have been, he might have been\
 declare, digress, disciple, descend, indisputable
 
-![alt text](assets/teach-2-cropped/t204.jpg){: .def}
+![alt text](orthic/teach-2-cropped/t204.jpg){: .def}
 
 who, what, who was\
 did you say which it was, which might have been, they might have been, might have been, which might have been,\
 <!-- cspell:disable-next-line -->logical, diate, tiate\
 flourishing, polishing, varnishing
 
-![alt text](assets/teach-2-cropped/t205.jpg){: .def}
+![alt text](orthic/teach-2-cropped/t205.jpg){: .def}
 
 immediate, immediate, graduate, initiate, fade, graduated, actuated\
 remote, antidote, antidote\
@@ -910,7 +910,7 @@ workmanship, worship, fellowship, secretaryship\
 catalogue, prologue, zoological, phrenological\
 s, herbaceous, extraneous, expeditious
 
-![alt text](assets/teach-2-cropped/t206.jpg){: .def}
+![alt text](orthic/teach-2-cropped/t206.jpg){: .def}
 
 subvent, evidence, expediency, telegraph, criticism, otherwise\
 duty, beauty, lusty, canary, ordinary, story, conservatory\
@@ -920,13 +920,13 @@ count, county, profound, astounding\
 i, bite, exquisite, confide, deride\
 diminution, solution, confusion, collusion
 
-![alt text](assets/teach-2-cropped/t207.jpg){: .def}
+![alt text](orthic/teach-2-cropped/t207.jpg){: .def}
 
 laudanum, sodium
 
 ### General Abbreviations
 
-![alt text](assets/teach-2-cropped/t208.jpg){: .def}
+![alt text](orthic/teach-2-cropped/t208.jpg){: .def}
 
 probably, fully, fully\
 taught, daughter, fraught, laughter\
@@ -937,7 +937,7 @@ according, accord, record, recording\
 tomorrow, follow, narrow, borrow, sorrow\
 under
 
-![alt text](assets/teach-2-cropped/t209.jpg){: .def}
+![alt text](orthic/teach-2-cropped/t209.jpg){: .def}
 <!-- cspell:disable -->
 under, understand, blunder, thunder\
 undetermined, undiminishing\
@@ -946,26 +946,26 @@ cerning, concerning\
 paid, paid, laid
 <!-- cspell:enable -->
 
-![alt text](assets/teach-2-cropped/t210.jpg){: .def}
+![alt text](orthic/teach-2-cropped/t210.jpg){: .def}
 
 your, are, glad, people
 
-![alt text](assets/teach-2-cropped/t211.jpg){: .def}
+![alt text](orthic/teach-2-cropped/t211.jpg){: .def}
 
 in, in the, in the case of\
 anvil, endure, infirm
 
 
-![alt text](assets/teach-2-cropped/t212.jpg){: .def}
-![alt text](assets/teach-2-cropped/t213.jpg){: .def}
+![alt text](orthic/teach-2-cropped/t212.jpg){: .def}
+![alt text](orthic/teach-2-cropped/t213.jpg){: .def}
 
 
 ### The Lord's Prayer, Reporting, Stevens
 
 Our Father who art in Heaven, hallowed be Thy name. Thy kingdom come, thy will be done, on Earth as it is in Heaven. Give us this day our daily bread and forgive us our trespasses, as we forgive them who trespass against us and lead us not into temptation but deliver us from evil, for Thine is the kingdom, the power and the glory, for ever and ever, Amen.
 
-![alt text](assets/teach-2-cropped/t214.jpg){: .def}
-![alt text](assets/teach-2-cropped/t215.jpg){: .def}
+![alt text](orthic/teach-2-cropped/t214.jpg){: .def}
+![alt text](orthic/teach-2-cropped/t215.jpg){: .def}
 
 ### Mr Gladstone at Liverpool, Reporting, Stevens
 
@@ -976,15 +976,15 @@ I have listened, My Lord Mayor, with the warmest sympathy to the speeches of tho
 
 Orthographic Cursive Shorthand (Orthic); The Cambridge System; Revised, Extended and Improved\
 Hugh L Callendar; E Clarey, 1911\
-[Scanned at orthic.shorthand.fun under Resources](https://orthic.shorthand.fun/assets/teaching/pt2/Teaching%20of%20Orthic%20Pt%202%201896%20Stevens.pdf)\
+[Scanned at orthic.shorthand.fun under Resources](https://orthic.shorthand.fun/orthic/teaching/pt2/Teaching%20of%20Orthic%20Pt%202%201896%20Stevens.pdf)\
 [Scanned at National Archives of Australia](https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=3408323)\ 
 Some of Clarey's explanations and examples are good. Some of his additions and changes are not. His penmanship style is very different, and worth experimenting with.
 Revised has aged into Public Domain.
 
 All the specimens of shorthand have been taken from "The Idle Thoughts of an Idle Fellow," by Jerome K Jerome. Transcript from [Project Gutenberg](https://www.gutenberg.org/files/849/).
 
-![alt text](assets/revised-cropped/r01.jpg){: .def}
-![alt text](assets/revised-cropped/r02.jpg){: .def}
+![alt text](orthic/revised-cropped/r01.jpg){: .def}
+![alt text](orthic/revised-cropped/r02.jpg){: .def}
 
 ### Alphabet
 
@@ -994,7 +994,7 @@ absent, opera, back, bib, centre, mimic, dirty, wind, enter, line, fasten, calf,
 
 odd, coo, peep, pup
 
-![alt text](assets/revised-cropped/r03.jpg){: .def}
+![alt text](orthic/revised-cropped/r03.jpg){: .def}
 
 ### General Rules
 
@@ -1003,7 +1003,7 @@ dirge, faiths, serpent\
 law-suit, lawsuit, bagpipes\
 Jew, Wales, England, S.E., L.S.W.R.
 
-![alt text](assets/revised-cropped/r04.jpg){: .def}
+![alt text](orthic/revised-cropped/r04.jpg){: .def}
 
 ### Compound Characters
 
@@ -1020,7 +1020,7 @@ SCR: scrap, shrink, push, wash\
 SW: swam, swear, answer\
 TH: this, threw, worth, faith\
 
-![alt text](assets/revised-cropped/r05.jpg){: .def}
+![alt text](orthic/revised-cropped/r05.jpg){: .def}
 
 WH: whose, when, chose, chin\
 WR: wring, thing\
@@ -1042,7 +1042,7 @@ yea, deaf, team, team, veal, veal\
 bead\
 sneak, seas, peat, beauty
 
-![alt text](assets/revised-cropped/r06.jpg){: .def}
+![alt text](orthic/revised-cropped/r06.jpg){: .def}
 
 peel, pull, rein, run\
 grief, gruff\
@@ -1065,7 +1065,7 @@ oys, cloys ,employs\
 ps, psalm, psychic, caps, strips\
 sp, spire, spear, lisps, wasps
 
-![alt text](assets/revised-cropped/r07.jpg){: .def}
+![alt text](orthic/revised-cropped/r07.jpg){: .def}
 
 ### How to Write and Join the Characters
 
@@ -1087,7 +1087,7 @@ h, ch, hat, chat, hd, hg, hs, hy
 
 i,
 
-![alt text](assets/revised-cropped/r08.jpg){: .def}
+![alt text](orthic/revised-cropped/r08.jpg){: .def}
 
 j,
 
@@ -1108,7 +1108,7 @@ o, oa, coat, cot, oe, oi, ou, oy
 
 <!-- cspell:disable-next-line -->p, ph, ph, phl, phr, phth, pl, pr, pt, pth, pw
 
-![alt text](assets/revised-cropped/r09.jpg){: .def}
+![alt text](orthic/revised-cropped/r09.jpg){: .def}
 
 p, s, speck, trips, cusps
 
@@ -1126,7 +1126,7 @@ v, ste, view, stew
 
 w, wd, wh, wk, wl, wn, wr, th, ws, saws, news, wy, snowy, sinewy, dewy
 
-![alt text](assets/revised-cropped/r10.jpg){: .def}
+![alt text](orthic/revised-cropped/r10.jpg){: .def}
 
 x, xc, xch, xh, xp, xqu, xt
 
@@ -1141,7 +1141,7 @@ I think myself that I could keep out of bed all right if I once got out. It is t
 
 It is a strange thing this bed, this mimic grave, where we stretch our tired limbs and sink away so quietly into the silence and rest. "O bed, O bed, delicious bed, that heaven on earth to the weary head," as sang poor Hood, you are a kind old nurse to us fretful boys and girls. Clever and foolish, naughty and good, you take us all in your motherly lap and hush our wayward crying. The strong man
 
-![alt text](assets/revised-cropped/r11.jpg){: .def}
+![alt text](orthic/revised-cropped/r11.jpg){: .def}
 
 full of care—the sick man full of pain—the little maiden sobbing for her faithless lover—like children we lay our aching heads on your white bosom, and you gently soothe us off to by-by.
 
@@ -1163,7 +1163,7 @@ flies, tries, said, drier
 mis, ms, misuse, mislay, misnomer\
 trans, trs, transfer, transmit, transcript
 
-![alt text](assets/revised-cropped/r12.jpg){: .def}
+![alt text](orthic/revised-cropped/r12.jpg){: .def}
 
 ### Terminations
 <!-- cspell:disable -->
@@ -1190,20 +1190,20 @@ tch, ch, fetch, match, crutch
 <!-- cspell:enable -->
 
 
-![alt text](assets/revised-cropped/r13.jpg){: .def}
+![alt text](orthic/revised-cropped/r13.jpg){: .def}
 
 
 ### Abbreviations for Common Words
 
 a, an, able, about, above, after, already, also, always, am, amount, anger, answer, any, anyone, are, are not, be, beg, big, body, but, both, came, come, can, can’t, child, could, course, court, dear, do, does, down, even, for, form, forthwith, found, friend, from, further, general, gentleman, gentlemen, good, great, had, half, have, having, into, like, made, might, more, most, much, must, never, not, note, nothing, of, on, once, one, out, over, perhaps, right, rightful, round, same, some, self, shall, she, should, something, state, to, under, very, verify, weak, week, were, what, which, whom, with, without, would, young, youngster, you, yours, youth
 
-![alt text](assets/revised-cropped/r14.jpg){: .def}
+![alt text](orthic/revised-cropped/r14.jpg){: .def}
 
 ### On Cats and Dogs
 
 Can you remember, reader, when you and I felt something of the same sort of thing? Can you remember those glorious days of fresh young manhood—how, when coming home along the moonlit road, we felt too full of life for sober walking, and had to spring and skip, and wave our arms, and shout till belated farmers' wives thought—and with good reason, too—that we were mad, and kept close to the hedge, while we stood and laughed aloud to see them scuttle off so fast and made their blood run cold with a wild parting whoop, and the tears came, we knew not why? Oh, that magnificent young LIFE! that crowned us kings of the earth; that rushed through every tingling vein till we seemed to walk on air; that thrilled through our throbbing brains and told us to go forth and conquer the whole world; that welled up in our young hearts till we longed to stretch out our arms and gather all the toiling men and women and the little children to our breast and love them all—all. Ah! they were grand days, those deep, full days, when our coming life, like an unseen organ, pealed strange, <!-- cspell:disable -->yearnful<!-- cspell:enable --> music in our ears, and our young blood cried out like a war-horse for the battle. Ah, our pulse beats slow and steady now, and our old joints are rheumatic, and we love our easy-chair and pipe and sneer at boys' enthusiasm. But oh for one brief moment of that god-like life again!
 
-![alt text](assets/revised-cropped/r15.jpg){: .def}
+![alt text](orthic/revised-cropped/r15.jpg){: .def}
 
 ### Mode 1, Prefixes
 
@@ -1215,7 +1215,7 @@ be, before, because, befall, beset, be, been, being, than, better, best, by\
 per, pre, pro, person, present, proclaim, persecute, prosecute, promise, premise, profane, profess, \
 super, supra, hyper, superfine, supralinear\
 
-![alt text](assets/revised-cropped/r16.jpg){: .def}
+![alt text](orthic/revised-cropped/r16.jpg){: .def}
 
 pri, pur, primary, private, purchase, purvey\
 para, peri, parallel, period, perimeter
@@ -1233,7 +1233,7 @@ com, con, compose, comparative, comprehend, preconceived, I conceive, incompeten
 
 <!-- cspell:disable-next-line -->magna, mague, magni, magnanimity, magnetic, magnify
 
-![alt text](assets/revised-cropped/r17.jpg){: .def}
+![alt text](orthic/revised-cropped/r17.jpg){: .def}
 
 
 ### Mode 3, Terminations
@@ -1249,7 +1249,7 @@ severe, reign, design, benevolent, benevolent, prerogative, regular, reverend, s
 
 It is a most remarkable thing. I sat down with the full intention of writing something clever and original; but for the life of me I can't think of anything clever and original—at least, not at this moment. The only thing I can think about now is being hard up. I suppose having my hands in my pockets has made me think about this. I always do sit with my hands in 
 
-![alt text](assets/revised-cropped/r18.jpg){: .def}
+![alt text](orthic/revised-cropped/r18.jpg){: .def}
 
 my pockets except when I am in the company of my sisters, my cousins, or my aunts; and they kick up such a shindy—I should say expostulate so eloquently upon the subject—that I have to give in and take them out—my hands I mean. The chorus to their objections is that it is not gentlemanly. I am hanged if I can see why. I could understand its not being considered gentlemanly to put your hands in other people's pockets (especially by the other people), but how, O ye sticklers for what looks this and what looks that, can putting his hands in his own pockets make a man less gentle? Perhaps you are right, though. Now I come to think of it, I have heard some people grumble most savagely when doing it. But they were mostly old gentlemen. We young fellows, as a rule, are never quite at ease unless we have our hands in our pockets. We are awkward and shifty. We are like what a music-hall Lion <!-- cspell:disable --> Comique <!-- cspell:enable --> would be without his opera-hat, if such a thing can be imagined. But let us put our hands in our trousers pockets, and let there be some small change in the right-hand one and a bunch of keys in the left, and we will face a female post-office clerk.
 
@@ -1257,7 +1257,7 @@ It is a little difficult to know what to do with your hands, even in your pocket
 
 I can speak with authority on the subject of being hard up. I have been a provincial actor.
 
-![alt text](assets/revised-cropped/r19.jpg){: .def}
+![alt text](orthic/revised-cropped/r19.jpg){: .def}
 
 ### General Method of Abbreviation
 
@@ -1272,7 +1272,7 @@ able, ble, liable, payable, bibles, table, tab\
 acy, asy, curacy, diplomacy, embassy, easy\
 <!-- cspell:disable-next-line -->acity, capacity, pertinacity, veracity
 
-![alt text](assets/revised-cropped/r20.jpg){: .def}
+![alt text](orthic/revised-cropped/r20.jpg){: .def}
 <!-- cspell:disable -->
 ary, ory, elementary, contrary, conservatory\
 bility, ability, affability, insensibility\
@@ -1296,7 +1296,7 @@ ying, conveying, crying, dying, flying
 
 <!-- cspell:enable -->
 
-![alt text](assets/revised-cropped/r21.jpg){: .def}
+![alt text](orthic/revised-cropped/r21.jpg){: .def}
 
 <!-- cspell:disable -->
 ade, ate, made, date\
@@ -1314,7 +1314,7 @@ dd, td
 
 <!-- cspell:enable -->
 
-![alt text](assets/revised-cropped/r22.jpg){: .def}
+![alt text](orthic/revised-cropped/r22.jpg){: .def}
 
 ### Examples of Abbreviations
 
@@ -1322,7 +1322,7 @@ exception, except, adjust, as just, remember, member, party, particular, part, c
 
 accord, according, advantage, afraid, afternoon, announce, apparent, appropriate, arrange, back, background, baptise, baptist, beautiful, believe, bishop, boy, breech, breach, bread, caught, command, commence, comment, common, commonwealth, concerning, consideration, consult, consultation, counter, country, county, dark, darkness, difference, different, difficult, each, eat, else, where, endeavor, except, exception, executor, exercise, expect, favor, female, foreign, forgive, glorify, grade, hand, happy, help, high, him, his, horrify, importance, important, individual, insult, interest, joy, just, justice, king, kingdom, know, known, knowledge, lady, ladyship, language, large, largest, laughter, lead, least, letter, little, lord, mad, male, make, meek, member, morning, mortgage, nearest, necessary
 
-![alt text](assets/revised-cropped/r23.jpg){: .def}
+![alt text](orthic/revised-cropped/r23.jpg){: .def}
 
 <!-- cspell:disable-next-line -->neighbor, nevertheless, next, nor, notwithstanding, number, obedient, object, owner, opportunity, paper, parade, particular, party, partly, peculiar, people, pupil, philo-, philosophy, plaintiff, practice, practice, practical, practise, preach, preacher, property, public, publish, quiet, quietness, report, result, satisfy, satisfactory, saviour, scarcely, selves, serves, serve, servant, short, shorthand, signify, signification, sir, sirs, solicitor, sometimes, source, speak, special, spirit, spect, stage, stake, strong, strength, subject, such, such as, suchas, superior, toy, treacherous, trust, trustee, voyage, wisdom, word, work, yeoman
 
@@ -1330,7 +1330,7 @@ accord, according, advantage, afraid, afternoon, announce, apparent, appropriate
 
 I say, I am not, we have had, as is, there is, to do, to be so, he does not, it should be, as it was, in the, much more, of the, should not do, I shall be very, this is, out of, it is not, as if, with a, by the, that the, to the, we are, as long as, as much as, it is not so, there is no more.
 
-![alt text](assets/revised-cropped/r24.jpg){: .def}
+![alt text](orthic/revised-cropped/r24.jpg){: .def}
 
 
 
@@ -1340,7 +1340,7 @@ By the way, it never does come except in the evening. In the sun-time, when the 
 
 But, as a rule, it is not trouble that makes us melancholy. The actuality is too stern a thing for sentiment. We linger to weep over a picture, but from the original we should quickly turn our eyes away. There is no pathos in real misery: no luxury in real grief. We do not toy with sharp swords nor hug a gnawing fox to our breast for choice. When a man or woman loves to brood over a sorrow and takes care to keep it green in their memory, you may be sure it is no longer a pain to them. However they may have suffered from it at first, the recollection has become by then a pleasure. Many dear old ladies who daily look at tiny shoes lying in lavender-scented drawers, and weep as they think of the tiny feet whose toddling march is done, and sweet-faced young ones who place each night beneath their pillow some lock that once curled on a boyish head that the salt 
 
-![alt text](assets/revised-cropped/r25.jpg){: .def}
+![alt text](orthic/revised-cropped/r25.jpg){: .def}
 
 waves have kissed to death, will call me a nasty cynical brute and say I'm talking nonsense; but I believe, nevertheless, that if they will ask themselves truthfully whether they find it unpleasant to dwell thus on their sorrow, they will be compelled to answer "No." Tears are as sweet as laughter to some natures. The proverbial Englishman, we know from old chronicler Froissart, takes his pleasures sadly, and the Englishwoman goes a step further and takes her pleasures in sadness itself.
 
@@ -1349,7 +1349,7 @@ I am not sneering. I would not for a moment sneer at anything that helps to keep
 <!-- cspell:disable-next-line -->I am glad when I see Regret walked with as a friend—glad because I know the saltness has been washed from out the tears, and that the sting must have been plucked from the beautiful face of Sorrow ere we dare press her pale lips to ours. Time has laid his healing hand upon the wound when we can look back upon the pain we once fainted under and no bitterness or despair rises in our hearts. The burden is no longer heavy when we have for our past troubles only the same sweet mingling of pleasure and pity that we feel when old knight-hearted Colonel Newcome answers "adsum" to the great roll-call, 
 
 
-![alt text](assets/revised-cropped/r26.jpg){: .def}
+![alt text](orthic/revised-cropped/r26.jpg){: .def}
 
 ### Notes on Reporting
 
@@ -1362,7 +1362,7 @@ dev, div, devote, divulge, develop, devil, dive, divide\
 ing, bring, singing, mingle\
 x, axiom, excite, export, extent
 
-![alt text](assets/revised-cropped/r27.jpg){: .def}
+![alt text](orthic/revised-cropped/r27.jpg){: .def}
 
 h, hasten, hospital, heat, home, adhere, adhesion, addition, had, history\
 silent letters, straight, eight, taught, phthisic, rhyme, buy, blackguard\
@@ -1373,7 +1373,7 @@ silent letters, straight, eight, taught, phthisic, rhyme, buy, blackguard\
 dead, did, dedicate, deduct, candidate, fitted, raided, detach, detain, determine, detriment, advent, transact, enacts, exacted, action, monomania, money, many, memory, animal, economy\
 experience, experiment, great, fellow, pillow, follow, tomorrow, to-morrow, sorrow, swallow, tallow, to allow, fall off, far off, solar, narrow, sparrow, coral, alcohol, chloroform, confusion, deputy, duty, instead, until
 
-![alt text](assets/revised-cropped/r28.jpg){: .def}
+![alt text](orthic/revised-cropped/r28.jpg){: .def}
 
 t, th, heath, pith, month, wealth, hearth, mirth\
 short vowels, earnest, forest, meadow, modesty, remedy, shadow, caper, manner, national, nominal, personal, upper\
@@ -1389,7 +1389,7 @@ kept, insert, said
 arity, erity, evity, icity, idity, ivity, hilarity, celerity, brevity, felicity, solidity, activity\
 parity, pity, polarity, polity, privity, principality
 
-![alt text](assets/revised-cropped/r29.jpg){: .def}
+![alt text](orthic/revised-cropped/r29.jpg){: .def}
 <!-- cspell:disable -->
 ector, essor, ictor, itor, utor, collector, assessor, victor, editor, persecutor, coadjutor\
 efy, ify, humefy, gratify, defy, defend, glorify, signify, magnify\
@@ -1410,7 +1410,7 @@ compulsion, compunction, discursion, discussion, expulsion, expunction, fusion, 
 <!-- cspell:enable -->
 
 
-![alt text](assets/revised-cropped/r30.jpg){: .def}
+![alt text](orthic/revised-cropped/r30.jpg){: .def}
 
 #### Intersection
 <!-- cspell:disable -->
@@ -1425,7 +1425,7 @@ caseous, capitious, deciduous, deceptious, fatuous, factious, innocuous, innoxio
 easance, escence, icence, isance, ittance, iscence, istance, istence, malfeasance, excrescence, reticence, nuisance, quittance, reminiscence, distance, existence\
 defeasance, defiance
 <!-- cspell:enable -->
-![alt text](assets/revised-cropped/r31.jpg){: .def}
+![alt text](orthic/revised-cropped/r31.jpg){: .def}
 
 but I can't, there isn't, I shall, we should, Irish descent\
 coalescent, rapturous, and shall, so we can't
@@ -1441,7 +1441,7 @@ which will, he will, we will,  much will\
 let us, you will, you are, he is, they will, as soon as, so as, those
 
 
-![alt text](assets/revised-cropped/r32.jpg){: .def}
+![alt text](orthic/revised-cropped/r32.jpg){: .def}
 who are, in every respect, never more, for evermore\
 <!-- cspell:disable-next-line -->it is said, if further, they are right, it will last, good-day, goodday, many years' standing\
 I took, it took, I tried, it tried, could do, did do, good reasons\
@@ -1453,7 +1453,7 @@ whatsoever things are true, whatsoever things are honest, whatsoever things are 
 
 they, if they say so they but tell the truth
 
-![alt text](assets/revised-cropped/r33.jpg){: .def}
+![alt text](orthic/revised-cropped/r33.jpg){: .def}
 
 have, has, you will have heard, what have we said, he has sent it, why has he done it\
 be, when will he be ready, he will be here\
@@ -1464,7 +1464,7 @@ give me, take him, the judge said\
 could be seen, would be done, to be put, we have had\
 who are they who say this, they have said, if they be put, they disappointed us, if they have disagreed, if they be disallowed, that which they say
 
-![alt text](assets/revised-cropped/r34.jpg){: .def}
+![alt text](orthic/revised-cropped/r34.jpg){: .def}
 
 ### Figures
 hundred, hundred thousand, million, hundred million, 100, 100,000, 1,000,000, 100,000,000\
@@ -1475,33 +1475,33 @@ Bible verses, 2 Kings 3rd ch 5th v , II kings 3:5, I John 4:6
 
 abbreviate, abrupt, abstract, absurd, accomplish, acquaint, acquiesce, acquisition, adequate, advertisement, affair, aggress, agree, agriculture, agricultural, alternative, ambiguity, ambiguous, ambition, animadvert, anniversary, antagonism, antagonist, antagonistic, appear, appearance, appertain, application, appreciate, apprehension, arbitrary, arbitrate, archbishop, assault, assimilate, astonishment, atmosphere, attainment, attention, attentive, attract, audience, auxiliary, average, avoid, balance, bankrupt, bankruptcy
 
-![alt text](assets/revised-cropped/r35.jpg){: .def}
+![alt text](orthic/revised-cropped/r35.jpg){: .def}
 
 <!-- cspell:disable-next-line -->battalion, benefit, between, beyond, bitter, brag, brig, breechloader, british, budget, business, biz, christian, cabinet capable, capital, captain, careful, catechise, catechism, catholic, cavalry, celebrate, celebrity, celibacy, celibate, century, certain, certainty, challenge, character, chemical, chemist, christ, christen, congregate, consecutive, consequence, consequent, contingency, contingent, controversy, controversial, convenient, co-operate, cooperate, corporation, corrupt, council, counsel, convenant, creak, creek, credit, cross-examine, crouch, cultivate, culture, cushion, custody, decent, decree, default, defence, definite, degree, delinquency, delinquent, democrat, democratic, describe, description, diabolical, digress, diminish, distinct, distract, district, domestic, domesticate, doubt, dozen, drag, dress, duct
 
-![alt text](assets/revised-cropped/r36.jpg){: .def}
+![alt text](orthic/revised-cropped/r36.jpg){: .def}
 
 <!-- cspell:disable-next-line -->dwell, dynamite, dynasty, ecclesiastic, ecclesiastical, educate, embrace, enormous, entertain, entertainment, enthusiasm, enthusiastic, episcopal, episcopalian, equal, esquire, essential, establish, exaggerate, example, exhaust, expenditure, extemporaneous, extempore, extemporise, extinct, extinguish, extract, extravagance, extravagant, extreme, facilitate, facility, fact, faculty, familiar, farce, farcical, feminine, finance, financial, free, frequent, frequency, fulfil, funeral, furnish, furniture, future, futurition, generation, genuine, grace, gradual, graduate, grave, gravely, gravy, greek, growth, harass, hazard, health, hedge, hesitate, hold, holy, hope, horizon, ignore, ignorance, ignorant, immediate, imperturbable, impregnable, incidence, incognito, indefatigable, independence, independent, indispensable, inevitable, inexcusable, inexorable, inscription, insistance, insistant, instinct, insurmountable, integrated, integrity, intelligence, intelligent, interrupt, introduction, kill, knight
 
 
 
-![alt text](assets/revised-cropped/r37.jpg){: .def}
+![alt text](orthic/revised-cropped/r37.jpg){: .def}
 
 <!-- cspell:disable-next-line -->last, latest, latin, latitude. laudanum, legible, legislate, liberal, liberty, license, licentiate, lieutenant, literal, literary, literature, local, localise, magazine, majesty, major, manufacture, manuscript, market, marksman, mathematics, mathematical, meanwhile, measure, melody, memorandum, meteor, method, metropolis, metropolitan, microscope, microscopical, military, militia, mischief, mischievous, modern, monopoly, monopolise, moreover, municipal, mutilate, mystery, nature, navigate, necessity, necessitate, obscure, obvious, occupy, omit, omnipotence, omnipotent, opposite, organize, original, originate, orthodox, parliament, parochial, parody, paroxysm, passenger, path, pension, perpendicular, perpetual, perpetuate, philanthropy, philanthropic, pysiognomy, please, pleasure, plenipotentiary, policy, political, popular, populate, population, position, possess, possible, post-office, postoffice, post office, poverty, prejudice, preliminary, preserve press, principal, principle, privilege, prize, probable, 
 
 
-![alt text](assets/revised-cropped/r38.jpg){: .def}
+![alt text](orthic/revised-cropped/r38.jpg){: .def}
 
 <!-- cspell:disable-next-line -->purpose, purport, put, qualify, quality, quarter, question, questionable, reason, reasons, recent, reciprocate, recognise, refer, reference, regard, regular, regulate, relate, relinquish, remain, remark, remunerate, repugnance, repugnant, return, revenue, reverberate, routine, rule, science, separate, shown, seek, sick, significance, significant, similar, simple, singular, situate, skill, small, spasm, speculate, speculation, strange, stranger, strychnine, subordinate, subsequent, success, suffice, sufficient, suppose, supposition, surprise, suspicion, suspicious, sympathy, sympathise, system, systematic, tabernacle, tantamount, teetotal, temper, temperate, temperature, temporary, thanksgiving, town, transmission, treasure, treason, unanimity, unanimous, uninfluential, university, upon, utilise, utility, valuable, vapor, variety, various, vary, vegetable, vegetate, velvet, vengeance, venom, verbatim, vice versa, vice-versa, visible, visit, wait, warfare, welfare, wholesale, worth, yesterday, yield
 
-![alt text](assets/revised-cropped/r39.jpg){: .def}
+![alt text](orthic/revised-cropped/r39.jpg){: .def}
 
 ### Some Phrases
 
 able to put, absolutely necessary, and are, and as if, and by, and in, and is not, and the, and the contrary, as far as, as it is, as many as are, as many as possible, as soon as possible, as to the, as well as, be able to, because it is, by a, by and by, by the by, by means of, by which they are, chancellor of the exchequer, christ jesus, everywhere else, for my own part, for the purpose of, having regard to, her majesty, his majesty, his own, his own sake, house of commons, house of lords, house of parliament, house of representatives, how many, in a , in all, in all respects, inasmuch as, in as much as, in order to do , in other words, in proportion, in the first place, in the next place, in the second place, leader of hte house, local government, may the, may be so, might have the, must see, my own, of a, of our, of course it is not expected, on the contrary, peculiar circumstances, per annum, reform bill, right on baronet, right or wrong, secretary for home affairs
 
 
-![alt text](assets/revised-cropped/r40.jpg){: .def}
+![alt text](orthic/revised-cropped/r40.jpg){: .def}
 
 secretary of state, shall give shall go, should be able to, so far as , so much, that is not so, that it was, that it was not, that they, that which, that you can, there was, there were, there would, they are, to be able to say, to give him, to give them, to you, what are, what was, what were, what were the, what were the reasons, what were their reasons, which he, which he did, which he is , which he says, which he could, which he could do, which he would, which he would do, which they, with a view to, with respect to, would have
 
@@ -1510,7 +1510,7 @@ secretary of state, shall give shall go, should be able to, so far as , so much,
 
 A friend came to me the other day and urged me very eloquently to learn some wonderful system by which you never forgot anything. I don't know why he was so eager on the subject, unless it be that I occasionally borrow an umbrella and have a knack of coming out, in the middle of a game of whist, with a mild "Lor! I've been thinking all along that clubs were trumps." I declined the suggestion, however, in spite of the advantages he so attractively set forth. I have no wish to remember everything. There are many things in most men's lives that had better be forgotten. There is that time, many years ago, when we did not act quite as honorably, quite as uprightly, as we perhaps should have done—that unfortunate deviation from the path of strict probity we once committed, and in which, more unfortunate still, we were found out—that act of folly, of 
 
-![alt text](assets/revised-cropped/r41.jpg){: .def}
+![alt text](orthic/revised-cropped/r41.jpg){: .def}
 
 meanness, of wrong. Ah, well! we paid the penalty, suffered the maddening hours of vain remorse, the hot agony of shame, the scorn, perhaps, of those we loved. Let us forget. Oh, Father Time, lift with your kindly hands those bitter memories from off our overburdened hearts, for griefs are ever coming to us with the coming hours, and our little strength is only as the day.
 
@@ -1518,7 +1518,7 @@ Not that the past should be buried. The music of life would be mute if the chord
 
 Ah me! the world grows very full of ghosts as we grow older. We need not seek in dismal church-yards nor sleep in moated granges to see the shadowy faces and hear the rustling of their garments in the night. Every house, every room, every creaking chair has its own particular ghost. They haunt the empty chambers of our lives, they throng around us like dead leaves whirled in the autumn wind. Some are living, some are dead. We know not. We clasped their hands once, loved them, quarreled with them, laughed with them, told them our thoughts and hopes and aims, as they told us theirs, till it seemed our very hearts had joined in a grip that would defy the puny power of Death. They are gone now; lost to us forever. Their eyes will never look into ours again and their voices we shall never hear. Only their ghosts come to us and talk with us. We see them, dim and shadowy, through our tears. We stretch our yearning hands to them, but they are air.
 
-![alt text](assets/revised-cropped/r42.jpg){: .def}
+![alt text](orthic/revised-cropped/r42.jpg){: .def}
 
 Ghosts! They are with us night and day. They walk beside us in the busy street under the glare of the sun. They sit by us in the twilight at home. We see their little faces looking from the windows of the old school-house. We meet them in the woods and lanes where we shouted and played as boys. Hark! cannot you hear their low laughter from behind the blackberry-bushes and their distant whoops along the grassy glades? Down here, through the quiet fields and by the wood, where the evening shadows are lurking, winds the path where we used to watch for her at sunset. Look, she is there now, in the dainty white frock we knew so well, with the big bonnet dangling from her little hands and the sunny brown hair all tangled. Five thousand miles away! Dead for all we know! What of that? She is beside us now, and we can look into her laughing eyes and hear her voice. She will vanish at the stile by the wood and we shall be alone; and the shadows will creep out across the fields and the night wind will sweep past moaning. Ghosts! they are always with us and always will be while the sad old world keeps echoing to the sob of long good-bys, while the cruel ships sail away across the great seas, and the cold green earth lies heavy on the hearts of those we loved.
 
@@ -1526,7 +1526,7 @@ But, oh, ghosts, the world would be sadder still without you. Come to us and spe
 
 Memory is a rare ghost-raiser. Like a haunted house, its walls are ever echoing to unseen feet. Through the broken casements we watch the flitting shadows of the dead, and the saddest shadows of them all are the shadows of our own 
 
-![alt text](assets/revised-cropped/r43.jpg){: .def}
+![alt text](orthic/revised-cropped/r43.jpg){: .def}
 
 dead selves.
 
@@ -1540,7 +1540,7 @@ I like to sit and have a talk sometimes with that odd little chap that was mysel
 
 We don't talk much at first, but look at one another; I down at his curly hair and little blue bow, he up sideways at me as he trots. And some-how I fancy the shy, round eyes do not altogether approve of me, and he heaves a little sigh, as though he were disappointed. But after awhile his bashfulness wears off and he begins to chat. He tells me his favorite fairy-tales, he can do up to six times, and he has a guinea-pig, 
 
-![alt text](assets/revised-cropped/r44.jpg){: .def}
+![alt text](orthic/revised-cropped/r44.jpg){: .def}
 
 and pa says fairy-tales ain't true; and isn't it a pity? 'cos he would so like to be a knight and fight a dragon and marry a beautiful princess. But he takes a more practical view of life when he reaches seven, and would prefer to grow up be a bargee, and earn a lot of money. Maybe this is the consequence of falling in love, which he does about this time with the young lady at the milk shop aet. six. (God bless her little ever-dancing feet, whatever size they may be now!) He must be very fond of her, for he gives her one day his chiefest treasure, to wit, a huge pocket-knife with four rusty blades and a corkscrew, which latter has a knack of working itself out in some mysterious manner and sticking into its owner's leg. She is an affectionate little thing, and she throws her arms round his neck and kisses him for it, then and there, outside the shop. But the stupid world (in the person of the boy at the cigar emporium next door) jeers at such tokens of love. Whereupon my young friend very properly prepares to punch the head of the boy at the cigar emporium next door; but fails in the attempt, the boy at the cigar emporium next door punching his instead.
 

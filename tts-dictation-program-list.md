@@ -1,7 +1,7 @@
 ---
 layout: default
 title: CSW Dictation Program List
-rev: 2026-12-04, WIP, formal tracking not started
+rev: 2026-12-06, WIP, formal tracking not started
 ---
 
 # Dictation Program List
@@ -25,6 +25,8 @@ Some are just interfaces to software that's often part of the browser or operati
 All programs work in English. Some may work in other languages but not be marked as such.
 
 See [below](#speed-choice) for notes on choosing a speed.
+
+Todo : can it work fully offline? for privacy reasons
 
 
 ### A Note on Calibration
@@ -158,6 +160,14 @@ todo: Summarize features
 `Target WPM = (Recorded WPM) x (Playback Speed in %) / 100%`
 Rearranged:
 `Playback Speed in % = (Target WPM) / (Recorded WPM) x 100%`
+
+### Cepstral
+
+- Last checked many, many years ago.
+- It had an option to download the speech engine and be entirely offline.
+- Low speeds were only achievable by adding code to the text, as for Balabolka.
+- It had the option of saving the results as mp3 files.
+- It may have changed a lot since then.
 
 ### Qwertysteno
 

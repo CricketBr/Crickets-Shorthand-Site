@@ -48,7 +48,7 @@ Callendar wrote the Manual in 1891, then, instead of updating it, he published t
 
 This book addresses the first deficiency, hopefully without creating too much more confusion. It does so by consolidating all the rules from all the earlier books, except some that are only in the Reporting Style. It is *not* intended as an introduction to Orthic. The Manual or Revised is best for that. (I recommend the Manual, and anything Revised does differently just feels wrong to anyone who started with the Manual.)
 
-[Cricket's Shorthand Course](cr-shorthand-course.md) will help with the second deficiency.
+[Cricket's Shorthand Course](course/cr-shorthand-course.md) will help with the second deficiency.
 
 
 Hopefully it creates more clarity than confusion.
@@ -138,8 +138,8 @@ W Stevens, 1896\
 [Teaching 1, Typed at orthic.shorthand.fun](https://orthic.shorthand.fun/teaching-pt1)\
 [Teaching 2, Typed at orthic.shorthand.fun](https://orthic.shorthand.fun/teaching-pt2)\
 [Teaching 1&2 in same file, Scanned at google books](https://www.google.ca/books/edition/The_teaching_of_orthic_shorthand/lGJlvMiWQfUC)\
-[Teaching 1, Scanned at orthic.shorthand.fun](https://orthic.shorthand.fun/assets/teaching/pt1/Teaching%20of%20Orthic%20Pt%201%201896%20Stevens.pdf)\
-[Teaching 2, Scanned at orthic.shorthand.fun](https://orthic.shorthand.fun/assets/teaching/pt2/Teaching%20of%20Orthic%20Pt%202%201896%20Stevens.pdf)\
+[Teaching 1, Scanned at orthic.shorthand.fun](https://orthic.shorthand.fun/orthic/teaching/pt1/Teaching%20of%20Orthic%20Pt%201%201896%20Stevens.pdf)\
+[Teaching 2, Scanned at orthic.shorthand.fun](https://orthic.shorthand.fun/orthic/teaching/pt2/Teaching%20of%20Orthic%20Pt%202%201896%20Stevens.pdf)\
 Teaching Part One is Fully Written, Ordinary and Abbreviated. Part Two is Reporting.  It has many examples of what happens if you don't follow the rules.\
 <!-- cspell:disable-next-line -->Rendered into Markdown and annotated by Jacob Moena.\
 Teaching has aged into Public Domain.
@@ -148,7 +148,7 @@ Teaching has aged into Public Domain.
 **Revised, Extended and Improved**\
 Orthographic Cursive Shorthand (Orthic); The Cambridge System; Revised, Extended and Improved\
 Hugh L Callendar; E Clarey, 1911\
-[Scanned at orthic.shorthand.fun under Resources](https://orthic.shorthand.fun/assets/teaching/pt2/Teaching%20of%20Orthic%20Pt%202%201896%20Stevens.pdf)\
+[Scanned at orthic.shorthand.fun under Resources](https://orthic.shorthand.fun/orthic/teaching/pt2/Teaching%20of%20Orthic%20Pt%202%201896%20Stevens.pdf)\
 [Scanned at National Archives of Australia](https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=3408323)\
 Some of Clarey's explanations and examples are good. Some of his additions and changes are not. His penmanship style is very different, and worth experimenting with.
 Revised has aged into Public Domain.
@@ -212,10 +212,10 @@ I have added a few more.
 Where there is more than one way to write a letter or compound, I added extra characters. Often the number chosen reflects the shape of the compound, as a mnemonic, but this was not always possible. Eg **ing** : `(G1)` = straight, `(G2)` = curved, chosen because 1 is straight and 2 is curved. `(ph-b)` is the PH that looks like the letter b. (Cricket)
 
 ## The Alphabet
-![shorthand image](assets/manual-bits/1alphabet-m003.png){: .man}\
+![shorthand image](orthic/manual-bits/1alphabet-m003.png){: .man}\
 Manual: ab, act, bad, cabby, adder, fed, left, get, hit, city, jug, luck, like, melt, know, proof, plate, query, roller, sort, trust, upper, wavy, wow, exit, eyes, size
 
-![shorthand image](assets/revised-split/1alphabet-r02.jpg){: .rev}\
+![shorthand image](orthic/revised-split/1alphabet-r02.jpg){: .rev}\
 Revised: absent, opera, back, bib, centre, mimic, dirty, wind, enter, line, fasten, calf, gentle, cog, help, oh, insert, ani, jest, reject, kept, kick, lender, until, melt, stem, nine, hasten, often, canto, point, step, query, equity, render, fir, simply, tends, time, comet, under, gnu, vine, wave, wow, award, exist, sex, yes, haply, zebra, waltz
 
 ## General Rules for Fully Written Style
@@ -224,15 +224,15 @@ Revised: absent, opera, back, bib, centre, mimic, dirty, wind, enter, line, fast
 #### Two Sizes of Letters
 Most books say use 1:3, but then use less in the Two Sizes image, and somewhere between 1:2 and 1:3 in actual writing. It's rarely a problem except for debates between students.
 
-![shorthand image](assets/manual-bits/1two-sizes-m005.png){: .man}\
+![shorthand image](orthic/manual-bits/1two-sizes-m005.png){: .man}\
 Manual: alphabet, letters grouped by size, st, ste, en, ens, inst, nt, er, ers, abs, against, epitaph
 
-![shorthand image](assets/teach-1-bits/1twosizes-t102.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/1twosizes-t102.jpg){: .teach1}\
 Teaching 1: Alphabet, CH, G1, G2
 
 Note the U is at a different angle between Teaching and the Manual. It's not critical.
 
-![shorthand image](assets/teach-1-bits/1groups-t102.jpg){: .teach1-1row}\
+![shorthand image](orthic/teach-1-bits/1groups-t102.jpg){: .teach1-1row}\
 Teaching 1: Letters grouped in another way.
 
 
@@ -259,23 +259,23 @@ It all gets even more confusing when we add modes to indicate omitted letters. S
 
 Most letters are doubled by putting a dot underneath. EE, II, EI and IE are exceptions. The dot is omitted unless absolutely necessary to avoid confusion with a similar word in all but the Fully Written Style.
 
-![shorthand image](assets/manual-bits/1doubled-ltrs-m003.png){: .man}\
+![shorthand image](orthic/manual-bits/1doubled-ltrs-m003.png){: .man}\
 Manual: odd, too, ee, sleep, sup
 
-![shorthand image](assets/teach-1-bits/1double-t103.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/1double-t103.jpg){: .teach1}\
 Teaching 1: aa, Baal, foot
 
-![shorthand image](assets/teach-1-bits/ei-t103.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/ei-t103.jpg){: .teach1}\
 Teaching 1: ee, ei, reed, reid
 
-![shorthand image](assets/revised-split/1double-r02.jpg){: .teach1}\
+![shorthand image](orthic/revised-split/1double-r02.jpg){: .teach1}\
 Revised: odd, coo, ee, peep, pup
 
 See also EE.
 
 Where there are double a's or oo's, leave out one. (Teaching 1)
 
-![shorthand image](assets/teach-1-bits/1double,a,o-t107.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/1double,a,o-t107.jpg){: .teach1}\
 Teaching 1: command, son, soon
 
 
@@ -285,17 +285,17 @@ A short connecting tick maybe used after ER, TH, etc, and when they are followed
 
 This rule is only in Revised. Clarey may need this more than the other writers due to his different style of writing. Sometimes it's because there isn't space between loops. Sometimes it's because he wants an R to remain round, not looped as in Gregg. (Cricket)
 
-![shorthand image](assets/revised-split/1connecting-tick-r03.jpg){: .rev}\
+![shorthand image](orthic/revised-split/1connecting-tick-r03.jpg){: .rev}\
 <!-- cspell:disable-next-line -->Revised: er, th, G, P, S, dirg, faiths, serpent
 
 #### Dividing Words
 
 You can divide a word to keep it on the line. Beware that this might be confused with writing by mode. (Cricket)
 
-![shorthand image](assets/manual-bits/1divide-line-m005.png){: .man}\
+![shorthand image](orthic/manual-bits/1divide-line-m005.png){: .man}\
 <!-- cspell:disable-next-line -->Manual: lawsuit, Woolwich, virgin
 
-![shorthand image](assets/revised-split/1divide-r03.jpg){: .rev}\
+![shorthand image](orthic/revised-split/1divide-r03.jpg){: .rev}\
 Revised: lawsuit, bagpipes
 
 
@@ -308,10 +308,10 @@ Does this also apply to brackets, so they aren't confused with G and K? (Cricket
 
 Full stop may be indicated by a space (Revised) (Full stop is UK for period.)
 
-![shorthand image](assets/manual-bits/1punct-m005.png){: .man}\
+![shorthand image](orthic/manual-bits/1punct-m005.png){: .man}\
 Manual: hyphen, dash
 
-![shorthand image](assets/revised-split/1punct-r03.jpg){: .rev}\
+![shorthand image](orthic/revised-split/1punct-r03.jpg){: .rev}\
 Revised: hyphen, dash
 
 
@@ -321,18 +321,18 @@ Revised: hyphen, dash
 
 Indicated in a few ways. See S to distinguish initial S from initial P. (S is vertical.)
 
-![shorthand image](assets/manual-bits/1capitals-m005.png){: .man}\
+![shorthand image](orthic/manual-bits/1capitals-m005.png){: .man}\
 Manual: Jack, Clay, S.E., L.S.W.R. (London and South West Rail Company)
 
-![shorthand image](assets/teach-1-bits/ealing-t104.jpg){: .teach1-1row}\
+![shorthand image](orthic/teach-1-bits/ealing-t104.jpg){: .teach1-1row}\
 Teaching 1: Ealing
 
-![shorthand image](assets/revised-split/1capitals-r03.jpg){: .rev}\
+![shorthand image](orthic/revised-split/1capitals-r03.jpg){: .rev}\
 Revised: Jew, Wales, England, S.E., L.S.W.R.\
 Note that Revised often intersects the word.
 
-![alt text](assets/revised-split/apthorpe-r04.jpg){: .rev1row}
-![alt text](assets/revised-split/tay-r05.jpg){: .rev1row}\
+![alt text](orthic/revised-split/apthorpe-r04.jpg){: .rev1row}
+![alt text](orthic/revised-split/tay-r05.jpg){: .rev1row}\
 Revised: Apthorpe, Tay
 
 <a id="fw-vowels"></a>
@@ -347,18 +347,18 @@ Leave the angle between the vowels. For ao/oa, leave a gap.
 
 Check both orders of vowels to see all example words.
 
-![shorthand image](assets/manual-bits/1vow-sep-m004.png){: .man}\
+![shorthand image](orthic/manual-bits/1vow-sep-m004.png){: .man}\
 <!-- cspell:disable-next-line -->Manual: re-enter, Oölite, Deä, create, Leo, fiasco, serious, fuel, poem
 
-![shorthand image](assets/teach-1-bits/1vowindiv-t104.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/1vowindiv-t104.jpg){: .teach1}\
 <!-- cspell:disable-next-line -->Teaching 1: oar, Laon
 
-![shorthand image](assets/revised-split/1vow-indiv-r03.jpg){: .rev}\
+![shorthand image](orthic/revised-split/1vow-indiv-r03.jpg){: .rev}\
 Revised: re-enter, boa, chaos, co-operate, Leo, fiasco, fuel, poem, serious
 
 Counter-example: In *abbreviation*, Callendar writes AI instead of IA, and rounds the corner even though the vowels are sounded separately.
 
-![shorthand image](assets/manual-bits/1vow-sep-counterexample-m014.png){: .man}\
+![shorthand image](orthic/manual-bits/1vow-sep-counterexample-m014.png){: .man}\
 Manual, Specimen of Fully Written: \
 abbreviation, which are illustrated in the sections that follow.
 
@@ -368,15 +368,15 @@ abbreviation, which are illustrated in the sections that follow.
 
 Orthic uses an older definition of the word *diphthong*.
 
-![shorthand image](assets/manual-bits/1diphth-m004.png){: .man}\
+![shorthand image](orthic/manual-bits/1diphth-m004.png){: .man}\
 Manual: ai, oy, ou, eau
 
-![shorthand image](assets/revised-split/1dipth-r03.jpg){: .rev}\
+![shorthand image](orthic/revised-split/1dipth-r03.jpg){: .rev}\
 Revised: ai, oy, ou, eau
 
 An upstroke vowel following or preceding Y is written with an angle. (Teaching 1)
 
-![shorthand image](assets/teach-1-bits/ye,obey-t104.jpg){: .teach1-1row}\
+![shorthand image](orthic/teach-1-bits/ye,obey-t104.jpg){: .teach1-1row}\
 Teaching 1: ye, obey
 
 
@@ -391,31 +391,31 @@ Teaching 1: ye, obey
 
 See S for AYS.
 
-![shorthand image](assets/manual-bits/a-diphth-m006.png){: .man}\
+![shorthand image](orthic/manual-bits/a-diphth-m006.png){: .man}\
 Manual: ai, au, ay, days, quay, says, hay,
 
-![shorthand image](assets/teach-1-bits/dear-t104.jpg){: .teach1-1row}
-![shorthand image](assets/teach-1-bits/dear-wrong-t104.jpg){: .teach1-1row}
-![shorthand image](assets/teach-1-bits/demr-t104.jpg){: .teach1-1row}\
+![shorthand image](orthic/teach-1-bits/dear-t104.jpg){: .teach1-1row}
+![shorthand image](orthic/teach-1-bits/dear-wrong-t104.jpg){: .teach1-1row}
+![shorthand image](orthic/teach-1-bits/demr-t104.jpg){: .teach1-1row}\
 <!-- cspell:disable-next-line -->Teaching 1: dear, dear(wrong), demr,
 
-![shorthand image](assets/teach-1-bits/meal-t104.jpg){: .teach1-1row}
-![shorthand image](assets/teach-1-bits/mail-t104.jpg){: .teach1-1row}\
+![shorthand image](orthic/teach-1-bits/meal-t104.jpg){: .teach1-1row}
+![shorthand image](orthic/teach-1-bits/mail-t104.jpg){: .teach1-1row}\
 Teaching 1: meal, mail,
 
-![shorthand image](assets/teach-1-bits/day-t104.jpg){: .teach1-1row}
-![shorthand image](assets/teach-1-bits/day-wrong-t104.jpg){: .teach1-1row}
-![shorthand image](assets/teach-1-bits/dm,dmy-t104.jpg){: .teach1-1row}
-![shorthand image](assets/teach-1-bits/may-t104.jpg){: .teach1-1row}\
+![shorthand image](orthic/teach-1-bits/day-t104.jpg){: .teach1-1row}
+![shorthand image](orthic/teach-1-bits/day-wrong-t104.jpg){: .teach1-1row}
+![shorthand image](orthic/teach-1-bits/dm,dmy-t104.jpg){: .teach1-1row}
+![shorthand image](orthic/teach-1-bits/may-t104.jpg){: .teach1-1row}\
 Teaching 1: day, dm(wrong), dm or dny, may,
 
-![shorthand image](assets/revised-split/a-r07.jpg){: .rev}\
+![shorthand image](orthic/revised-split/a-r07.jpg){: .rev}\
 Revised: afar, ai, au, ay, ays,
 
-![shorthand image](assets/revised-split/ai-r05.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ai-r05.jpg){: .rev}\
 Revised: ai, ai, aim, nail,
 
-![shorthand image](assets/revised-split/ay-r05.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ay-r05.jpg){: .rev}\
 Revised: ay, ay, pay, may, d, j, m, n, q, t\
 day, jay, dismay, nay, quay, Tay,
 
@@ -427,10 +427,10 @@ Teaching 1 recommends that AI always be written in AI order, regardless of surro
 
 #### -AO-, -OA-, -AU-
 
-![shorthand image](assets/teach-1-bits/oar,laon-t104.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/oar,laon-t104.jpg){: .teach1}\
 <!-- cspell:disable-next-line -->Teaching 1: oar, Laon,
 
-![shorthand image](assets/revised-split/au-r05.jpg){: .teach1}\
+![shorthand image](orthic/revised-split/au-r05.jpg){: .teach1}\
 Revised: au, audit, landau,
 
 Write A above O, possibly towards the correct end of the O.
@@ -441,16 +441,16 @@ Write A above O, possibly towards the correct end of the O.
 
 See also AE.
 
-![shorthand image](assets/manual-bits/e-diphth-m007.png){: .man}\
+![shorthand image](orthic/manual-bits/e-diphth-m007.png){: .man}\
 Manual: ee, ei, ie, steep, stupid, eu, ew, new,
 
-![shorthand image](assets/manual-bits/e-vs-u-m012.png){: .man}\
+![shorthand image](orthic/manual-bits/e-vs-u-m012.png){: .man}\
 Manual: seen, sun,
 
-![shorthand image](assets/manual-bits/ea-diphth-m007.png){: .man}\
+![shorthand image](orthic/manual-bits/ea-diphth-m007.png){: .man}\
 Manual: ea, seat, seas, real, real, pearl, years,
 
-![shorthand image](assets/revised-split/ea-r05.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ea-r05.jpg){: .rev}\
 Revised: \
 ea, eat, seal, b, m, n, p, s, y,\
 bear, meal, near, pea, sea,\
@@ -459,13 +459,13 @@ deaf, team, team, veal, veal,\
 d, g, s, t, bead,\
 sneak, seas, peat, eau, beauty,
 
-![shorthand image](assets/revised-split/ee-r06.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ee-r06.jpg){: .rev}\
 Revised: ee, ei, ie, u, peel, pull, rein, run, grief, gruff,
 
-![shorthand image](assets/revised-split/ia-r06.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ia-r06.jpg){: .rev}\
 Revised: ia, briar, denial,
 
-![shorthand image](assets/revised-split/e-r07.jpg){: .rev}\
+![shorthand image](orthic/revised-split/e-r07.jpg){: .rev}\
 Revised: ea, ee, ei, eu, ew, few,
 
 
@@ -474,26 +474,26 @@ Revised: ea, ee, ei, eu, ew, few,
 
 See also AI, EI.
 
-![shorthand image](assets/manual-bits/i-diphth-m008.png){: .man}\
+![shorthand image](orthic/manual-bits/i-diphth-m008.png){: .man}\
 Manual: social, optician, chief,
 
-![shorthand image](assets/revised-split/i-r07.jpg){: .rev}\
+![shorthand image](orthic/revised-split/i-r07.jpg){: .rev}\
 Revised: i, e, ia, ie,
 
 ### -O-
-![shorthand image](assets/manual-bits/o-diphth-m010.png){: .man}\
+![shorthand image](orthic/manual-bits/o-diphth-m010.png){: .man}\
 Manual: oar, or, oak, oi, toil, ou, out, oy, boys,
 
-![shorthand image](assets/revised-split/oe-r06.jpg){: .rev}\
+![shorthand image](orthic/revised-split/oe-r06.jpg){: .rev}\
 <!-- cspell:disable-next-line -->Revised: oe, oedema, toe, woesome,
 
-![shorthand image](assets/revised-split/oi-r06.jpg){: .rev}\
+![shorthand image](orthic/revised-split/oi-r06.jpg){: .rev}\
 Revised: oi, oil, ointment, foil, coin,
 
-![shorthand image](assets/revised-split/ou-r06.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ou-r06.jpg){: .rev}\
 Revised: ou, out, count, aloud, stout,
 
-![shorthand image](assets/revised-split/oy-r06.jpg){: .rev}\
+![shorthand image](orthic/revised-split/oy-r06.jpg){: .rev}\
 Revised: oy, toy, annoy, decoy,
 
 See S for OYS.
@@ -502,10 +502,10 @@ See S for OYS.
 
 See also EE.
 
-![shorthand image](assets/manual-bits/u-diphth-m012.png){: .man}\
+![shorthand image](orthic/manual-bits/u-diphth-m012.png){: .man}\
 Manual: ua, guard, suit,
 
-![shorthand image](assets/revised-split/ua-r06.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ua-r06.jpg){: .rev}\
 Revised: ua, guard, dual, usual,
 
 
@@ -518,7 +518,7 @@ See also AY.
 
 An upstroke vowel following or preceding Y is written with an angle. - Teaching
 
-![shorthand image](assets/teach-1-bits/obey,ye-t104.jpg){: .teach1-1row}\
+![shorthand image](orthic/teach-1-bits/obey,ye-t104.jpg){: .teach1-1row}\
 Teaching 1: ye, obey,
 
 
@@ -537,19 +537,19 @@ All examples from the Manual are under Joining Vowels with Vowels.
 
 A on the line is *a*. A raised is *and*.
 
-![shorthand image](assets/manual-bits/a-above-and-m015.png){: .man}\
+![shorthand image](orthic/manual-bits/a-above-and-m015.png){: .man}\
 Manual: and,
 
 ### -B-
 
-![shorthand image](assets/manual-bits/b-m006.png){: .man}\
+![shorthand image](orthic/manual-bits/b-m006.png){: .man}\
 Manual: bd, rob'd, bj, object, bl, able, br, bray, bs, absurd, bt, subtract, bv, subvent,
 
-![shorthand image](assets/revised-split/b-r04.jpg){: .rev}\
+![shorthand image](orthic/revised-split/b-r04.jpg){: .rev}\
 Revised: black, sensible, bleak, trebly,\
 Reversed B is only in Revised.
 
-![shorthand image](assets/revised-split/b-r07.jpg){: .rev}\
+![shorthand image](orthic/revised-split/b-r07.jpg){: .rev}\
 Revised: bd, bf, bg, bh, abhor, bj, bk, bl, bl, bl, bm, bn, bp, bq, br, brain, bs, bt, bv, by, bz,
 
 
@@ -565,16 +565,16 @@ BE-: See Abbreviating Principles.
 
 CH is included here because it's presented with C. Further details are under H.
 
-![shorthand image](assets/manual-bits/c-m007.png){: .man}\
+![shorthand image](orthic/manual-bits/c-m007.png){: .man}\
 Manual: ck, suckle, cl, close, cr, crutch, ct,
 
-![shorthand image](assets/teach-1-bits/chl,chr-t105.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/chl,chr-t105.jpg){: .teach1}\
 <!-- cspell:disable-next-line -->Teaching 1: chlo, chro,
 
-![shorthand image](assets/revised-split/c-r07.jpg){: .rev}\
+![shorthand image](orthic/revised-split/c-r07.jpg){: .rev}\
 Revised: cd, ch, chl, chr, aches, pitch'd, filches, pilchard, ck, cl, cm, cn, cqu, cr, cs, ct, cy,
 
-![shorthand image](assets/supp-bits/transact-s.png){: .sup}\
+![shorthand image](orthic/supp-bits/transact-s.png){: .sup}\
 Supplement: transact,
 
 CH is a circle the same size as H. H, CH and WH are described under H. Note MCH, NCH, SCH have different rules, described with H.
@@ -585,20 +585,20 @@ CH is a circle the same size as H. H, CH and WH are described under H. Note MCH,
 
 -CD-: blends so it looks like a C with a long, very long, bottom. This rule isn't stated, but there are many examples in the Dictionary. Search for CED. No sign of CT doing the same. (Cricket)
 
-![shorthand image](assets/manual-bits/convinced-m019.png){: .man1row}\
+![shorthand image](orthic/manual-bits/convinced-m019.png){: .man1row}\
 Manual Ordinary Style: convinced,
 
 TCH. See Abbreviating Principles
 
 ### -D-
 
-![shorthand image](assets/manual-bits/d-m007.png){: .man}\
+![shorthand image](orthic/manual-bits/d-m007.png){: .man}\
 Manual: dge, judge, dj, dle, fiddle, dr, dread, dv, dw, dwell,
 
-![shorthand image](assets/manual-bits/d-m014.png){: .man}\
+![shorthand image](orthic/manual-bits/d-m014.png){: .man}\
 Manual: student,
 
-![shorthand image](assets/revised-split/d-r07.jpg){: .rev}\
+![shorthand image](orthic/revised-split/d-r07.jpg){: .rev}\
 Revised: d, t, df, dge, dh, dj, dk, dle, dm, dn, dre, ds, dt, dv, dw, dy, dz,
 
 -DEN- series. In DN the letters form a wave. The end of one letter and the beginning of the next share a line. In DEN, the combination begins and ends on the same line. In <!-- cspell:disable -->DEEN<!-- cspell:enable -->, there is actually a line. This is what most beginning writers think DEN should look like. I cannot find anywhere this is stated clearly, but it is consistent across all 4 books. (Cricket)
@@ -609,7 +609,7 @@ DV can be written as a double-wide V. See Abbreviating Principles.
 
 ### -E- -- With Consonants
 
-![shorthand image](assets/revised-split/e-r07.jpg){: .rev}\
+![shorthand image](orthic/revised-split/e-r07.jpg){: .rev}\
 Revised: ea, ee, ei, eu, ew, few,
 
 All examples from the Manual are under Joining Vowels with Vowels.
@@ -622,13 +622,13 @@ Revised recommends using K for hard-C after I. (See -K-.)
 
 ### -F-
 
-![shorthand image](assets/manual-bits/f-m008.png){: .man}\
+![shorthand image](orthic/manual-bits/f-m008.png){: .man}\
 Manual: if, ft, soft, fd, puff'd, fl, fr, rifle, afraid, fs, skiffs,
 
-![shorthand image](assets/revised-split/fs-r06.jpg){: .rev}\
+![shorthand image](orthic/revised-split/fs-r06.jpg){: .rev}\
 Revised: fs, waifs, hoofs, offspring,
 
-![shorthand image](assets/revised-split/f-r07.jpg){: .rev}\
+![shorthand image](orthic/revised-split/f-r07.jpg){: .rev}\
 Revised: f, c, if, if(wrong), refer, fc, fd, fg, fl, fm, fn, fr, fs, fs, ft, fy,
 
 F is joined without an angle after vowels.
@@ -639,10 +639,10 @@ F is joined without an angle after vowels.
 
 ### -G-
 
-![shorthand image](assets/manual-bits/g-m008.png){: .man}\
+![shorthand image](orthic/manual-bits/g-m008.png){: .man}\
 Manual: gh, high, gl, glory, gr, agree, gn, sign,
 
-![shorthand image](assets/revised-split/g-r07.jpg){: .rev}\
+![shorthand image](orthic/revised-split/g-r07.jpg){: .rev}\
 Revised: G, gb, gd, gh, gl, gm, gn, gr, gs, gy,
 
 -GD-: Note the merge.
@@ -674,71 +674,71 @@ See S for S+H+R combinations, including SH, SCH, SHR, SR
     <tr>
       <td>H</td>
       <td>hat, ahead,<br/>
-        <img src="assets/manual-bits/hat-m008.png" class="man1row" >
-        <img src="assets/manual-bits/ahead-m007.png" class="man1row" >
+        <img src="orthic/manual-bits/hat-m008.png" class="man1row" >
+        <img src="orthic/manual-bits/ahead-m007.png" class="man1row" >
       </td>
       <td>ha,<br/>
-        <img src="assets/teach-1-bits/ha-t105.jpg" class="teach1-1row">
+        <img src="orthic/teach-1-bits/ha-t105.jpg" class="teach1-1row">
       </td>
       <td>hat,<br/>
-        <img src="assets/revised-split/hat-r07.jpg" class="rev1row" >
+        <img src="orthic/revised-split/hat-r07.jpg" class="rev1row" >
       </td>
     </tr> 
     <tr>
       <td>CH</td>
       <td>ache, chair, chat, chief, Christ, which,<br/>
-        <img src="assets/manual-bits/ache-m007.png" class="man1row" >
-        <img src="assets/manual-bits/chair-m007.png" class="man1row" >
-        <img src="assets/manual-bits/chat-m008.png" class="man1row" >
-        <img src="assets/manual-bits/chief-m008.png" class="man1row" >
-        <img src="assets/manual-bits/christ-m007.png" class="man1row" >
-        <img src="assets/manual-bits/which-fw-m008.png" class="man1row" >
+        <img src="orthic/manual-bits/ache-m007.png" class="man1row" >
+        <img src="orthic/manual-bits/chair-m007.png" class="man1row" >
+        <img src="orthic/manual-bits/chat-m008.png" class="man1row" >
+        <img src="orthic/manual-bits/chief-m008.png" class="man1row" >
+        <img src="orthic/manual-bits/christ-m007.png" class="man1row" >
+        <img src="orthic/manual-bits/which-fw-m008.png" class="man1row" >
       </td>
       <td>cho, chlo, chro,<br/>
-        <img src="assets/teach-1-bits/cho-1word-t105.jpg" class="teach1-1row" >
-        <img src="assets/teach-1-bits/chlo-orthic-t105.jpg" class="teach1-1row" >
-        <img src="assets/teach-1-bits/chlo-std-t105.jpg" class="teach1-1row" >
-        <img src="assets/teach-1-bits/chro-orthic-t105.jpg" class="teach1-1row" >
-        <img src="assets/teach-1-bits/chro-std-t105.jpg" class="teach1-1row" >        
+        <img src="orthic/teach-1-bits/cho-1word-t105.jpg" class="teach1-1row" >
+        <img src="orthic/teach-1-bits/chlo-orthic-t105.jpg" class="teach1-1row" >
+        <img src="orthic/teach-1-bits/chlo-std-t105.jpg" class="teach1-1row" >
+        <img src="orthic/teach-1-bits/chro-orthic-t105.jpg" class="teach1-1row" >
+        <img src="orthic/teach-1-bits/chro-std-t105.jpg" class="teach1-1row" >        
       </td>
       <td>ch, aches, arch, chat, chin, chl, chl, chloric, chose, chr, Christ, filch, filches, pilchard, pitch'd, richly, speecless, scheme, scholar, such,<br/>
-        <img src="assets/revised-split/ch-1word-r04.jpg" class="rev1row">
-        <img src="assets/revised-split/aches-1word-orthic-r07.jpg" class="rev1row">
-        <img src="assets/revised-split/aches-1word-std-r07.jpg" class="rev1row">
-        <img src="assets/revised-split/arch-r04.jpg" class="rev1row">
-        <img src="assets/revised-split/chat-r04.jpg" class="rev1row">
-        <img src="assets/revised-split/chin-r05.jpg" class="rev1row"><br/>
-        <img src="assets/revised-split/chl1-r04.jpg" class="rev1row">
-        <img src="assets/revised-split/chl2-r04.jpg" class="rev1row">
-        <img src="assets/revised-split/chloric-r04.jpg" class="rev1row"><br/>
-        <img src="assets/revised-split/chose-r05.jpg" class="rev1row"><br/>
-        <img src="assets/revised-split/chr-r07.jpg" class="rev1row">
-        <img src="assets/revised-split/christ-r04.jpg" class="rev1row"><br/>
-        <img src="assets/revised-split/filch-r04.jpg" class="rev1row">
-        <img src="assets/revised-split/filches-r07.jpg" class="rev1row">
-        <img src="assets/revised-split/pilchard-r07.jpg" class="rev1row">
-        <img src="assets/revised-split/pitched-r07.jpg" class="rev1row"><br/>
-        <img src="assets/revised-split/richly-r04.jpg" class="rev1row">
-        <img src="assets/revised-split/speechless-r04.jpg" class="rev1row"><br/>
-        <img src="assets/revised-split/scheme-r04.jpg" class="rev1row">
-        <img src="assets/revised-split/scholar-r04.jpg" class="rev1row">
-        <img src="assets/revised-split/such-r04.jpg" class="rev1row">
+        <img src="orthic/revised-split/ch-1word-r04.jpg" class="rev1row">
+        <img src="orthic/revised-split/aches-1word-orthic-r07.jpg" class="rev1row">
+        <img src="orthic/revised-split/aches-1word-std-r07.jpg" class="rev1row">
+        <img src="orthic/revised-split/arch-r04.jpg" class="rev1row">
+        <img src="orthic/revised-split/chat-r04.jpg" class="rev1row">
+        <img src="orthic/revised-split/chin-r05.jpg" class="rev1row"><br/>
+        <img src="orthic/revised-split/chl1-r04.jpg" class="rev1row">
+        <img src="orthic/revised-split/chl2-r04.jpg" class="rev1row">
+        <img src="orthic/revised-split/chloric-r04.jpg" class="rev1row"><br/>
+        <img src="orthic/revised-split/chose-r05.jpg" class="rev1row"><br/>
+        <img src="orthic/revised-split/chr-r07.jpg" class="rev1row">
+        <img src="orthic/revised-split/christ-r04.jpg" class="rev1row"><br/>
+        <img src="orthic/revised-split/filch-r04.jpg" class="rev1row">
+        <img src="orthic/revised-split/filches-r07.jpg" class="rev1row">
+        <img src="orthic/revised-split/pilchard-r07.jpg" class="rev1row">
+        <img src="orthic/revised-split/pitched-r07.jpg" class="rev1row"><br/>
+        <img src="orthic/revised-split/richly-r04.jpg" class="rev1row">
+        <img src="orthic/revised-split/speechless-r04.jpg" class="rev1row"><br/>
+        <img src="orthic/revised-split/scheme-r04.jpg" class="rev1row">
+        <img src="orthic/revised-split/scholar-r04.jpg" class="rev1row">
+        <img src="orthic/revised-split/such-r04.jpg" class="rev1row">
       </td>
     </tr> 
     <tr>
       <td>WH</td>
       <td>what, which, who,<br/>
-        <img src="assets/manual-bits/what-fw-m008.png" class="man1row" >
-        <img src="assets/manual-bits/which-fw-m008.png" class="man1row" >
-        <img src="assets/manual-bits/who-m012.png" class="man1row" >
+        <img src="orthic/manual-bits/what-fw-m008.png" class="man1row" >
+        <img src="orthic/manual-bits/which-fw-m008.png" class="man1row" >
+        <img src="orthic/manual-bits/who-m012.png" class="man1row" >
       </td>
       <td>who<br/>
-        <img src="assets/teach-1-bits/who-t106.jpg" class="teach1-1row" >
+        <img src="orthic/teach-1-bits/who-t106.jpg" class="teach1-1row" >
       </td>
       <td>wh, whose, when,<br/>
-        <img src="assets/revised-split/wh-r05.jpg" class="rev1row">
-        <img src="assets/revised-split/whose-r05.jpg" class="rev1row">
-        <img src="assets/revised-split/when-r05.jpg" class="rev1row"><br/>
+        <img src="orthic/revised-split/wh-r05.jpg" class="rev1row">
+        <img src="orthic/revised-split/whose-r05.jpg" class="rev1row">
+        <img src="orthic/revised-split/when-r05.jpg" class="rev1row"><br/>
         See below for the full image, comparing whose/chose to when/chin. (under H: WH, not all the way down to WH).
       </td>
     </tr>
@@ -746,7 +746,7 @@ See S for S+H+R combinations, including SH, SCH, SHR, SR
 </table>
 <!-- cspell:disable -->
 
-![shorthand image](assets/manual-bits/h-m008.png){: .man}\
+![shorthand image](orthic/manual-bits/h-m008.png){: .man}\
 Manual (H): ha, cha, hat, chat, what, which,
 
 See below for Revised.
@@ -761,25 +761,25 @@ Most of the time, it is safe, and faster, to omit the H in WH. There are, howeve
 
 Note the different ways of writing *school* or *scholar*.
 
-![shorthand image](assets/manual-bits/ch-m006.png){: .man}\
+![shorthand image](orthic/manual-bits/ch-m006.png){: .man}\
 Manual: ch,
 
-![shorthand image](assets/manual-bits/ch-m007.png){: .man}\
+![shorthand image](orthic/manual-bits/ch-m007.png){: .man}\
 Manual (CH): chair, Christ, ache, ahead,
 
-![shorthand image](assets/manual-bits/school-m011.png){: .man1row}\
+![shorthand image](orthic/manual-bits/school-m011.png){: .man1row}\
 Manual: school,
 
-![shorthand image](assets/supp-bits/inch-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/such-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/much-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/school-s.png){: .sup1row}\
+![shorthand image](orthic/supp-bits/inch-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/such-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/much-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/school-s.png){: .sup1row}\
 Supplement: inch, such, much, school,
 
-![shorthand image](assets/revised-split/ch-r04.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ch-r04.jpg){: .rev}\
 Revised: ch, Christ, arch, filch, chat, such, scholar, scheme, chl, chloric, richly, speechless,
 
-![shorthand image](assets/revised-split/c-r07.jpg){: .rev}\
+![shorthand image](orthic/revised-split/c-r07.jpg){: .rev}\
 Revised: cd, ch, chl, chr, aches, pitch'd, filches, pilchard, ck, cl, cm, cn, cqu, cr, cs, ct, cy,
 
 -MCH-: Teaching Part 1 Common Words (below)
@@ -796,26 +796,26 @@ Revised gives even more options, including writing above the line.
 
 Each writer has a slightly different way to write WH. I leave out the H. It's easy to read without. (Cricket)
 
-![shorthand image](assets/manual-bits/h-m012.png){: .man}\
+![shorthand image](orthic/manual-bits/h-m012.png){: .man}\
 Manual (W) (Callendar): who, ha, (have,)
 
 WH: Enlarge the W to look like H. (Teaching 1)
 
-![shorthand image](assets/teach-1-bits/wh-t106.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/wh-t106.jpg){: .teach1}\
 Teaching 1 (Stevens): th, who,
 
-![shorthand image](assets/revised-split/ch,wh-r05.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ch,wh-r05.jpg){: .rev}\
 Revised (Clarey): wh, whose, when, chose, chin,
 
-![shorthand image](assets/revised-split/hood-r12.jpg){: .rev}\
+![shorthand image](orthic/revised-split/hood-r12.jpg){: .rev}\
 Revised: hd, manhood, widowhood, fatherhood, bachelorhood, hardihood,
 
 ### -H-, Not CH or WH
 
-![shorthand image](assets/manual-bits/ther-m016.png){: .man}\
+![shorthand image](orthic/manual-bits/ther-m016.png){: .man}\
 ther, others, ard, toward,\
 
-![shorthand image](assets/revised-split/h-r07.jpg){: .rev}\
+![shorthand image](orthic/revised-split/h-r07.jpg){: .rev}\
 Revised: H, ch, hat, chat, hd, hg, hs, hy,
 
 HR, HL: Small circle inside big circle.
@@ -837,7 +837,7 @@ Probably chose to go phonetic instead of dealing with the CH circle. (Cricket)
 
 All examples from the Manual are under Joining Vowels with Vowels.
 
-![shorthand image](assets/teach-1-bits/it-t107.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/it-t107.jpg){: .teach1}\
 Teaching 1: it,
 
 Stevens (Teaching, Psalms) I below the line in short words such as IN. This is not in any rules.
@@ -850,23 +850,23 @@ Stevens (Teaching, Psalms) I below the line in short words such as IN. This is n
 
 Manual has no images.
 
-![shorthand image](assets/revised-split/j-r08.jpg){: .rev}\
+![shorthand image](orthic/revised-split/j-r08.jpg){: .rev}\
 Revised: j,
 
 ### -K-
 
 Manual has no images.
 
-![shorthand image](assets/teach-1-bits/ks-t105.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/ks-t105.jpg){: .teach1}\
 Teaching 1: ks-correct, ks-not-recommended\
 
-![shorthand image](assets/revised-split/ks-r06.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ks-r06.jpg){: .rev}\
 Revised: ks, looks, works, walks,
 
-![shorthand image](assets/revised-split/k-r08.jpg){: .rev}\
+![shorthand image](orthic/revised-split/k-r08.jpg){: .rev}\
 Revised: k, e, ea, u, like, beak, duke, kd, kg, kh, kl, kn, kr, ks, ky,
 
-![shorthand image](assets/revised-split/ck,c,k-r11.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ck,c,k-r11.jpg){: .rev}\
 income, close,
 
 
@@ -880,17 +880,17 @@ Take / tag can be used as noun and verb. Too much chance of confusion. Sake is p
 
 ### -L-
 
-![shorthand image](assets/manual-bits/l-m009.png){: .man}\
+![shorthand image](orthic/manual-bits/l-m009.png){: .man}\
 Manual: black, bread, clay, crow, addle, dry, flow, fro, glad, grade, play, pray, little, litre, slay, Israel, held, herd, world, already,\
 lf, half, lk, walk, lp, help, lt, wilt, lv, salve,
 
-![shorthand image](assets/teach-1-bits/bl,br-t105.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/bl,br-t105.jpg){: .teach1}\
 Teaching 1: bl, br,
 
-![shorthand image](assets/teach-1-bits/l,r-t105.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/l,r-t105.jpg){: .teach1}\
 Teaching 1: pl, br, fl, fr, ml, mr,
 
-![shorthand image](assets/revised-split/l-r08.jpg){: .rev}\
+![shorthand image](orthic/revised-split/l-r08.jpg){: .rev}\
 Revised: \
 lair, rail, male, mare, \
 link, rink, fail, fair, \
@@ -909,10 +909,10 @@ Other shorthand systems (notably Gregg) base direction on the surrounding stroke
 
 ### -M-
 
-![shorthand image](assets/manual-bits/m-m009.png){: .man}\
+![shorthand image](orthic/manual-bits/m-m009.png){: .man}\
 Manual: mp, imply, mb, limb, ms,
 
-![shorthand image](assets/revised-split/m-r08.jpg){: .rev}\
+![shorthand image](orthic/revised-split/m-r08.jpg){: .rev}\
 Revised: mb, mbs, md, ml, mn, mp, ms, mt, my,
 
 See DEN for D, T, N, M blends.
@@ -928,16 +928,16 @@ NCH, SCH: See H.
 
 -NK-: No angle. (Revised)
 
-![shorthand image](assets/manual-bits/n-m009.png){: .man}\
+![shorthand image](orthic/manual-bits/n-m009.png){: .man}\
 ng, singer, nsp, inspect, nc, since, nch, inches, nd, India, nf, infer, nj, injury, nl, unless, ns, sense, nt, sent, nk, sink, nqu, inquest, nv, invent,
 
-![shorthand image](assets/revised-split/nsp-r04.jpg){: .rev}\
+![shorthand image](orthic/revised-split/nsp-r04.jpg){: .rev}\
 Revised: inspirit, inspect, ensphere, conspire,
 
-![shorthand image](assets/revised-split/ng,nk-r06.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ng,nk-r06.jpg){: .rev}\
 Revised: ng, ginger, hang, sting, singer, wink, rank, sink, tinker,
 
-![shorthand image](assets/revised-split/n-r08.jpg){: .rev}\
+![shorthand image](orthic/revised-split/n-r08.jpg){: .rev}\
 Revised: n, nb, nc,\
 nch, nd, nf, ng, nh, inherit,\
 inhale, nj, nk, nl, nm, nqu, nr, enrich, enroll, ns, nsp, nt, nv, nw, inward, enwrap, nx, ny,
@@ -945,7 +945,7 @@ inhale, nj, nk, nl, nm, nqu, nr, enrich, enroll, ns, nsp, nt, nv, nw, inward, en
 
 ### -O- -- With Consonants
 
-![shorthand image](assets/revised-split/o-r08.jpg){: .rev}\
+![shorthand image](orthic/revised-split/o-r08.jpg){: .rev}\
 Revised: oa, coat, cot, oe, oi, ou, oy,
 
 All examples from the Manual are under Joining Vowels with Vowels.
@@ -953,16 +953,16 @@ All examples from the Manual are under Joining Vowels with Vowels.
 
 ### -P-
 
-![shorthand image](assets/manual-bits/p-m010.png){: .man}\
+![shorthand image](orthic/manual-bits/p-m010.png){: .man}\
 Manual: sp, sphere, ps, cusps, ph, ph, `(ph-b, ph-d)`, phrase, phlegm, pl, place, pr, present, pd, depth, phth,
 
-![shorthand image](assets/teach-1-bits/ph-t105.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/ph-t105.jpg){: .teach1}\
 Teaching 1: ph, ph, `(ph-b), (ph-d)`, phar, phy,
 
-![shorthand image](assets/teach-1-bits/ps-t106.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/ps-t106.jpg){: .teach1}\
 Teaching 1: sp, ps, sps,
 
-![shorthand image](assets/revised-split/ph-r04.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ph-r04.jpg){: .rev}\
 Revised: ph, ph `(ph-b, ph-d)`, e, u,\
 phrase, philter, sulphur, epitaph,\
 phase, phlegm, physic, \
@@ -970,13 +970,13 @@ phth, phthisis, opthalmic, \
 pth, Apthorpe, depth,
 Note the different method for capital for Apthorpe.
 
-![shorthand image](assets/revised-split/ps,sp-r06.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ps,sp-r06.jpg){: .rev}\
 Revised: ps, psalm, psychic, caps, strips, sp, spire, spear, lisps, wasps,
 
-![shorthand image](assets/revised-split/p-r08.jpg){: .rev}\
+![shorthand image](orthic/revised-split/p-r08.jpg){: .rev}\
 Revised: p, ph, ph, phl, phr, phth, pl, pr, pt, pth, pw,
 
-![shorthand image](assets/revised-split/ps,sp-r09.png){: .rev}\
+![shorthand image](orthic/revised-split/ps,sp-r09.png){: .rev}\
 Revised: p, s, speck, trips, cusps,
 
 -PH-: H might be on either side depending on following letter.
@@ -998,13 +998,13 @@ Note that this rule does not apply to SH! (Cricket)
 
 ### -Q-
 
-![shorthand image](assets/manual-bits/q-m010.png){: .man}\
+![shorthand image](orthic/manual-bits/q-m010.png){: .man}\
 Manual: esquire,
 
-![shorthand image](assets/teach-1-bits/q-t106.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/q-t106.jpg){: .teach1}\
 Teaching 1: q,
 
-![shorthand image](assets/revised-split/q-r09.jpg){: .rev}\
+![shorthand image](orthic/revised-split/q-r09.jpg){: .rev}\
 Revised: q,
 
 The position of Q on the line varies with writer. (The Alphabet has an example from the Manual.)
@@ -1027,20 +1027,20 @@ To clearly state the spelling, two ideas come to mind:
 
 ### -R-
 
-![shorthand image](assets/manual-bits/r-m010.png){: .man}\
+![shorthand image](orthic/manual-bits/r-m010.png){: .man}\
 Manual: fierce, rd, rt, rf, rk, work, rn, learn, rp, rs, rv
 
-![shorthand image](assets/teach-1-bits/rh-t105.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/rh-t105.jpg){: .teach1}\
 Teaching 1: rha, rha, ?? \
 I think the 2nd one is HR, also used for THR. (Cricket)
 
-![shorthand image](assets/teach-1-bits/pra-t105.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/pra-t105.jpg){: .teach1}\
 Teaching 1: pra,
 
-![shorthand image](assets/revised-split/rc-r04.jpg){: .rev}\
+![shorthand image](orthic/revised-split/rc-r04.jpg){: .rev}\
 Revised: rd, force, tierce, mercy, farcical,
 
-![shorthand image](assets/revised-split/r-r09.jpg){: .rev}\
+![shorthand image](orthic/revised-split/r-r09.jpg){: .rev}\
 Revised: rb, rce, rch, rd, rf, rg, barge, serge, rh, rhyme, Rhine, catarrh, rk, rl, rd, rm, rn, rp, rqu, rs, rt, rv, ry, rz,
 
 Manual: See also proof (alphabet), present (P) -- to show -PR-.
@@ -1058,16 +1058,16 @@ See L for details and contrasting examples.
 
 Teaching gives the example PRA, doesn't say here that it doesn't apply to S (see SH), and doesn't say which the other upright letters are. My best guess follows. (Cricket)
 
-![alt text](assets/manual-bits/bray-m006.png){: .man1row}
-![alt text](assets/manual-bits/bread-m009.png){: .man1row}
-![alt text](assets/manual-bits/brought-m016.png){: .man1row}
-![alt text](assets/manual-bits/afraid-m008.png){: .man1row}
-![alt text](assets/manual-bits/fro-m009.png){: .man1row}\
+![alt text](orthic/manual-bits/bray-m006.png){: .man1row}
+![alt text](orthic/manual-bits/bread-m009.png){: .man1row}
+![alt text](orthic/manual-bits/brought-m016.png){: .man1row}
+![alt text](orthic/manual-bits/afraid-m008.png){: .man1row}
+![alt text](orthic/manual-bits/fro-m009.png){: .man1row}\
 Manual: bray, bread, brought, afraid, fro,
 
-![alt text](assets/revised-split/zebra-r02.jpg){: .rev1row}
-![alt text](assets/revised-split/briar-r06.jpg){: .rev1row}
-![alt text](assets/revised-split/frowsy-r05.jpg){: .rev1row}\
+![alt text](orthic/revised-split/zebra-r02.jpg){: .rev1row}
+![alt text](orthic/revised-split/briar-r06.jpg){: .rev1row}
+![alt text](orthic/revised-split/frowsy-r05.jpg){: .rev1row}\
 Revised: zebra, briar, frowsy,
 
 No examples found for -KR-.
@@ -1096,25 +1096,25 @@ Much disagreement among the authors. (Cricket)
     <tr>
       <td>SC-</td>
       <td>scent, scarcely (abbr)<br/>
-        <img src="assets/manual-bits/scent-m011.png" class="man1row" >
-        <img src="assets/supp-bits/scarcely-s.png" class="man1row">
+        <img src="orthic/manual-bits/scent-m011.png" class="man1row" >
+        <img src="orthic/supp-bits/scarcely-s.png" class="man1row">
       </td>
       <td></td>
       <td>sc<br/>
-        <img src="assets/revised-split/sc-r09.jpg" class="rev1row">
+        <img src="orthic/revised-split/sc-r09.jpg" class="rev1row">
       </td>
     </tr> 
     <tr>
       <td>SCH-      </td>
       <td>school (Manual), school (Supplement)<br/>
         Same author, different shape.<br/>
-        <img src="assets/manual-bits/school-m011.png" class="man1row">
-        <img src="assets/supp-bits/school-s.png" class="sup1row">
+        <img src="orthic/manual-bits/school-m011.png" class="man1row">
+        <img src="orthic/supp-bits/school-s.png" class="sup1row">
       </td>
       <td></td>
       <td>sch, scholar<br/>
-        <img src="assets/revised-split/sch-r09.jpg" class="rev1row">
-        <img src="assets/revised-split/scholar-r04.jpg" class="rev1row">
+        <img src="orthic/revised-split/sch-r09.jpg" class="rev1row">
+        <img src="orthic/revised-split/scholar-r04.jpg" class="rev1row">
       </td>
     </tr>
     <tr>
@@ -1122,43 +1122,43 @@ Much disagreement among the authors. (Cricket)
       <td>Only egs are abbrevs</td>
       <td></td>
       <td>scrap, scream<br/>
-        <img src="assets/revised-split/scrap-r04.jpg" class="rev1row">
-        <img src="assets/revised-split/scream-r09.jpg" class="rev1row">
+        <img src="orthic/revised-split/scrap-r04.jpg" class="rev1row">
+        <img src="orthic/revised-split/scream-r09.jpg" class="rev1row">
       </td>
     </tr> 
     <tr>
       <td>SH-</td>
       <td>
         sha, shed<br/>
-          <img src="assets/manual-bits/sha-m011.png" class="man1row" >
-          <img src="assets/manual-bits/shed-m011.png" class="man1row" >
+          <img src="orthic/manual-bits/sha-m011.png" class="man1row" >
+          <img src="orthic/manual-bits/shed-m011.png" class="man1row" >
       </td>
       <td>sho <br/>
-        <img src="assets/teach-1-bits/sho-t106.jpg" class="teach1-1row" >
+        <img src="orthic/teach-1-bits/sho-t106.jpg" class="teach1-1row" >
       </td>
       <td>shop<br/>
-        <img src="assets/revised-split/shop-r04.jpg" class="rev1row">        
+        <img src="orthic/revised-split/shop-r04.jpg" class="rev1row">        
       </td>
     </tr> 
     <tr>
       <td>SHR-</td>
-      <td>shred (yes, tiny R inside small H) <br/><img src="assets/manual-bits/shred-m011.png" class="man1row">
+      <td>shred (yes, tiny R inside small H) <br/><img src="orthic/manual-bits/shred-m011.png" class="man1row">
       </td>
-      <td>shro <br/><img src="assets/teach-1-bits/shro-t106.jpg" class="teach1-1row" >
+      <td>shro <br/><img src="orthic/teach-1-bits/shro-t106.jpg" class="teach1-1row" >
       </td>
-      <td>shrink<br/><img src="assets/revised-split/shrink-r04.jpg" class="rev1row">
+      <td>shrink<br/><img src="orthic/revised-split/shrink-r04.jpg" class="rev1row">
       </td>
     </tr>
     <tr>
       <td>SR-</td>       
       <td>sra, Tisri <br/>
-        <img src="assets/manual-bits/sra-m011.png" class="man1row" >
-        <img src="assets/manual-bits/tsiri-m011.png" class="man1row" >
+        <img src="orthic/manual-bits/sra-m011.png" class="man1row" >
+        <img src="orthic/manual-bits/tsiri-m011.png" class="man1row" >
       </td>
       <td>No examples.<br/>? Same shape for SH and SHR ? </td>
       <td>disrank, misread<br/>
-        <img src="assets/revised-split/disrank-r04.jpg" class="rev1row">
-        <img src="assets/revised-split/misread-r09.jpg" class="rev1row">
+        <img src="orthic/revised-split/disrank-r04.jpg" class="rev1row">
+        <img src="orthic/revised-split/misread-r09.jpg" class="rev1row">
       </td>
     </tr> 
   </tbody>
@@ -1169,26 +1169,26 @@ Much disagreement among the authors. (Cricket)
 
 Following the tradition, I will make a mnemonic: *Shoot off the top.* (Cricket)
 
-![shorthand image](assets/manual-bits/sh-text-m011.png){: .man}\
+![shorthand image](orthic/manual-bits/sh-text-m011.png){: .man}\
 Manual: sh, sha, sr, shed, Tisri, shred, school,
 
 In the compound Sh the h circle is made smaller for neatness; sh is distinguished from sr by the way it is joined. Thus compare shed, Tisri, shred, school.
 
-![shorthand image](assets/teach-1-bits/pra-t105.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/pra-t105.jpg){: .teach1}\
 Teaching 1: pra,
 
 It is usual to write a vowel following R attached to an upright letter from the top, as `pra`. This is to save time, and to avoid going round the circle twice.
 
 
-![shorthand image](assets/teach-1-bits/sh-t106.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/sh-t106.jpg){: .teach1}\
 Teaching 1: shro, sho,
 
 If the combination SHR is desired, it is shown by continuing the next letter from the bottom, instead of the top of the circle, as shro, but sho.
 
-![shorthand image](assets/revised-split/sc,sh-r04.jpg){: .rev}\
+![shorthand image](orthic/revised-split/sc,sh-r04.jpg){: .rev}\
 Revised: p4: scr, scrap, sr, disrank, sh, shop, shrink, push, wash
 
-![shorthand image](assets/revised-split/s-r09.jpg){: .rev}\
+![shorthand image](orthic/revised-split/s-r09.jpg){: .rev}\
 Revised: p9: sb, sc, sch, sh, shr, sk, sl, sm, sn, sp, sph, squ, st, sw, sy, scream, misread
 
 Stevens doesn't show SR. He usually follows Callendar, so maybe it's ok for SR and SHR to share.
@@ -1199,19 +1199,19 @@ I'm not sure whether to recommend following Callendar or Stevens. Callendar's is
 
 ### Other -S- Joins
 
-![shorthand image](assets/manual-bits/s-cap-m011.png){: .man}\
+![shorthand image](orthic/manual-bits/s-cap-m011.png){: .man}\
 Manual: S.E.
 
-![shorthand image](assets/revised-split/ays-r06.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ays-r06.jpg){: .rev}\
 Revised: ays, pays, ways, says, prays
 
-![shorthand image](assets/revised-split/a-r07.jpg){: .rev}\
+![shorthand image](orthic/revised-split/a-r07.jpg){: .rev}\
 Revised: afar, ai, au, ay, ays
 
-![shorthand image](assets/revised-split/oys-r06.jpg){: .rev}\
+![shorthand image](orthic/revised-split/oys-r06.jpg){: .rev}\
 Revised: oys, cloys, employs
 
-![shorthand image](assets/revised-split/s-r09.jpg){: .rev}\
+![shorthand image](orthic/revised-split/s-r09.jpg){: .rev}\
 Revised: sb, sc, sch, sh, shr, sk, sl, sm, sn, sp, sph, squ, st, sw, sy, scream, misread
 
 S is vertical when written alone, to differentiate from E.
@@ -1233,16 +1233,16 @@ SW: See W for alternate form of W.
 
 ### -T-, -TH-
 
-![shorthand image](assets/teach-1-bits/th-t106.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/th-t106.jpg){: .teach1}\
 Teaching 1: TH,
 
-![shorthand image](assets/manual-bits/t-m011.png){: .man}\
+![shorthand image](orthic/manual-bits/t-m011.png){: .man}\
 with, both, tch, sketch, tle, turtle, tr, truth, tw, two,
 
-![shorthand image](assets/revised-split/th-r04.jpg){: .rev}\
+![shorthand image](orthic/revised-split/th-r04.jpg){: .rev}\
 Revised: th, this, threw, th-final, worth, faith,
 
-![shorthand image](assets/revised-split/t-r09.jpg){: .rev}\
+![shorthand image](orthic/revised-split/t-r09.jpg){: .rev}\
 t, tb, tc, tch, th, with, tl, tr, tw, ty,
 
 Write TH in order.
@@ -1268,16 +1268,16 @@ All examples from the Manual are under Joining Vowels with Vowels.
 
 see E, Joining Vowels, for E vs U
 
-![shorthand image](assets/revised-split/u-r09.jpg){: .rev}\
+![shorthand image](orthic/revised-split/u-r09.jpg){: .rev}\
 Revised: u, ee, sum, see, ua, ue, ui,
 
 
 ### -V-
 
-![shorthand image](assets/manual-bits/v-m012.png){: .man}\
+![shorthand image](orthic/manual-bits/v-m012.png){: .man}\
 Manual: minster (not minister), Minver, stew, view,
 
-![shorthand image](assets/revised-split/v-r09.jpg){: .rev}\
+![shorthand image](orthic/revised-split/v-r09.jpg){: .rev}\
 Revised: v, ste, view, stew,
 
 V is distinguished from ste by its size.
@@ -1286,28 +1286,28 @@ See Abbreviating Principles: EV for all vowel-V-vowel combinations.
 
 ### -W-
 
-![shorthand image](assets/manual-bits/w1-m012.png){: .man}\
+![shorthand image](orthic/manual-bits/w1-m012.png){: .man}\
 Manual: way, woe, wet, write,
 
-![shorthand image](assets/manual-bits/w2-m012.png){: .man}\
+![shorthand image](orthic/manual-bits/w2-m012.png){: .man}\
 Manual: sews, cows, laws, wk, hawk, wl, owls, wn, dawn,
 
-![shorthand image](assets/teach-1-bits/w-t106.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/w-t106.jpg){: .teach1}\
 Teaching 1: wo, ow, owing, owing, wd, wd, sw,
 
-![shorthand image](assets/revised-split/sw-r04.jpg){: .rev}\
+![shorthand image](orthic/revised-split/sw-r04.jpg){: .rev}\
 Revised: sw, swam, swear, answer,
 
-![shorthand image](assets/revised-split/w-r05.jpg){: .rev}\
+![shorthand image](orthic/revised-split/w-r05.jpg){: .rev}\
 Revised:\
 wh, whose, when, chose, chin,\
 wr, wring, thing,\
 ws, pews, rows, frowsy,
 
-![shorthand image](assets/revised-split/w-r09.jpg){: .rev}\
+![shorthand image](orthic/revised-split/w-r09.jpg){: .rev}\
 Revised: w, wd, wh, wk, wl, wn, wr, th, ws, saws, news, wy, snowy, sinewy, dewy,
 
-![shorthand image](assets/revised-split/would,world-r19.jpg){: .rev}\
+![shorthand image](orthic/revised-split/would,world-r19.jpg){: .rev}\
 Revised: hood, would, world, might, ment,
 
 
@@ -1336,17 +1336,17 @@ Change the exit angle of W to blend with the following letter.
 
 ### -X-
 
-![shorthand image](assets/manual-bits/x-m012.png){: .man}\
+![shorthand image](orthic/manual-bits/x-m012.png){: .man}\
 Manual: xh, xp, xt, extent, exhort, expense,
 
-![shorthand image](assets/revised-split/x-r05.jpg){: .rev}\
+![shorthand image](orthic/revised-split/x-r05.jpg){: .rev}\
 Revised:\
 xc, excel, exclaim,\
 xh, exhale, xch,\
 xp, expel, export,\
 st, extent, text,
 
-![shorthand image](assets/revised-split/x-r10.jpg){: .rev}\
+![shorthand image](orthic/revised-split/x-r10.jpg){: .rev}\
 Revised: x, xc, xch, xh, xp, xqu, xt,
 
 *X* is made up, as in longhand, of *C* and *S*. (Teaching 1)
@@ -1356,16 +1356,16 @@ You can often omit the S, or merge the S with the following letter. (Cricket)
 There is no need to make an angle in the combinations *Exh*, *Exch*. (Manual)
 
 ### -Y- -- With Consonants
-![shorthand image](assets/manual-bits/y-m012.png){: .man}\
+![shorthand image](orthic/manual-bits/y-m012.png){: .man}\
 Manual: yacht, yet, yore yule,
 
-![shorthand image](assets/manual-bits/y-unaltered-m015.png){: .man}\
+![shorthand image](orthic/manual-bits/y-unaltered-m015.png){: .man}\
 Manual: applied, tries, easiest, happiest, `aplyd, trys, easyst, hapyr`
 
-![shorthand image](assets/revised-split/y-r10.jpg){: .rev}\
+![shorthand image](orthic/revised-split/y-r10.jpg){: .rev}\
 Revised: y,
 
-![shorthand image](assets/revised-split/y-r11.jpg){: .rev}\
+![shorthand image](orthic/revised-split/y-r11.jpg){: .rev}\
 Revised: flies, tries, said, drier, `flys, trys, sayd, dryr`
 
 Let Y stand unaltered. In adding inflections to words ending in y, the y is not changed to i or ie.
@@ -1377,10 +1377,10 @@ tries -> `trys`,  applies -> `applyd`
 
 
 ### -Z-
-![shorthand image](assets/manual-bits/z-m012.png){: .man}\
+![shorthand image](orthic/manual-bits/z-m012.png){: .man}\
 Manual: daze, Fitz, puzzle,
 
-![shorthand image](assets/revised-split/z-r10.jpg){: .rev}\
+![shorthand image](orthic/revised-split/z-r10.jpg){: .rev}\
 Revised: z,
 
 
@@ -1392,13 +1392,13 @@ Revised: z,
 The most important rule of all in reporting practice is never to use a mode or an abbreviation that causes hesitation or waste of time, not to worry about trifles; and to practise writing from dictation and transcribing till your notes become perfectly fluent and cursive and legible. A study of-the examples which follow will probably be more useful than many pages of hints. (Supplement, Notes on Reporting)
 
 ### Omit A and O before M and N
-![shorthand image](assets/manual-bits/a-o-omit-m015.png){: .man}\
+![shorthand image](orthic/manual-bits/a-o-omit-m015.png){: .man}\
 Manual: can, con, alone, woman, `cn, alne, wmn`
 
-![shorthand image](assets/manual-bits/a-o-omit-correct-m015.png){: .man}\
+![shorthand image](orthic/manual-bits/a-o-omit-correct-m015.png){: .man}\
 Manual: band, bond,
 
-![shorthand image](assets/revised-split/am,om-r11.jpg){: .rev}\
+![shorthand image](orthic/revised-split/am,om-r11.jpg){: .rev}\
 Revised: bank, common, alone, woman\
 band, bond, dame, dome, gang, gong, tame, tome, wander, wonder,
 
@@ -1407,10 +1407,10 @@ An omission of this kind can always be corrected by writing the omitted characte
 
 ### General Method of Abbreviation Details
 
-![shorthand image](assets/manual-bits/1gen-abbr-m017.png){: .man}\
+![shorthand image](orthic/manual-bits/1gen-abbr-m017.png){: .man}\
 Manual: different, difference, acknowledge, especially, circumstance, extraordinary, representative,
 
-![shorthand image](assets/revised-split/1abb-gen-mthd-r19.jpg){: .rev}\
+![shorthand image](orthic/revised-split/1abb-gen-mthd-r19.jpg){: .rev}\
 Revised:\
 acknowledge, especially, reference, regulation, extraordinary, ordinary, representative,\
 delete, erode, indeed, meet, read,\
@@ -1447,33 +1447,33 @@ Revised: reign, intelligence, religion,
 
 Mnemonic: The raised letters are in the front of the mouth. The lowered ones are in the back, except for L. (Cricket)
 
-![alt text](assets/manual-bits/benevolent-m031.png){: .man1row}\
+![alt text](orthic/manual-bits/benevolent-m031.png){: .man1row}\
 Manual: benevolent,
 
-![shorthand image](assets/supp-bits/advantage-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/arrange-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/arrive-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/conserve-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/forgive-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/judge-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/knowledge-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/language-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/large,est-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/mortgage-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/super,supra-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/advantage-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/arrange-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/arrive-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/conserve-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/forgive-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/judge-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/knowledge-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/language-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/large,est-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/mortgage-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/super,supra-s.png){: .sup1row}
 
 Supplement: advantage, arrange, arrive, conserve, judge, knowledge, language, large, mortgage, super,
 
 
 
-![shorthand image](assets/revised-split/g,v,middle-r17.jpg){: .rev}\
+![shorthand image](orthic/revised-split/g,v,middle-r17.jpg){: .rev}\
 Revised: severe, reign, design, benevolent, benevolent (not recommended), prerogative, regular, reverend, several, alleiviate, elevate, intelligence, religion,
 
 In the middle of a short word, G or V may be conveniently expressed by the modes. In the case of longer words, it is generally better to keep the G or V if it forms part of the first syllable or the root of the word and to only express it by mode if it occurs in a subsequent syllable. (Revised)
 
 ### Drop the Dots
 
-![shorthand image](assets/revised-split/1dots-r11.jpg){: .rev}\
+![shorthand image](orthic/revised-split/1dots-r11.jpg){: .rev}\
 Revised: is, if, in, it, apply, assist, cotton, fiddle,
 
 Dots are generally omitted in common words. This applies to I dot and doubling dot. (Manual)
@@ -1509,7 +1509,7 @@ national: `nnl`
 
 #### -ABLE, -BLE `b`
 
-![shorthand image](assets/revised-split/able,ble-r19.jpg){: .rev}\
+![shorthand image](orthic/revised-split/able,ble-r19.jpg){: .rev}\
 Revised: liable, payable, bibles, table, tab
 
 Tricky! `b` = able, `ab` = ab
@@ -1522,28 +1522,28 @@ I think it's actually using the BL ("reverse B") char — so "able, ble AB, BL".
 
 
 #### -ACITY `ac`
-![shorthand image](assets/revised-split/acity-r19.jpg){: .rev}\
+![shorthand image](orthic/revised-split/acity-r19.jpg){: .rev}\
 Revised: capacity, pertinacity, veracity,
 
 #### -ACQU- `aq`
-![shorthand image](assets/supp-bits/acqu-s.png){: .sup1row}\
+![shorthand image](orthic/supp-bits/acqu-s.png){: .sup1row}\
 Supplement: acqu,
 
-![shorthand image](assets/revised-split/acqua-r12.jpg){: .rev}\
+![shorthand image](orthic/revised-split/acqua-r12.jpg){: .rev}\
 Revised: aqu, acquire, acquaint,
 
 #### -ACY, -ASY `ay, ya`
-![shorthand image](assets/revised-split/acy,asy-r19.jpg){: .rev}\
+![shorthand image](orthic/revised-split/acy,asy-r19.jpg){: .rev}\
 Revised: curacy, diplomacy, embassy, easy,
 
 #### -ADE `de`, -ATE `te`, only in some words
-![shorthand image](assets/revised-split/ade,ate-r21.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ade,ate-r21.jpg){: .rev}\
 Revised: made, date\
 decade, deprecate, fade, fate, brigade, gate, hate, obviate, cockade, Kate, glade, late, spade, trade, rate, crusade, wade,\
 collate, calculate, stimulate,\
 Words which may clash: immolate,/emulate, insolate,/insulate,
 
-![shorthand image](assets/revised-split/ade-note-r21.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ade-note-r21.jpg){: .rev}\
 Revised: deprecated, depreciated, fated, faded, forded, hated, headed, hooded, elated, waded,
 
 Way too many ambiguous words for my taste! (Cricket)
@@ -1552,17 +1552,17 @@ Way too many ambiguous words for my taste! (Cricket)
 
 
 #### -ADJ- `aj`
-![shorthand image](assets/supp-bits/adj-s.png){: .sup1row}\
+![shorthand image](orthic/supp-bits/adj-s.png){: .sup1row}\
 Supplement: aj,
 
-![shorthand image](assets/revised-split/adj-r12.jpg){: .sup1row}\
+![shorthand image](orthic/revised-split/adj-r12.jpg){: .sup1row}\
 Revised: aj, adjure, adjourn,
 
 
 
 #### -ADV-, `(dv)`
 
-![shorthand image](assets/supp-bits/advantage-s.png){: .sup1row}\
+![shorthand image](orthic/supp-bits/advantage-s.png){: .sup1row}\
 Supplement: advantage,
 
 Slurred into one large character compounded of d and v.
@@ -1570,13 +1570,13 @@ Slurred into one large character compounded of d and v.
 #### -AGE, -AKE -- See -GE.
 
 #### -AL `l`
-![shorthand image](assets/teach-1-bits/al-final-t115.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/al-final-t115.jpg){: .teach1}\
 Teaching 1: final, upper,
 
 The softly sounding vowel can be slurred in terminations such as "al". (Teaching 1)
 
 #### -ARY, -ORY `y`
-![shorthand image](assets/revised-split/ary,ory-r20.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ary,ory-r20.jpg){: .rev}\
 Revised: elementary, contrary, conservatory,
 
 
@@ -1587,10 +1587,10 @@ Revised: elementary, contrary, conservatory,
 
 #### -ATION `.n`
 
-![shorthand image](assets/teach-1-bits/ation-t108.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/ation-t108.jpg){: .teach1}\
 Teaching 1: termination,
 
-![shorthand image](assets/revised-split/ation-r12.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ation-r12.jpg){: .rev}\
 Revised: abrasion, relation,
 
 Note Stevens' cleverness using the word *termination*. It's hard to see here, but the previous line in the book is, "-ion: This termination is shown by..."
@@ -1598,20 +1598,20 @@ Note Stevens' cleverness using the word *termination*. It's hard to see here, bu
 
 #### BE-, `^`
 
-![shorthand image](assets/supp-bits/be-being-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/been-s.png){: .sup1row}\
+![shorthand image](orthic/supp-bits/be-being-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/been-s.png){: .sup1row}\
 Supplement: be, being, been,
 
-![shorthand image](assets/teach-1-bits/be01-raised-t112.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/be01-raised-t112.jpg){: .teach1}\
 Teaching 1: behold, be-ad (not bead), bead,
 
-![shorthand image](assets/teach-1-bits/be02-raised-t112.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/be02-raised-t112.jpg){: .teach1}\
 Teaching 1: been, better, best, bring, thing,
 
-![shorthand image](assets/teach-1-bits/be-t112.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/be-t112.jpg){: .teach1}\
 Teaching 1: be,
 
-![shorthand image](assets/revised-split/be-r15.jpg){: .rev}\
+![shorthand image](orthic/revised-split/be-r15.jpg){: .rev}\
 before, because, befall, beset, be, been, being, better, best, by,
 
 This prefix is peculiar to a special class of English words, and may also be expressed by writing above the line. Note that been and being are chosen to not conflict with than and thing. (Supplement, Teaching 1)
@@ -1620,7 +1620,7 @@ This abbreviation is **only** to be used when "be" is a distinc prefix. (Teachin
 
 #### -BILITY `bl`
 
-![shorthand image](assets/revised-split/bility-r20.jpg){: .rev}\
+![shorthand image](orthic/revised-split/bility-r20.jpg){: .rev}\
 Revised: ability, affability, insensibility,
 
 #### -BLE -- See -ABLE
@@ -1632,8 +1632,8 @@ These combinations may be written without an angle or break. See H.
 #### CIRCUM- `cir.`
 Also see COM-.
 
-![shorthand image](assets/supp-bits/circum-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/circumstance-s.png){: .sup1row}\
+![shorthand image](orthic/supp-bits/circum-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/circumstance-s.png){: .sup1row}\
 Supplement: cir, circumstance,
 
 Written `cir` followed by a short break to represent *cum*. `circe` is the the regular longhand abbreviation for the word *circumstance*. (Supplement)
@@ -1644,22 +1644,22 @@ Written `cir` followed by a short break to represent *cum*. `circe` is the the r
 
 #### COM-, CON-, CUM-, CAM-, CAN- `*`
 
-![shorthand image](assets/supp-bits/com,con-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/come,came-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/command-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/comment-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/common-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/compound-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/comprehend-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/concerning-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/conserve-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/consideration-s.png){: .sup1row}\
+![shorthand image](orthic/supp-bits/com,con-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/come,came-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/command-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/comment-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/common-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/compound-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/comprehend-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/concerning-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/conserve-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/consideration-s.png){: .sup1row}\
 Supplement: com-, con-, come, came, command, comment, common, compound, comprehend, concerning, conserve, consideration,
 
-![shorthand image](assets/teach-1-bits/com-t113.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/com-t113.jpg){: .teach1}\
 Teaching 1: "I commend" (with dot), "I commend" (written close to the preceeding word)
 
-![shorthand image](assets/revised-split/com,con-r16.jpg){: .rev}\
+![shorthand image](orthic/revised-split/com,con-r16.jpg){: .rev}\
 Revised: compose, comparative, comprehend, proeconceived\
 in combination, I conceive\
 incompetent, reconsider, circumvent, camphor, candid, campaign, cancel,
@@ -1686,14 +1686,14 @@ See C
 
 Also see -GE
 
-![shorthand image](assets/revised-split/dge-r12.jpg){: .rev}\
+![shorthand image](orthic/revised-split/dge-r12.jpg){: .rev}\
 Revised: ge, edge, lodge, budge,
 
 
 
 #### DD, DT `dd, dt, D`, -DED-,-DET-,-TED-,-TET-
 
-![shorthand image](assets/teach-1-bits/dd,dt,td-t115.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/dd,dt,td-t115.jpg){: .teach1}\
 Teaching 1: DD,
 
 Slurred to a double-wide D. (Teaching 1)
@@ -1708,13 +1708,13 @@ In words having the combination DJ, leave out the D. (Teaching 1)
 
 #### -DV- `(dv)` or `V`
 
-![shorthand image](assets/supp-bits/advantage-s.png){: .sup1row}\
+![shorthand image](orthic/supp-bits/advantage-s.png){: .sup1row}\
 Supplement: advantage,
 
-![shorthand image](assets/teach-1-bits/dv-t114.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/dv-t114.jpg){: .teach1}\
 Teaching 1: dv,
 
-![shorthand image](assets/revised-split/dv-r04.jpg){: .rev}\
+![shorthand image](orthic/revised-split/dv-r04.jpg){: .rev}\
 Revised: advert, avert,
 
 DV is slurred into one large compound character, a double-wide V. (Supplement)
@@ -1727,46 +1727,46 @@ Revised, Examples of Abbreviations, page 22. (See Revised Word Lists, Abbreviati
 Revised Abbreviations for Common Words, page 13, shows *great* `grt`. Exception due to frequency??
 
 #### -ED `d`
-![shorthand image](assets/manual-bits/ed-m016.png){: .man}\
+![shorthand image](orthic/manual-bits/ed-m016.png){: .man}\
 Manual: used, kissed, stirred, `usd, kissd, stirrd`\
 
-![shorthand image](assets/revised-split/ed-r12.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ed-r12.jpg){: .rev}\
 Revised: tired, faced,
 
 #### -EDE, -ETE `e`
 
-![shorthand image](assets/revised-split/ede,ete-r21.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ede,ete-r21.jpg){: .rev}\
 Revised: concede, impede, effete, obsolete,
 
-![shorthand image](assets/revised-split/ede-note-r21.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ede-note-r21.jpg){: .rev}\
 Revised: impeded, sided, eroded, concluded, secreted, indited, voted,
 
 #### -ENCE `.ce`, `ce`
-![shorthand image](assets/revised-split/ence-r20.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ence-r20.jpg){: .rev}\
 Revised: influence, residence, confidence,
 
 Supplement, under Terminations, says to detach it. No examples.{: .sup1row}
 
 #### -ENCY `.cy`, `cy`
-![shorthand image](assets/revised-split/ency-r20.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ency-r20.jpg){: .rev}\
 clemency, competency, emergency,
 
 Supplement, under Terminations, says to detach it. No examples.{: .sup1row}
 
 
 #### -ENT `.t`
-![shorthand image](assets/supp-bits/agent,ages-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/apparent-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/comment-s.png){: .sup1row}\
+![shorthand image](orthic/supp-bits/agent,ages-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/apparent-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/comment-s.png){: .sup1row}\
 Supplement: agent, apparent, comment,
 
-![shorthand image](assets/revised-split/ent-r20.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ent-r20.jpg){: .rev}\
 opponent, provident, agent,
 
 
 #### -ER `r`
 
-![shorthand image](assets/teach-1-bits/al-final-t115.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/al-final-t115.jpg){: .teach1}\
 Teaching 1: final, upper,
 
 The softly sounding vowel can be slurred in terminations such as "al". (Teaching 1)
@@ -1777,26 +1777,26 @@ Probably also in ER, since there's an example.
 
 #### -EV-, -EVE-, -EVI- `^` -- See also -VE.
 
-![shorthand image](assets/supp-bits/every-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/evening-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/event-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/evident-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/evil-s.png){: .sup1row}\
+![shorthand image](orthic/supp-bits/every-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/evening-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/event-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/evident-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/evil-s.png){: .sup1row}\
 Supplement: every, evening, event, evident, evil,
 
-![shorthand image](assets/supp-bits/even-s.png){: .sup1row}\
+![shorthand image](orthic/supp-bits/even-s.png){: .sup1row}\
 Supplement: even, written `e'en` to distinguisn from than or then.
 
-![shorthand image](assets/teach-1-bits/v1-raised-t111.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/v1-raised-t111.jpg){: .teach1}\
 Teaching 1: given, loved,
 
-![shorthand image](assets/teach-1-bits/v2-raised-t111.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/v2-raised-t111.jpg){: .teach1}\
 Teaching 1: evident, conceived, ever,
 
-![shorthand image](assets/teach-1-bits/v3-raised-t112.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/v3-raised-t112.jpg){: .teach1}\
 Teaching 1: give, love, rove,
 
-![shorthand image](assets/revised-split/eve-r15.jpg){: .rev}\
+![shorthand image](orthic/revised-split/eve-r15.jpg){: .rev}\
 Revised: evening, event, ever, every, evident, evil, even,
 
 It is clear that the shorthand chracters EVE must throw everything following the final E above the line., and it is also evident that such words cannot clash with that peculiarity of the English language TH, except in the words even and then. (Teaching 1)
@@ -1818,25 +1818,25 @@ As there is no English word beginning with X that is not preceded by E, this cha
 Out of date! I recommend a similar procedure as for Q: Checkmark or X below the letter to show standard Orthic rules apply. If you want to be sure you spell it correctly, write the outline and the correct spelling in longhand in a standard place. (Cricket)
 
 #### -FECTION `fun`
-![shorthand image](assets/revised-split/fection-r20.jpg){: .rev}\
+![shorthand image](orthic/revised-split/fection-r20.jpg){: .rev}\
 Revised: affection, defection, perfection,
 
 See -ION for explanation.
 
 #### -FICATION `f.n`
-![shorthand image](assets/revised-split/fication-r20.jpg){: .rev}\
+![shorthand image](orthic/revised-split/fication-r20.jpg){: .rev}\
 Revised: fortification, modification,
 
 
 
 #### -FUL `fl`
-![shorthand image](assets/manual-bits/ful-m016.png){: .man}\
+![shorthand image](orthic/manual-bits/ful-m016.png){: .man}\
 Manual: useful, beautifully, `usefl, beautifly`
 
-![shorthand image](assets/teach-1-bits/ful-t108.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/ful-t108.jpg){: .teach1}\
 Teaching 1: useful, beautiful, / beautyfull,
 
-![shorthand image](assets/revised-split/ful-r12.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ful-r12.jpg){: .rev}\
 Revised: fl, useful, wonderful, beautiful,
 
 Beautiful shows one reason for retaining the Y in the inflected word. (Teaching 1)
@@ -1845,10 +1845,10 @@ Beautiful shows one reason for retaining the Y in the inflected word. (Teaching 
 
 #### -G-
 
-![shorthand image](assets/supp-bits/goodness-s.png){: .sup1row}\
+![shorthand image](orthic/supp-bits/goodness-s.png){: .sup1row}\
 Supplement: goodness,
 
-![shorthand image](assets/teach-1-bits/g-lowered-t114.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/g-lowered-t114.jpg){: .teach1}\
 Teaching 1: gn, foreign, age, magnify,
 
 Rest of the word below the line signifies G (or termination with G) omitted. (Teaching 1)
@@ -1856,11 +1856,11 @@ Rest of the word below the line signifies G (or termination with G) omitted. (Te
 #### -GE, -DGE, -AGE, -GE, -KE, -AKE `_*`
 
 
-![shorthand image](assets/supp-bits/knowledge-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/agent,ages-s.png){: .sup1row}\
+![shorthand image](orthic/supp-bits/knowledge-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/agent,ages-s.png){: .sup1row}\
 Supplement: knowledge, agent,
 
-![shorthand image](assets/revised-split/age,ake,dge,ge,ke-r17.jpg){: .rev}\
+![shorthand image](orthic/revised-split/age,ake,dge,ge,ke-r17.jpg){: .rev}\
 Revised: passage, awake, dredge, wage, strike, urged, taken, change, linger, cake, flake, rake, wake,
 
 These and derived terminations are similarly expressed by a dot below and to the right to indicate the G. (Manual)
@@ -1874,21 +1874,21 @@ Some words are better written with the K and omitting the E. (Revised)\
 
 #### -GN `_n`
 
-![shorthand image](assets/supp-bits/foreign-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/sign-s.png){: .sup1row}\
+![shorthand image](orthic/supp-bits/foreign-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/sign-s.png){: .sup1row}\
 Supplement: foreign, sign,
 
-![shorthand image](assets/teach-1-bits/g-lowered-t114.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/g-lowered-t114.jpg){: .teach1}\
 Teaching 1: gn, foreign, age, magnify,
 
-![shorthand image](assets/revised-split/gn-r17.jpg){: .rev}\
+![shorthand image](orthic/revised-split/gn-r17.jpg){: .rev}\
 Revised: sign, impugn,
 
 Indicated by N written below to indicate the G.
 
 
 #### -GRAM `_m`
-![shorthand image](assets/revised-split/gram-r17.jpg){: .rev}\
+![shorthand image](orthic/revised-split/gram-r17.jpg){: .rev}\
 Revised: diagram,
 
 Indicated by M written below to indicate the g, similar to -gn. (Supplement)
@@ -1898,26 +1898,26 @@ Diagram is a good example of relative vs absolute positioning. (Cricket)
 
 #### -GRAPH `ph`, `.ph`
 
-![shorthand image](assets/revised-split/graph-r20.jpg){: .rev}\
+![shorthand image](orthic/revised-split/graph-r20.jpg){: .rev}\
 Revised: lithograph, paragraph, geography,
 
 Supplement, under Terminations, says to detach it. No examples.{: .sup1row}
 
 #### -GUE (One Syllable) `g`
 
-![shorthand image](assets/revised-split/gue-r20.jpg){: .rev}\
+![shorthand image](orthic/revised-split/gue-r20.jpg){: .rev}\
 Revised: league, prologue, rogue, tongue,
 
 #### -HEAD `hd`
-![shorthand image](assets/teach-1-bits/head,hood-t108.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/head,hood-t108.jpg){: .teach1}\
 Teaching 1: head,
 
 
 #### -HOOD `hd`
-![shorthand image](assets/manual-bits/hood-m016.png){: .man}\
+![shorthand image](orthic/manual-bits/hood-m016.png){: .man}\
 Manual: manhood, `man.hd`
 
-![shorthand image](assets/revised-split/hood-r12.jpg){: .rev}\
+![shorthand image](orthic/revised-split/hood-r12.jpg){: .rev}\
 Revised: hd, manhood, widowhood, fatherhood, bachelorhood, hardihood,
 
 Manhood has detached HD in Manual, connected in Revised.
@@ -1928,21 +1928,21 @@ Manhood has detached HD in Manual, connected in Revised.
 
 #### -IGHT `_t`
 
-![shorthand image](assets/manual-bits/ight-m016.png){: .man}\
+![shorthand image](orthic/manual-bits/ight-m016.png){: .man}\
 Manual: night, light, `n_t, le_t`
 
-![shorthand image](assets/teach-1-bits/ight-t108.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/ight-t108.jpg){: .teach1}\
 Teaching 1: Demonstrating how raising is just writing the word in full, then erasing the IGH.\
 lite, right,
 
-![shorthand image](assets/revised-split/ight-r17.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ight-r17.jpg){: .rev}\
 Revised: sight, alight,
 
 It is better to show the vowel after I and R, so as to show which consonant it is by the way it is turned. (Teaching 1)
 
 #### -IGNANT, -IGNITY `eg`
 
-![shorthand image](assets/revised-split/ignant,ignity-r20.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ignant,ignity-r20.jpg){: .rev}\
 Revised: indignant or indignity, dignity,
 
 #### INCOM- -- See COM-
@@ -1950,11 +1950,11 @@ Revised: indignant or indignity, dignity,
 
 #### -ING `G1,G2)`
 
-![shorthand image](assets/manual-bits/ing-m016.png){: .man}\
+![shorthand image](orthic/manual-bits/ing-m016.png){: .man}\
 Manual: using, saying, seeming, king, sing, singing,\
 `usG1, sayG2, seemG2, king, sing, singG2`
 
-![shorthand image](assets/revised-split/ing-r12.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ing-r12.jpg){: .rev}\
 Revised: \
 ing (`G1, G2`), leasing, placing, praying, coming, \
 king, bring, bringing, sing, singin, \
@@ -1967,27 +1967,27 @@ I vote we use it in sing and king. It's already used in thing and bring. (Cricke
 
 #### -ION `un` 
 
-![shorthand image](assets/manual-bits/ion-m016.png){: .man}\
+![shorthand image](orthic/manual-bits/ion-m016.png){: .man}\
 Manual: action, `actn` \
 
-![shorthand image](assets/teach-1-bits/ion-t108.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/ion-t108.jpg){: .teach1}\
 Teaching 1: ion, action,
 
-![shorthand image](assets/revised-split/ion-r12.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ion-r12.jpg){: .rev}\
 ion, position, passion, deception, action, section,
 
 
 Dotted if necessary. (Manual)
 
 #### -IDE, -ITE `e`
-![shorthand image](assets/revised-split/ide,ite-r21.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ide,ite-r21.jpg){: .rev}\
 Revised: confide, reside, smite, write,
 
 See -EDE for note.
 
 
 #### -ISM `em` or `.m`
-![shorthand image](assets/revised-split/ism-r19.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ism-r19.jpg){: .rev}\
 idealism, conservatism, socialism,
 
 Supplement, under Terminations, says to detach it. No examples.{: .sup1row}
@@ -1995,15 +1995,15 @@ Supplement, under Terminations, says to detach it. No examples.{: .sup1row}
 #### -ITE See -IDE.
 
 #### -ITY, -ETY, -IETY -- `^y`
-![shorthand image](assets/manual-bits/lty-m016.png){: .man}\
+![shorthand image](orthic/manual-bits/lty-m016.png){: .man}\
 Manual: abilities, peculiarity, `ab^ys, pec^y` \
 Note "abilities" -- y stands unaltered.
 
-![shorthand image](assets/teach-1-bits/ly,ity-t108.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/ly,ity-t108.jpg){: .teach1}\
 Teaching 1: pitty, city, truly, nearly,\
 Words are FW and Abbreviated.
 
-![shorthand image](assets/revised-split/ety,lety,ity-r16.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ety,lety,ity-r16.jpg){: .rev}\
 Revised: entirety, society, insanity, piety, pity,
 
 Teaching 1 specifically says "above/below the last letter," and explains that's where the Y would be if the whole word was written in Orthic. Looking at the examples, he means 3rd position (lower).
@@ -2013,20 +2013,20 @@ Note piety vs pity. (Revised)
 #### -IVE -- See -VE.
 
 #### -JECT `j`
-![shorthand image](assets/revised-split/ject-r20.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ject-r20.jpg){: .rev}\
 Revised: inject, project, reject,
 
 #### -KE -- See -GE
 
-![shorthand image](assets/teach-1-bits/k-sublin-t114.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/k-sublin-t114.jpg){: .teach1}\
 Teaching 1: take, taking, sake,
 
 
 #### -LESS `ls`
-![shorthand image](assets/manual-bits/less-m016.png){: .man}\
+![shorthand image](orthic/manual-bits/less-m016.png){: .man}\
 Manual: thankless, fearlessness, `^ankls, fear.lsns`
 
-![shorthand image](assets/revised-split/less-r12.jpg){: .rev}\
+![shorthand image](orthic/revised-split/less-r12.jpg){: .rev}\
 Revised: ls, useless, unless, fearless,
 
 #### -LTH `th`
@@ -2036,13 +2036,13 @@ L maybe slurred with the T in such words as wealth, health, etc. (Teaching 1)
 From other examples, I think this means L can be omitted. (Cricket)
 
 #### -LY `_y`
-![shorthand image](assets/manual-bits/ly-m016.png){: .man}\
+![shorthand image](orthic/manual-bits/ly-m016.png){: .man}\
 Manual: nearly, easily, dailies, `near_y, easy_y, day_ys`
 
-![shorthand image](assets/teach-1-bits/ly,ity-t108.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/ly,ity-t108.jpg){: .teach1}\
 Teaching 1: pitty, city, truly, nearly,\
 
-![shorthand image](assets/revised-split/ly-r17.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ly-r17.jpg){: .rev}\
 Revised: lowly, finely, fearfully, nearly, only,
 
 Note *dailies* in Manual: Vowels in order for smoothest writing; y stands unaltered twice in dailies.
@@ -2053,14 +2053,14 @@ After a mode, the LY would be written in full. (Revised)
 
 #### MAGNGA-, MAGUE-, MAGNI- `m_`
 
-![shorthand image](assets/revised-split/mag-r016.jpg){: .rev}\
+![shorthand image](orthic/revised-split/mag-r016.jpg){: .rev}\
 Revised: magnanimity, magnetic, magnify,
 
 
 
 #### MANGA-, MAGNI- `m_`
 
-![shorthand image](assets/supp-bits/magnify-s.png){: .sup1row}\
+![shorthand image](orthic/supp-bits/magnify-s.png){: .sup1row}\
 Supplement: magnify,
 
 Written m, the rest of the word being placed below to indicate the g. (Supplement)
@@ -2068,16 +2068,16 @@ Written m, the rest of the word being placed below to indicate the g. (Supplemen
 #### -MB-, -MBS- `(mb)`
 
 
-![shorthand image](assets/supp-bits/mb,mp-s.png){: .sup1row}\
+![shorthand image](orthic/supp-bits/mb,mp-s.png){: .sup1row}\
 Supplement: mb, mp,
 
-![shorthand image](assets/teach-1-bits/mb-t114.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/mb-t114.jpg){: .teach1}\
 Teaching 1: mb, member, dv.
 
-![shorthand image](assets/revised-split/mb-r04.jpg){: .rev}\
+![shorthand image](orthic/revised-split/mb-r04.jpg){: .rev}\
 Revised: timber, lumper, lamb, temper, lumper, lamp.
 
-![shorthand image](assets/revised-split/mbs-r06.jpg){: .rev}\
+![shorthand image](orthic/revised-split/mbs-r06.jpg){: .rev}\
 Revised: mbs, kembs, climbs, numbs.\
 
 May be written with a single character somewhat like mp , but beginning and ending on the line. (Supplement)
@@ -2086,26 +2086,26 @@ Note: Only when preceded by E, I and U upstroke vowels. (Revised) It looks like 
 
 #### -MENT   `mt ` ?? -MENT-
 
-![shorthand image](assets/teach-1-bits/ment-t109.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/ment-t109.jpg){: .teach1}\
 Teaching 1: `mt` 
 
-![shorthand image](assets/revised-split/ment-r12.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ment-r12.jpg){: .rev}\
 Revised: mt, payment, raiment, moment,
 
 
 #### MIS- `ms`
 
-![shorthand image](assets/supp-bits/mis,mistake-s.png){: .sup1row}\
+![shorthand image](orthic/supp-bits/mis,mistake-s.png){: .sup1row}\
 Supplement: mis, mistake,
 
-![shorthand image](assets/revised-split/mis-r11.jpg){: .rev}\
+![shorthand image](orthic/revised-split/mis-r11.jpg){: .rev}\
 Revised: mis, ms, misuse, mislay, misnomer,
 
 Written ms, omitting the i. 
 
 #### -MM-, -MN- `mm, mn, N` (`M` is for MB)
 
-![shorthand image](assets/teach-1-bits/mm-t114.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/mm-t114.jpg){: .teach1}\
 Teaching 1: mm, mn
 
 Double-wide M. Vowel is left out. (Teaching 1)
@@ -2116,13 +2116,13 @@ Double-wide M. Vowel is left out. (Teaching 1)
 
 
 ### -NESS `.es`
-![shorthand image](assets/manual-bits/ness-m016.png){: .man}\
+![shorthand image](orthic/manual-bits/ness-m016.png){: .man}\
 Manual: happiness, thoughtfulness, `hapyns, ^otfl.ns` -- ***Deprecated***
 
-![shorthand image](assets/supp-bits/goodness-s.png){: .sup1row}\
+![shorthand image](orthic/supp-bits/goodness-s.png){: .sup1row}\
 Supplement: goodness,
 
-![shorthand image](assets/revised-split/ness-r12.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ness-r12.jpg){: .rev}\
 Revised: ns, slyness, faithfulness, senselessness,
 
 Note in thoughtfulness that ns is not marked as raised. It is in position 2, and positions are relative.
@@ -2133,7 +2133,7 @@ This termination should be written ‑ess detached, by the general rule, and not
 ### -NG -- See ING.
 
 ### -ODE, -OTE `o`
-![shorthand image](assets/revised-split/ode,ote-r21.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ode,ote-r21.jpg){: .rev}\
 Revised: explode, strode, promote, wrote,
 
 
@@ -2141,7 +2141,7 @@ Revised: explode, strode, promote, wrote,
 Supplement, Notes on Reporting.
 
 ### -OLUTE, -UDE, -UTE `u`
-![shorthand image](assets/revised-split/olute,ude,ute-r21.jpg){: .rev}\
+![shorthand image](orthic/revised-split/olute,ude,ute-r21.jpg){: .rev}\
 Revised: absolute, denude, mute\
 Words which might clash: incide/incite, rede/ride/rite, side/site, mode/mote, rode/rote, delude/dilute, illude/elude,
 
@@ -2154,7 +2154,7 @@ Again, too many clashes for my taste! (Cricket)
 
 ### -OSION, -OTION `oun`
 
-![shorthand image](assets/revised-split/osion,otion-r20.jpg){: .rev}\
+![shorthand image](orthic/revised-split/osion,otion-r20.jpg){: .rev}\
 Revised: explosion, lotion,
 
 ### -OTE See -ODE
@@ -2162,21 +2162,21 @@ Revised: explosion, lotion,
 ### -OUD, -OUT, -OUND, -OUNT -- See -OUND, -OUNT
 
 ### -OUGH `o`
-![shorthand image](assets/manual-bits/ough,ought-m016.png){: .man}\
+![shorthand image](orthic/manual-bits/ough,ought-m016.png){: .man}\
 Manual: ought, brought,
 
-![shorthand image](assets/teach-1-bits/ought-t109.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/ought-t109.jpg){: .teach1}\
 Teaching 1: ought, thought,
 
-![shorthand image](assets/revised-split/ough-r12.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ough-r12.jpg){: .rev}\
 Revised: o, brought, plough,
 
 ### -OUND, -OUNT `ou`
 
-![shorthand image](assets/teach-1-bits/ound,ount-t110.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/ound,ount-t110.jpg){: .teach1}\
 Teaching 1: round, sound, count, counter, county, country,
 
-![shorthand image](assets/revised-split/oud,out,ount,ount-r20.jpg){: .rev}\
+![shorthand image](orthic/revised-split/oud,out,ount,ount-r20.jpg){: .rev}\
 Revised: cloud, clout, aloud, route, astound, hound, account, recount,\
 Words which may clash: mound / mount, round / rout,\
 Clarey wrote `klou` for cloud. I suspect he did it because it's easier to write, and, if he comes from a phonetic system it makes no difference, but he forgot to mention it as a rule.
@@ -2198,22 +2198,22 @@ Someone needs to dive into this a bit more, but on first glance it appears all P
 
 
 ### PER-, PRO-, PRE-, PARA-, PARI-, PRI-, PUR-, maybe PRA- `^`
-![shorthand image](assets/supp-bits/person-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/present-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/promise-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/comprehend-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/super,supra-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/private-s.png){: .sup1row}\
+![shorthand image](orthic/supp-bits/person-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/present-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/promise-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/comprehend-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/super,supra-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/private-s.png){: .sup1row}\
 Supplement: person, present, promise, comprehend, super, supra, private,
 
-![shorthand image](assets/supp-bits/perceives-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/person-s.png){: .sup1row}\
+![shorthand image](orthic/supp-bits/perceives-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/person-s.png){: .sup1row}\
 Supplement: perceives, person,
 
-![shorthand image](assets/revised-split/per,pre,pro-r15.jpg){: .rev}\
+![shorthand image](orthic/revised-split/per,pre,pro-r15.jpg){: .rev}\
 Revised: person, present, proclaim, persecute, promise, premise, profane, profess, superfine, supralinear,
 
-![alt shorthand image](assets/revised-split/pr-fam-r16.jpg){: .rev}\
+![alt shorthand image](orthic/revised-split/pr-fam-r16.jpg){: .rev}\
 Revised: primary, private, purchase, purvey,\
 parallel, period, perimeter,
 
@@ -2234,10 +2234,10 @@ In the prefixes super, supra, hyper, the per is expressed by writing the termina
 ### -SCH- -- See CH, Abbreviating Principles and SH
 
 ### -SHIP `.p` or `p`
-![shorthand image](assets/supp-bits/worship-s.png){: .sup1row}\
+![shorthand image](orthic/supp-bits/worship-s.png){: .sup1row}\
 Supplement: worship,
 
-![shorthand image](assets/revised-split/ship-r20.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ship-r20.jpg){: .rev}\
 Revised: fellowship, friendshp, worship,
 
 In accordance with the general method terminations are indicated by writing the last letter or two detached from the rest of the word. (Supplement, exact quote)
@@ -2249,7 +2249,7 @@ Revised, looks like it's connected, and separated in the first example for ease 
 
 
 ### -STRUCT `str`
-![shorthand image](assets/revised-split/struct-r20.jpg){: .rev}\
+![shorthand image](orthic/revised-split/struct-r20.jpg){: .rev}\
 Revised: instruct, obstructing, destructive,
 
 ### SUPER-, SUPRA -- See PER.
@@ -2268,7 +2268,7 @@ Supplement said it better. (Cricket)
 
 No examples in Supplement and Teaching 1.
 
-![shorthand image](assets/revised-split/tch-r12.jpg){: .rev}\
+![shorthand image](orthic/revised-split/tch-r12.jpg){: .rev}\
 Revised: ch, fetch, match, crutch,
 
 
@@ -2282,14 +2282,14 @@ The t may always be omitted in this combination. (Supplement, Teaching 1)
 
 ### TH- `^`
 
-![shorthand image](assets/manual-bits/th-raised-m015.png){: .man}\
+![shorthand image](orthic/manual-bits/th-raised-m015.png){: .man}\
 Manual: the, they, this, them, tho', that,
 
-![shorthand image](assets/teach-1-bits/th-raised-t107.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/th-raised-t107.jpg){: .teach1}\
 Teaching 1: Demonstrating how raising is just writing the word in full, then erasing the TH.\
 although,
 
-![shorthand image](assets/revised-split/th-r15.jpg){: .rev}\
+![shorthand image](orthic/revised-split/th-r15.jpg){: .rev}\
 Revised: than, that, the, them, there, this, those, though, thus, thy, thing,\
 I think they knew him then.
 
@@ -2308,13 +2308,13 @@ The only case of a word written above the line and not presupposing initial Th i
 
 ### -THER `(ther)`
 
-![shorthand image](assets/manual-bits/ther-m016.png){: .man}\
+![shorthand image](orthic/manual-bits/ther-m016.png){: .man}\
 Manual: ther, others, ard, toward,
 
-![shorthand image](assets/revised-split/ther-r12.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ther-r12.jpg){: .rev}\
 Revised: ther, hr, other, mother, rather, either,
 
-![shorthand image](assets/teach-1-bits/ther-t109.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/ther-t109.jpg){: .teach1}\
 Teaching 1: HR, other,
 
 Slur the T into the H circle and put the R inside. (Teaching 1)
@@ -2324,10 +2324,10 @@ Slur the T into the H circle and put the R inside. (Teaching 1)
 
 ### TRANS- `trs`
 
-![shorthand image](assets/supp-bits/transact-s.png){: .sup1row}\
+![shorthand image](orthic/supp-bits/transact-s.png){: .sup1row}\
 Supplement: transact,
 
-![shorthand image](assets/revised-split/trans-r11.jpg){: .rev}\
+![shorthand image](orthic/revised-split/trans-r11.jpg){: .rev}\
 Revised: trans, transfer, transmit, transcript,
 
 ### -TY `y ??`
@@ -2342,12 +2342,12 @@ See also ITY, which includes ETY and IETY.
 
 ### -VE, -IVE, -OVE, -OLVE, -V- `^*`
 
-![shorthand image](assets/supp-bits/arrive-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/gives,en-s.png){: .sup1row}
-![shorthand image](assets/supp-bits/selves-s.png){: .sup1row}\
+![shorthand image](orthic/supp-bits/arrive-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/gives,en-s.png){: .sup1row}
+![shorthand image](orthic/supp-bits/selves-s.png){: .sup1row}\
 Supplement: arrive, gives, given, selves,
 
-![shorthand image](assets/revised-split/ive,ve-r16.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ive,ve-r16.jpg){: .rev}\
 Revised: leave, cove, give, saves, lived, given, loving, grove, novel, movement, prove, solve, shoving, involved,
 
 A dot above and to the right of the word to indicate the V. When the word is inflected the last letter of the inflection is substituted for the dot.
@@ -2361,20 +2361,20 @@ See Modes for Revised's warnings about over-use.
 
 
 ### -WARD `ard`
-![shorthand image](<assets/manual-bits/ward-with-ther-m016 copy.png>){: .rev}\
+![shorthand image](<orthic/manual-bits/ward-with-ther-m016 copy.png>){: .rev}\
 Manual: hr, others, ward, towards,
 
-![shorthand image](assets/teach-1-bits/ward-t109.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/ward-t109.jpg){: .teach1}\
 Teaching 1: forward,
 
-![shorthand image](assets/revised-split/ward-r12.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ward-r12.jpg){: .rev}\
 Revised: ard, inward, outward, forward,
 
 ### -WISE `.se` or `se`
-![shorthand image](assets/supp-bits/otherwise-s.png){: .sup1row}\
+![shorthand image](orthic/supp-bits/otherwise-s.png){: .sup1row}\
 Supplement: otherwise,
 
-![shorthand image](assets/revised-split/wise-r20.jpg){: .rev}\
+![shorthand image](orthic/revised-split/wise-r20.jpg){: .rev}\
 Revised: likewise, otherwise, unwise,
 
 Why not keep the W? (Cricket)
@@ -2384,7 +2384,7 @@ Why not keep the W? (Cricket)
 
 
 ### -YING `G2`
-![shorthand image](assets/revised-split/ying-r20.jpg){: .rev}\
+![shorthand image](orthic/revised-split/ying-r20.jpg){: .rev}\
 Revised: conveying, crying, dying, flying,
 
 Flying looks like fling. (Cricket)
@@ -2400,32 +2400,32 @@ Apparently there's a "list of recognized contractions as issued by the Society (
 
 ### Phrases in Manual
 
-![shorthand image](assets/manual-bits/1gen-phrases-m017.png){: .man}\
+![shorthand image](orthic/manual-bits/1gen-phrases-m017.png){: .man}\
 Manual: able to do; as it is; I am not; I have had; I shall be very; to be; ought to have been; with a view to;
 
 "With a view to" is not worth phrasing for modern material. (Cricket)
 
 ### Phrases in Teaching
 
-![shorthand image](assets/teach-1-bits/1phrases-t116.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/1phrases-t116.jpg){: .teach1}\
 Teaching 1: I should have been; with a view to; able to do so; as soon as;
 
 
 ### Phrases in Revised
-![shorthand image](assets/revised-split/com-phrases-r16.jpg){: .rev}\
+![shorthand image](orthic/revised-split/com-phrases-r16.jpg){: .rev}\
 Revised: in combination; I conceive;
 
-![shorthand image](assets/revised-split/cam-phrases-r16.jpg){: .rev}\
+![shorthand image](orthic/revised-split/cam-phrases-r16.jpg){: .rev}\
 Revised: camphor, candid, the campaign, to cancel;
 
-![shorthand image](assets/revised-split/1phraseology-r23.jpg){: .rev}\
+![shorthand image](orthic/revised-split/1phraseology-r23.jpg){: .rev}\
 Revised: I say; I am not; we have had; as is; there is; to do; to be so; he does not; it should be; as it was; in the; much more; of the; should not do; I shall be very; this is; out of; it is not; as if; with a; by the; that the; to the; we are; as long as; as much as; it is not so; there is no more;\
 \
 Time is frequently saved and legibility increased by joining words togethre in phrases without lifting the pen. This applies especially to commmon words, auxiliaries and particles.
 
 This is a powerful method of abbreviation in the hands of experienced writers, and is specially appliable in the case of Orthic owing to its lineality and facility of joining. A reckless use of phraseography, however, is strongly to be condemned. Experience has shown that beginners are apt to run riot with all sorts of impossible and useless phrases, to the greeat detriment of the speed and legiblity of their writing. 
 
-![shorthand image](assets/revised-split/1phraseology-r24.jpg){: .rev}
+![shorthand image](orthic/revised-split/1phraseology-r24.jpg){: .rev}
 
 The student should therefore exercise the greatest caution at the outset i his use of phraseolgraphy.
 
@@ -2447,17 +2447,17 @@ Using the same notation as above.
 
 ### Manual Word Lists
 
-![shorthand image](assets/manual-bits/a-above-and-m015.png){: .man}\
+![shorthand image](orthic/manual-bits/a-above-and-m015.png){: .man}\
 Manual: and, `a`
 
-![shorthand image](assets/manual-bits/th-raised-m015.png){: .man}\
+![shorthand image](orthic/manual-bits/th-raised-m015.png){: .man}\
 Manual: the, they, this, them, tho', that\
 `^e, ^ey, ^is, ^em, ^o, at`
 
-![shorthand image](assets/manual-bits/ther-m016.png){: .man}\
+![shorthand image](orthic/manual-bits/ther-m016.png){: .man}\
 ther, others, ard, towards
 
-![shorthand image](assets/manual-bits/9common-abbrev-m018.png){: .man}\
+![shorthand image](orthic/manual-bits/9common-abbrev-m018.png){: .man}\
 Manual: about, always, am, amount, an, any, are, were, be, been, because, between, but, can, can be, child, could, do, does, down, ever, for, from, friend, good, great, have, hold, made, might, more, most, not, can't (cannot), nothing, of, of the, on, only, one, once, perhaps, right, round, self, selves, shall, she, should, themselves, therefore, thing, throughougt, thro'out, to, into, under, week, would, which, with, you, yours
 
 
@@ -2481,7 +2481,7 @@ red, rou, cou, rt, mst, mst, pt, pnt, cd, hd, hd, hd, wd, wd, mst, mst, mt, mt
 {: .code}
 
 #### Examples of Abbreviations -- Supplement
-![sup pg 11](assets/supp-bits/1abb1-s11.png){: .sup}\
+![sup pg 11](orthic/supp-bits/1abb1-s11.png){: .sup}\
 Supplement:\
 able, ably, above, according, acqu, adj, advantage, after, afternoon, afraid, ages, agent, also, already, announce, appropriate, apparent, arrange, arrive, -ation, -ational, baptist, be, being\
 
@@ -2501,7 +2501,7 @@ comprehend, concerning, conserve, consideration, counter, country, course, court
 *^hend, *cG1, *s^*, *sed, *sed.n, cour, coury, crs, crt, dr, def, def, deft, ea, edor, ls, _end^r, een, ^nG2, ^nt, ^ry
 {: .code}
 
-![sup pg 12](assets/supp-bits/1abb2-s12.png){: .sup}\
+![sup pg 12](orthic/supp-bits/1abb2-s12.png){: .sup}\
 Supplement:\
 evident, evil, executor, except, exercise, extraordinary, favour, -fection, -fication, foreign, forgive, forth, forward, found, from, -ge, -gn, -gram,\
 half, hand, head, help, him, his, important, inch, individual, interest, -ism, -ive, judge, just, justice, king, kingdom, know, known, knowledge, lady, language, large, largest, letter,\
@@ -2528,7 +2528,7 @@ circumstance: `circe`\
 institute: `instute`
 
 
-![sup pg 12](assets/supp-bits/1abb3-s13.png){: .sup}\
+![sup pg 12](orthic/supp-bits/1abb3-s13.png){: .sup}\
 Supplement:\
 notwithstanding, number, obedient, opportunity, over, page, pages, paper, part, party, particular, peculiar, people, perceives, person, philo-, philosophy, plaintif, print, practice, preconceived, present,\
 private, promise, property, public, publish, quite, religion, report, respectively, satisfy, satisfactory, Saviour, scarecely, school, scribe, selves, serves, servant, several, sir, sirs, -ship, worship, short, shorthand, sign, signify,\
@@ -2543,11 +2543,11 @@ Teaching 1 includes useful comments in the list. See [Jacob Moena's transcript o
 
 #### Common Words
 
-![shorthand image](assets/teach-1-bits/1list-t110.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/1list-t110.jpg){: .teach1}\
 Teaching 1: Also, each, any, because, cause, child, children, from, form, great, much, that, already, according, after, both, else, even, except, help, know, little, letter, part, sir, work, word, would / world, party
 
 #### Other Abbreviations, Mode 2
-![shorthand image](assets/teach-1-bits/1list-t113.jpg){: .teach1}\
+![shorthand image](orthic/teach-1-bits/1list-t113.jpg){: .teach1}\
 Teaching 1: different, difference, ultimo, interest
 
 
@@ -2557,12 +2557,12 @@ Teaching 1: different, difference, ultimo, interest
 
 #### Abbreviations for Common Words, Revised page 13
 
-![shorthand image](assets/revised-split/1common-words-r13.jpg){: .rev}\
+![shorthand image](orthic/revised-split/1common-words-r13.jpg){: .rev}\
 Revised: a, an, able, about, above, after, already, also, always, am, amount, anger, answer, any, anyone, are, are not, be, beg, big, body, but, both, came, come, can, can't, child, could, course, court, dear, do, does, down, even, for, form, forthwithy, found, friend, from, further, general, gentleman, gentlemen, good, great, had, half, have, having, into, like, made, might, more, most, much, must, never, not, note, nothing, of, on, once, one, out, over, perhaps, right, rightful, round, same, some, self, shall, she, sould, something, state, to, under, very, verify, weak, week, were, what, which, whom, with, without, would, young, youngster, you, yours, youth
 
 #### General Methods of Abbreviation, Revised page 19
 
-![shorthand image](assets/revised-split/1abb-gen-mthd-r19.jpg){: .rev}\
+![shorthand image](orthic/revised-split/1abb-gen-mthd-r19.jpg){: .rev}\
 Revised, page 19:\
 acknowledge, especially, reference, regulation, extraordinary, ordinary, representative\
 delete, erode, indeed, meet, read\
@@ -2584,10 +2584,10 @@ The two forms of ea are used respectively for each and eat. They may be generall
 
 (Why aren't these with the others?)
 
-![shorthand image](assets/revised-split/1ex-abbr-r22.jpg){: .rev}\
+![shorthand image](orthic/revised-split/1ex-abbr-r22.jpg){: .rev}\
 Revised page 22: accord, according, advantage, afraid, afternoon, announce, apparent, appropriate, arrange, back, background, baptise, baptist, beautiful, believe, bishop, boy, breech, breach, bread, caught, command, commence, comment, common, commonwealth, concerning, consideration, consult, consultation, counter, country, county, dark, darkness, difference, different, difficult, each, eat, else, where, endeaor, except, exception, executor, exercise, expect, favor, female, foreign, forgive, glorify, grade, hand, happy, help, high, him, his, horrify, importance, important, individual, insult, interest, joy, just, justice, king, kingdom, know, known, knowledge, lady, ladyship, language, large, largest, laughter, lead, least, letter, little, lord, mad, male, make, meek, member, morning, mortgage, nearest, necessary
 
-![shorthand image](assets/revised-split/1ex-abbr-r23.jpg){: .rev}\
+![shorthand image](orthic/revised-split/1ex-abbr-r23.jpg){: .rev}\
 Revised, page 23: neighbor, nevertheless, next, nor, notwithstanding, number, obedient, object, owner, opportunity, paper, parade particular, party, partly, peculiar, people, puip, philo-, philosophy, plaintif, practice, practical, practise, preach, preacher, property, public, publish, quiet, quietness, report, result, satisfy, satisfactory, saviour, scarcely, selves, serves, serve, servant, short, shorthand, signify, signification, sir, sirs, solicitor, sometimes, source, speak, special, spirit, spect, stage, stake, strong, strength, subject, such, suchas, superior, toy, treacherous, trust, trustee, voyage, wisdom, word, work, yeoman
 
 

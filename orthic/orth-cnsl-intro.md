@@ -11,7 +11,7 @@ Callendar wrote the Manual in 1891, then, instead of updating it, he issued the 
 
 This book addresses the first deficiency, hopefully without creating too much more confusion. It assumes you have read the Manual or Revised.
 
-[Cricket's Shorthand Course](cr-shorthand-course.md) will help with the second.
+[Cricket's Shorthand Course](course/cr-shorthand-course.md) will help with the second.
 
 When cropping images, I usually chose just the rows showing the Orthic outline. There are usually enough longhand words in the image that you can use your browser's Search feature to find the rule in the text.
 
