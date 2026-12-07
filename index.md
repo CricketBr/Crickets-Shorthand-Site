@@ -4,7 +4,11 @@ title: CSW Homepage
 rev: 2026-12-04 158
 ---
 
+<a id="sitemap">
+
 # Cricket's Shorthand Site
+
+Home of Cricket's Generic Shorthand Course and Orthic Consolidated.
 
 Finally! All in one place and with human-readable URLs.
 
@@ -12,84 +16,46 @@ Still a work in progress. Plans will probably change.
 
 Comments and corrections are more than welcome. See contact info below.
 
-## Full Table of Contents
-{: .no_toc}
-* toc
-{:toc}
+## Cricket's Generic Shorthand Course
 
-## Cricket's Shorthand Course
+*Being guidance for practice material and methods when the shorthand textbook is insufficient.*
 
-### [Course](course/cr-shorthand-course.md)
+[Course Introduction](course/course-main.md)
 
-A series of steps for learning shorthand, especially if you don't have a teacher to guide you.
 
-Currently in the middle of a very large rewrite.
+Contains, among other things:
 
-### [Course Extras](course/cr-shorthand-course-extras.md)
+- Course with exercises and advice to supplement the textbook. Currently in the middle of a very large rewrite.
 
-Mostly long quotes and details from other books that are useful but also distracting.
+- Quotes and details from other books that are useful but also distracting.
 
-### Course Summary -- Not Started
+- Tips page that's shorter than the course. I've accumulated them over the years. Will eventually be replaced by Cricket's Shorthand Course. (Note to Self: Also check GDrive version for comments.)
 
-Because the first one, with all the reasons and references, is too long.
+- List of dictation software suitable for practicing shorthand (or not suitable, with reasons).
 
-### [Tips](course/cr-shorthand-tips.md)
-
-A collection of tips I've accumulated over the years. Will eventually be replaced by Cricket's Shorthand Course. (Note to Self: Also check GDrive version for comments.)
-
-### [Dictation Program List](tts-dictation-program-list.md)
-
-A list of dictation software suitable for practicing shorthand (or not suitable, with reasons).
-
-### [Swem's Systematic Speed Course](swem-systematic-speed-course.md)
-
-Swem intends this for students who have reached 80wpm for 5 minutes on unseen material. It can be used, with modifications, at 60wpm for 1 minute.
+- Swem's Systematic Speed Course for Advanced Writers. Swem wrote this for students who have reached 80wpm for 5 minutes on unseen material, but it can be used, with modifications, at 60wpm for 1 minute.
 
 ## Orthic Consolidated
 
-### [Reference](orthic/orth-cnsl-ref.md)
-
 *Being an Improved and Expanded Consolidation of Various Books with Clarifications, Additions, Warnings and Opinions of the Author and Others who Might Comment*
 
-The four Orthic books were written by three different authors on two continents. Instead of issuing a revised manual, books 2 and 3 (Supplement and Teaching) only show changes to the system. They move rules around, add some, and change others. The 4th (Clarey, Orthic: Revised, Extended and Improved), written many years later, is the complete system but has some significant differences.
+The rules for Orthic are spread over several books, and the books are not entirely in agreement.
 
-This page combines all the rules from all the books, except parts of Reporting Style. It is *not* intended as an introduction to Orthic. Teaching is best for that, even though it's awkward. It says, "Read this section of this the Manual, and This section of the Supplement, and here are a few more changes," (I don't recommend Clarey's Revised, even though it was intended as a stand-alone book. There are too many changes from the other books.)
+[Orthic Consolidated Introduction](orthic/orth-cnsl-intro.md)
 
-Hopefully this page creates more clarity than confusion.
+Contains, among other things:
 
-### Study Lists -- Not Started
+- Links to sources of manuals and reading material in different formats, both original and modern.
 
-Lists of words by rule, created as Cricket needs them.
+- Words from examples. Copies and transcripts of the shorthand in most of the original books. This is useful to look up examples, and was much faster to make than a dictionary.
 
+- Orthic Consolidated Course. Not started. The book Cricket wish she could have learned from. 
 
-
-### Orthic Consolidated Reverse Rules -- Not Started
-
-Rules sorted by Orthic spelling.
-
-<a id="reading">
-
-## Orthic Reading Material
-
-No promises about accuracy. Let me know if you find a mistake and I'll fix it or at least note it.
-
-* [The Cat Who Walked By Himself, Rudyard Kipling, Orthic](orthic/orth-reading-cricket/cat-main.md)\
-Written in shorthand by Cricket. Three columns: Typed, Fully Written, (Slightly) Abbreviated. Not well proof-read.
-
-* [Carry On Jeeves, PG Wodehouse. Humour, Orthic](orthic/orth-reading-cricket/carry-on-main.md)\
-Written in Shorthand by Cricket. Starts with Fully Written Style and adds rules a bit at a time. Text from 
-[Carry On Jeeves on Project Gutenberg](https://www.gutenberg.org/cache/epub/65974/pg65974-images.html)
-
-* [Reading Material on Orthic Shorthand Site (orthic.shorthand.fun)](https://orthic.shorthand.fun/reading) 
-
-* [Words from Examples](orthic/orth-cnsl-words-examples.md)\
-All the words used as examples and in longer passages. Includes Aesop's Fables and <!-- cspell:disable --> Dufferin's Speech <!-- cspell:enable -->, but not Psalms or New Testament. Useful to look up examples.
-
-<a id="papers-lists">
+- Study Lists. Not Started. Lists of words by rule, created as Cricket needs them. This will be useful for practicing rules.
 
 ## Papers and Word Lists
 
-Future Project. Word lists nicely formatted with room for shorthand, to make a dictionary, and some with Orthic.
+Future Project. Paper at useful spacing, and word lists nicely formatted with room for shorthand, to make a dictionary, and some with Orthic.
 
 <a id="licence">
 
@@ -97,36 +63,9 @@ Future Project. Word lists nicely formatted with room for shorthand, to make a d
 
 Contact information and canonical copy of this document is at [Cricket's Shorthand Site](https://cricketbr.github.io/Crickets-Shorthand-Site/) . Comments and corrections welcome!
 
-Unless otherwise stated, all material on this site is licensed under a Creative Commons Attribution-ShareAlike 4.0 International license, <https://creativecommons.org/licenses/by-sa/4.0/> .
+Unless otherwise stated, all material created by Cricket is licensed under a Creative Commons Attribution-ShareAlike 4.0 International license, <https://creativecommons.org/licenses/by-sa/4.0/> . Canonical copy is at [Cricket's Shorthand Website]({{site.url}}).
 
-Based on works listed on each page under [Sources](#sources), which may have additional licensing requirements.
-
-You are welcome to copy and share the files exactly as presented here. All the files include a revision date, copyright notice, and a link to this source.
-
-<a id="sitemap">
-
-## Site Map
-
-* Cricket’s Shorthand Course
-  * [Course](course/cr-shorthand-course.md) -- A work in progress
-  * Course Summary – Not Started
-  * [Tips](course/cr-shorthand-tips.md)
-  * [Dictation Program List](tts-dictation-program-list.md)
-  * 
-* Orthic Consolidated
-  * [Reference](orth-cnsl-ref.md)
-  * Study Lists – Not Started
-  * [Words from Examples](orthic/orth-cnsl-words-examples.md)
-  * Orthic Consolidated Reverse Rules – Not Started
-  * [Orthic Reading Material](#reading)
-* [Papers and Word Lists](#papers-lists)
-* [License](#license)
-* [Contact](#contact)
-
-
-
-
-
+Each part of the site has a link to sources, which describe the additional licensing requirements of each source. (If not stated, assume Berne Convention applies.)
 
 <a id="contact">
 

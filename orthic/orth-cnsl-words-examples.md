@@ -1,8 +1,8 @@
 ---
 layout: default
 title: OCWdsEx - Orthic Words from Examples
+rev: 2026-12-07 wip, formal change long not yet started.
 ---
-
 # Orthic Words From Examples
 
 This document will help you find words used as examples in the various books. It is *not* a substitute for reading the books. Often the text around an example will highlight possible conflicts.

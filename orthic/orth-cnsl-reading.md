@@ -1,3 +1,9 @@
+---
+layout: default
+title: OC-intro
+rev: 2026-12-07 wip, formal change long not yet started.
+---
+
 Modern reading material
 
 Written by Cricket

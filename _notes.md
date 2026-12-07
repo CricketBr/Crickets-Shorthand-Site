@@ -1,3 +1,11 @@
+---
+layout: default
+title: CSW Course Notes To Self
+rev: 2026-12-07 wip change log not started
+---
+
+# Generic Shorthand Course Extras - under construction
+
 # Notes To Self
 
 ## To Do Or Consider

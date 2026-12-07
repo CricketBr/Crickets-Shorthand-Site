@@ -1,28 +1,20 @@
+---
+layout: default
+title: OC-Sources
+rev: 2026-12-07 wip, formal change long not yet started.
+---
+
 in progress
+
+# Orthic Consolidated Sources
 
 Orthic is also known as Callendar's Orthographic Cursive, and The Cambridge System.
 
-
-Callendar wrote the Manual in 1891, then, instead of updating it, he issued the Supplement in 1892. This booklet moved some rules from advanced to intermediate, and changed a few. Stevens wrote The Teaching of Orthic Shorthand in 1896, and, again, instead for writing complete book, he told the readers to refer to the previous publications. He also moved rules between levels, added some, and, I suspect, changed a few. Finally, in 1911, Clarey wrote Orthic Shorthand: Revised, Extended and Improved. That book brought together all the rules, changed a few, and removed the distinct levels. (See below for full titles and links to the books.)
-
-This book addresses the first deficiency, hopefully without creating too much more confusion. It assumes you have read the Manual or Revised.
-
-[Cricket's Shorthand Course](../course/cr-shorthand-course.md) will help with the second.
-
-When cropping images, I usually chose just the rows showing the Orthic outline. There are usually enough longhand words in the image that you can use your browser's Search feature to find the rule in the text.
+As described in [Introduction to Orthic Consolidated](orth-consl-intro.md), the rules for Orthic are spread over three authorized books, a book written a few years later on another continent, and a few modern sites. Each one makes a few changes to the system. Books 2 and 3 often refer to an earlier book for details.
 
 Image file names are of the format concept-book-page.ftype, where page is the page of the original scanned document.
 
-The Supplement does not have images for all concepts, often referring to the large plate in the Manual for the Reporting level. Teaching sometimes improves on that. In these cases, I have only used images from Teaching.
-
-Teaching also has good examples of the ambiguity some of the more complicated rules are intended to prevent.
-
-Revised? It's mixed bag. It's clearly written, but some of the changes to allow more speed conflict with the earlier books and result in rules that are harder to explain. Some of its rules are only needed to accommodate Clarey's loopier style of writing. Sometimes, though, its explanations are better.
-
-
-
-magazine - Stephens refers to it in Teaching, but there are no issues online.
-
+## Original Documents
 
 **Phonetic Cursive**\
 A Manual of Phonetic Cursive Shorthand\
@@ -74,13 +66,17 @@ Some of Clarey's explanations and examples are good. Some of his additions and c
 Revised has aged into Public Domain.
 {: .rev}
 
+**Magazine of the Cambridge Shorthand Society**\
+Stephens refers to this at the end of Teaching 1, but there are no issues online.
+
+## Modern Resources
+
 **Dictionary**\
 [orthic.shorthand.fun](https://orthic.shorthand.fun/dictionary)\
 Clipped, assembled and programmed by Jeremy W. Sherman\
 Includes a notation that will encode Orthic text into ASCII. Contains all the example words from the Manual and the Supplement, and several examples from writing specimens in the Manual. 
 
-**License for Orthic Consolidated**\
-Orthic Consolidated is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/). Links to all sources are included, and licenses noted where available. Canonical copy is at [Cricket's Shorthand Website]({{site.url}}).
+
 
 *If not stated, the rule comes from The Manual.* I have been careful to show where each rule is introduced, but less careful to show who said what. Note that, since it's difficult not to pick up the original accent, you cannot rely on that to separate my words from any other author's. (Cricket)
 
@@ -96,3 +92,11 @@ Often a writer will explain a rule, then break it on the next page. I think that
 - They are used to writing for experienced readers who can fill in the blanks easily, and don't need perfect penmanship.
 
 Don't worry about it. The only true test of shorthand quality is whether the intended reader can read it at the intended time, for the intended purpose. (I strongly suggest you define those each time you pick up the pen.)
+
+
+
+
+
+
+
+include link to discord iss and reddit orthic, reddit shorthand

@@ -5,16 +5,11 @@ rev: 2025-07-11 154
 ---
 # Orthic Consolidated – Reference
 
-Being an Improved and Expanded Consolidation of Various Books with Clarifications, Additions, Warnings and Opinions of the Author and Others who Might Comment. For those who have already read the Manual or Clarey's Revised, not including Reporting.
-{: .subtitle}
-
 Contact information and canonical copy of this document is at [Cricket's Shorthand Site](https://cricketbr.github.io/Crickets-Shorthand-Site/) . Comments and corrections welcome!
 
 This document is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International license](https://creativecommons.org/licenses/by-sa/4.0/) .
 
 Based on works listed below under [Sources](#sources), which may have additional licensing requirements.
-
-
 
 ## Table of Contents (Short)
 {: .no_toc}
@@ -43,6 +38,19 @@ As described in [Introduction to Orthic Consolidated](orth-consl-intro.md), the 
 This page brings all the rules from all four books together and sorts them alphabetically, for easy reference and comparison. It is *not* intended as an introduction to Orthic.
 
 Currently, the best way to learn Orthic is by following Stephen's Teaching of Orthic Shorthand, even though it is awkward to use. (Instead of writing the rules and examples, it refers to the students to earlier books). (See [Sources(orth-cnsl-sources.md)] for link.)
+
+
+When cropping images, I usually chose just the rows showing the Orthic outline. There are usually enough longhand words in the image that you can use your browser's Search feature to find the rule in the text.
+
+Image file names are of the format concept-book-page.ftype, where page is the page of the original scanned document.
+
+The Supplement does not have images for all concepts, often referring to the large plate in the Manual for the Reporting level. Teaching sometimes improves on that. In these cases, I have only used images from Teaching.
+
+Teaching also has good examples of the ambiguity some of the more complicated rules are intended to prevent.
+
+Revised? It's mixed bag. It's clearly written, but some of the changes to allow more speed conflict with the earlier books and result in rules that are harder to explain. Some of its rules are only needed to accommodate Clarey's loopier style of writing. Sometimes, though, its explanations are better.
+
+
 
 ### A Note About Styles, Levels, and Mixing Sources {#styles-levels}
 
@@ -567,7 +575,7 @@ Revised: G, gb, gd, gh, gl, gm, gn, gr, gs, gy,
 
 -GD-: Note the merge.
 
--GT-: No examples.
+-GT-: No examples found.
 
 
 ### -H-: -CH- and -WH-
@@ -747,7 +755,7 @@ See P for PH, PHTH and PTH. Sometimes the H turns in the opposite direction.
 See RH, SH and TH for those joins. Sometimes H is smaller or not completed.
 
 -CHL-:   `cl`\
-(Supplement, Notes on Reporting, no examples)\
+(Supplement, Notes on Reporting, no examples found)\
 Probably chose to go phonetic instead of dealing with the CH circle. (Cricket)
 
 
@@ -1665,13 +1673,13 @@ Revised: impeded, sided, eroded, concluded, secreted, indited, voted,
 ![shorthand image](/revised-split/ence-r20.jpg){: .rev}\
 Revised: influence, residence, confidence,
 
-Supplement, under Terminations, says to detach it. No examples.{: .sup1row}
+Supplement, under Terminations, says to detach it. No examples found.{: .sup1row}
 
 #### -ENCY `.cy`, `cy`
 ![shorthand image](/revised-split/ency-r20.jpg){: .rev}\
 clemency, competency, emergency,
 
-Supplement, under Terminations, says to detach it. No examples.{: .sup1row}
+Supplement, under Terminations, says to detach it. No examples found.{: .sup1row}
 
 
 #### -ENT `.t`
@@ -1821,7 +1829,7 @@ Diagram is a good example of relative vs absolute positioning. (Cricket)
 ![shorthand image](/revised-split/graph-r20.jpg){: .rev}\
 Revised: lithograph, paragraph, geography,
 
-Supplement, under Terminations, says to detach it. No examples.{: .sup1row}
+Supplement, under Terminations, says to detach it. No examples found.{: .sup1row}
 
 #### -GUE (One Syllable) `g`
 
@@ -1910,7 +1918,7 @@ See -EDE for note.
 ![shorthand image](/revised-split/ism-r19.jpg){: .rev}\
 idealism, conservatism, socialism,
 
-Supplement, under Terminations, says to detach it. No examples.{: .sup1row}
+Supplement, under Terminations, says to detach it. No examples found.{: .sup1row}
 
 #### -ITE See -IDE.
 
@@ -2186,7 +2194,7 @@ Supplement said it better. (Cricket)
 
 ### -TCH- `ch`
 
-No examples in Supplement and Teaching 1.
+No examples found.
 
 ![shorthand image](/revised-split/tch-r12.jpg){: .rev}\
 Revised: ch, fetch, match, crutch,

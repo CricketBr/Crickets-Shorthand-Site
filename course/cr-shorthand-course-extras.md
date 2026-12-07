@@ -1,3 +1,13 @@
+---
+layout: default
+title: CSW Course Extras
+rev: 2026-12-07 wip change log not started
+---
+
+# Generic Shorthand Course Extras - under construction
+
+
+
 Quote or reference recently read report, using note hand in the high school classroom of teachers college. Kids with pork cursive could write decent shorthand
 
 
