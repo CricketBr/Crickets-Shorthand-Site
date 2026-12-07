@@ -1,6 +1,19 @@
 # Introduction to Orthic Consolidated
 
-Orthic shorthand is a good first shorthand for most students. It is quick to learn at the Fully Written Level, and multiple levels can be used in a single sentence without confusion. Based on stroke counts, its speed potential is comparable to other office and personal use shorthands. The Abbreviated and Reporting levels are even faster.
+Orthic shorthand is a good first shorthand for most students. It is quick to learn at the Fully Written Level (fully orthographic), and multiple levels can be used in a single word without confusion. Based on stroke counts, its speed potential is comparable to other office and personal use shorthands. The Abbreviated and Reporting levels are even faster. It is always safe to fall back on Fully Written, or to use orthographic vowels instead of phonetic.
+
+Orthic is also known as Callendar's Orthographic Cursive, and The Cambridge System.
+
+
+
+
+
+Orthographic: The spelling you learned in school, both when you first learned to read, and after you learned to spell "correctly."
+
+Phonetic: How you say it, or how the shorthand author says it, or how you think you say it. 
+
+I strongly prefer a combination of orthographic and phonetic. Use the spelling that makes the most sense to you, even if it's not the way your high school teacher expected.
+
 
 In keeping with tradition, this book begins with a list of the deficiencies of previous books:
 - Rules are spread out over too many publications.
@@ -11,7 +24,7 @@ Callendar wrote the Manual in 1891, then, instead of updating it, he issued the 
 
 This book addresses the first deficiency, hopefully without creating too much more confusion. It assumes you have read the Manual or Revised.
 
-[Cricket's Shorthand Course](course/cr-shorthand-course.md) will help with the second.
+[Cricket's Shorthand Course](../course/cr-shorthand-course.md) will help with the second.
 
 When cropping images, I usually chose just the rows showing the Orthic outline. There are usually enough longhand words in the image that you can use your browser's Search feature to find the rule in the text.
 
@@ -19,9 +32,9 @@ Image file names are of the format concept-book-page.ftype, where page is the pa
 
 The Supplement does not have images for all concepts, often referring to the large plate in the Manual for the Reporting level. Teaching sometimes improves on that. In these cases, I have only used images from Teaching.
 
-Teaching also has good examples of the ambguity some of the more complicated rules are intended to prevent.
+Teaching also has good examples of the ambiguity some of the more complicated rules are intended to prevent.
 
-Revised? It's mixed bag. It's clearly written, but some of the changes to allow more speed conflict with the earlier books and result in rules that are harder to explain. Some of its rules are only needed to accomodate Clarey's loopier style of writing. Sometimes, though, its explanations are better.
+Revised? It's mixed bag. It's clearly written, but some of the changes to allow more speed conflict with the earlier books and result in rules that are harder to explain. Some of its rules are only needed to accommodate Clarey's loopier style of writing. Sometimes, though, its explanations are better.
 
 "No examples" means no example in the explanation of the rules, up to but not including Reporting. Let me know if you find any! ([Orthic Consolidated Example Words](orth-cnsl-words-examples.md) and [Orthic Consolidated Passages](orth-cnsl-words-passages.md) ) are useful resources, but do not include Reporting, Psalms, or the New Testament.
 

@@ -47,7 +47,7 @@ Swem intends this for students who have reached 80wpm for 5 minutes on unseen ma
 
 ## Orthic Consolidated
 
-### [Reference](orth-cnsl-ref.md)
+### [Reference](orthic/orth-cnsl-ref.md)
 
 *Being an Improved and Expanded Consolidation of Various Books with Clarifications, Additions, Warnings and Opinions of the Author and Others who Might Comment*
 
@@ -73,16 +73,16 @@ Rules sorted by Orthic spelling.
 
 No promises about accuracy. Let me know if you find a mistake and I'll fix it or at least note it.
 
-* [The Cat Who Walked By Himself, Rudyard Kipling, Orthic](orth-reading-cricket/cat-main.md)\
+* [The Cat Who Walked By Himself, Rudyard Kipling, Orthic](orthic/orth-reading-cricket/cat-main.md)\
 Written in shorthand by Cricket. Three columns: Typed, Fully Written, (Slightly) Abbreviated. Not well proof-read.
 
-* [Carry On Jeeves, PG Wodehouse. Humour, Orthic](orth-reading-cricket/carry-on-main.md)\
+* [Carry On Jeeves, PG Wodehouse. Humour, Orthic](orthic/orth-reading-cricket/carry-on-main.md)\
 Written in Shorthand by Cricket. Starts with Fully Written Style and adds rules a bit at a time. Text from 
 [Carry On Jeeves on Project Gutenberg](https://www.gutenberg.org/cache/epub/65974/pg65974-images.html)
 
 * [Reading Material on Orthic Shorthand Site (orthic.shorthand.fun)](https://orthic.shorthand.fun/reading) 
 
-* [Words from Examples](orth-cnsl-words-examples.md)\
+* [Words from Examples](orthic/orth-cnsl-words-examples.md)\
 All the words used as examples and in longer passages. Includes Aesop's Fables and <!-- cspell:disable --> Dufferin's Speech <!-- cspell:enable -->, but not Psalms or New Testament. Useful to look up examples.
 
 <a id="papers-lists">
