@@ -116,7 +116,7 @@ You are welcome to copy and share the files exactly as presented here. All the f
 * Orthic Consolidated
   * [Reference](orth-cnsl-ref.md)
   * Study Lists – Not Started
-  * [Words from Examples](orth-cnsl-words-examples.md)
+  * [Words from Examples](orthic/orth-cnsl-words-examples.md)
   * Orthic Consolidated Reverse Rules – Not Started
   * [Orthic Reading Material](#reading)
 * [Papers and Word Lists](#papers-lists)

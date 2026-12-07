@@ -1317,7 +1317,7 @@ Use left-W at the beginning of a word, except before R. It can start at the 3:00
 
 Another way to remember *W* is to point out that whether initial or final, *it is an upward tick*. The letter may be written either circularly or angularly. (Teaching 1)
 
-Note Calendar (Revised) differs, for *would* and *world*.
+Note Callendar (Revised) differs, for *would* and *world*.
 
 -SW-: The angular form of W is used after S. (Teaching 1; demonstrated but not explained in Manual)
 

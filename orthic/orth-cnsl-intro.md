@@ -4,11 +4,17 @@ Orthic shorthand is a good first shorthand for most students. It is quick to lea
 
 Orthic is also known as Callendar's Orthographic Cursive, and The Cambridge System.
 
+The Fully Written level is orthographic. It uses the spelling you learned in school, after you learned to spell "correctly."
+
+Ordinary Level simplifies spelling (closer to the way you wrote as a young child), and adds a few rules to reduce writing even more.
+
+Abbreviated 
 
 
 
 
-Orthographic: The spelling you learned in school, both when you first learned to read, and after you learned to spell "correctly."
+
+
 
 Phonetic: How you say it, or how the shorthand author says it, or how you think you say it. 
 
