@@ -6,10 +6,8 @@ rev: 2025-07-11 146
 spellchecker testing
 
 
-link testing
-
-[](www.onebit.ca)
-[www.onebit.ca]()
+Link shortform
+[orthic.shorthand.fun]()
 
 
 <!-- cspell:disable-next-line -->
