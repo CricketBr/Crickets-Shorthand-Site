@@ -345,7 +345,7 @@ img.def {
 }
 
 .man {
-    border: 4px solid var(--colBorders);
+    /* border: 4px solid var(--colBorders); */
 }
 
 img.man {
@@ -355,7 +355,7 @@ img.man {
 
 img.man1row {
     height: 2.3em;
-    border-top: 4px solid var(--colBorders);
+    /* border-top: 4px solid var(--colBorders); */
 }
 
 .sup {
@@ -369,12 +369,12 @@ img.sup {
 img.sup1row {
     height: 2.4em;
     /* 2.2 too small  */
-    border-top: 4px dashed var(--colBorders);
+    /* border-top: 4px dashed var(--colBorders); */
 }
 
 
 .teach1 {
-    border: 7px double var(--colBorders);
+    /* border: 7px double var(--colBorders); */
 }
 
 img.teach1 {
@@ -384,12 +384,12 @@ img.teach1 {
 
 img.teach1-1row {
     height: 2.2em;
-    border-top: 7px double var(--colBorders);
+    /* border-top: 7px double var(--colBorders); */
     padding-top: 0.5ex;
 }
 
 .rev {
-    border: 5px dotted var(--colBorders);
+    /* border: 5px dotted var(--colBorders); */
 }
 
 img.rev {
@@ -398,7 +398,7 @@ img.rev {
 
 img.rev1row {
     height: 2.5em;
-    border-top: 5px dotted var(--colBorders);
+    /* border-top: 5px dotted var(--colBorders); */
 }
 
 pre,

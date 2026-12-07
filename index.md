@@ -8,9 +8,7 @@ rev: 2026-12-04 158
 
 # Cricket's Shorthand Site
 
-Home of Cricket's Generic Shorthand Course and Orthic Consolidated.
-
-Finally! All in one place and with human-readable URLs.
+Home of *Cricket's Generic Shorthand Course* and *Orthic Consolidated*.
 
 Still a work in progress. Plans will probably change.
 
@@ -21,7 +19,6 @@ Comments and corrections are more than welcome. See contact info below.
 *Being guidance for practice material and methods when the shorthand textbook is insufficient.*
 
 [Course Introduction](course/course-main.md)
-
 
 Contains, among other things:
 
@@ -45,17 +42,19 @@ The rules for Orthic are spread over several books, and the books are not entire
 
 Contains, among other things:
 
-- Links to sources of manuals and reading material in different formats, both original and modern.
+- Alphabetical list of rules from all sources, for easy comparison.
+
+- Links to manuals and reading material in different formats, both original and modern.
 
 - Words from examples. Copies and transcripts of the shorthand in most of the original books. This is useful to look up examples, and was much faster to make than a dictionary.
 
-- Orthic Consolidated Course. Not started. The book Cricket wish she could have learned from. 
+- Orthic Consolidated Course. Not started. The book Cricket wish she had years ago. 
 
-- Study Lists. Not Started. Lists of words by rule, created as Cricket needs them. This will be useful for practicing rules.
+- Study Lists. Not Started. Lists of words by rule, created as Cricket needs them. This will be useful for practicing rules. Might just be part of the course.
 
 ## Papers and Word Lists
 
-Future Project. Paper at useful spacing, and word lists nicely formatted with room for shorthand, to make a dictionary, and some with Orthic.
+Future Project. Paper at useful spacing, and word lists nicely formatted with room for shorthand, to make a dictionary.
 
 <a id="licence">
 

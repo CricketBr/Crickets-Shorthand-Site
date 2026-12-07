@@ -6,7 +6,7 @@ rev: 2026-12-07 wip, formal change long not yet started.
 
 # Reading Material, Orthic Consolidated
 
-## Modern Reading MAterial
+## Modern Reading Material
 
 ### Written by Cricket
 
