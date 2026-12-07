@@ -268,7 +268,7 @@ I only learned about this test a few years ago, and tried it after decades of wr
 
 Experiment with skipping lines. Even if the size doesn’t change, it sometimes gives your hand a bit more freedom.
 
-"The actual size of the characters may be varied according to circumstances, such as the goodness of the light and the writing materials. The minuteness of any kind of writing is limited by the size of the smallest characters. In Orthic the small size may be made as small as desired, and the small circle may be reduced to a dot, but it is best to make the small characters about one-twelfth of an inch long (2.1mm), and the large ones at least twice as big." — Clarey, Orthic Revised, General Rules
+"The actual size of the characters may be varied according to circumstances, such as the goodness of the light and the writing materials. The minuteness of any kind of writing is limited by the size of the smallest characters. In Orthic the small size may be made as small as desired, and the small circle may be reduced to a dot, but it is best to make the small characters about one-twelfth of an inch long (2.1mm), and the large ones at least twice as big." — Clarey, Orthic: Revised, Extended and Improved, General Rules
 
 ### A Note on Making Your Own Material
 

@@ -51,11 +51,11 @@ Swem intends this for students who have reached 80wpm for 5 minutes on unseen ma
 
 *Being an Improved and Expanded Consolidation of Various Books with Clarifications, Additions, Warnings and Opinions of the Author and Others who Might Comment*
 
-The four Orthic books were written by three different authors on two continents. Instead of issuing a revised manual, books 2 and 3 (Supplement and Teaching) only show changes to the system. They move rules around, add some, and change others. The 4th (Revised), written many years later, is the complete system but has some significant differences.
+The four Orthic books were written by three different authors on two continents. Instead of issuing a revised manual, books 2 and 3 (Supplement and Teaching) only show changes to the system. They move rules around, add some, and change others. The 4th (Clarey, Orthic: Revised, Extended and Improved), written many years later, is the complete system but has some significant differences.
 
-This page combines all the rules from all the books, except parts of Reporting Style. It is *not* intended as an introduction to Orthic. Teaching or Revised is best for that, even though it's awkward. It says, "Read this section of this the Manual, and This section of the Supplement, and here are a few more changes," (Anything Revised does differently just feels wrong to anyone who started with the the first books.)
+This page combines all the rules from all the books, except parts of Reporting Style. It is *not* intended as an introduction to Orthic. Teaching is best for that, even though it's awkward. It says, "Read this section of this the Manual, and This section of the Supplement, and here are a few more changes," (I don't recommend Clarey's Revised, even though it was intended as a stand-alone book. There are too many changes from the other books.)
 
-Hopefully it creates more clarity than confusion.
+Hopefully this page creates more clarity than confusion.
 
 ### Study Lists -- Not Started
 

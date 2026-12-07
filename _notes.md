@@ -2,6 +2,8 @@
 
 ## To Do Or Consider
 
+- put a typed page in cat .pdf with copyright, levels, etc.
+
 - check all files have license statement and links to orig files, not just link to a page that has them.
 
 - change full page image structure -- keep orig in folder named orig, and put cropped full page in -bits.
