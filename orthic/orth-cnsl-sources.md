@@ -4,15 +4,16 @@ title: OC-Sources
 rev: 2026-12-07 wip, formal change long not yet started.
 ---
 
-in progress
-
 # Orthic Consolidated Sources
 
 Orthic is also known as Callendar's Orthographic Cursive, and The Cambridge System.
 
-As described in [Introduction to Orthic Consolidated](orth-consl-intro.md), the rules for Orthic are spread over three authorized books, a book written a few years later on another continent, and a few modern sites. Each one makes a few changes to the system. Books 2 and 3 often refer to an earlier book for details.
+As described in [Introduction to Orthic Consolidated](orth-cnsl-intro.md), the rules for Orthic are spread over three authorized books, a book written a few years later on another continent, and a few modern sites. Most make a few changes to the system. Books 2 and 3 often refer to an earlier book for details. It gets confusing.
 
-Image file names are of the format concept-book-page.ftype, where page is the page of the original scanned document.
+## Table of Contents
+{: .no_toc}
+
+*toc {:toc}
 
 ## Original Documents
 
@@ -38,7 +39,8 @@ Supplement to the Manual of Orthic Shorthand (Orthographic Cursive)\
 Hugh L Callendar, 1892.\
 [Typed at orthic.shorthand.fun](https://orthic.shorthand.fun/supplement)\
 [Scanned at orthic.shorthand.fun](https://orthic.shorthand.fun/assets/supplement/Orthic%20Supplement%201892%20Callendar.pdf)\
-[Scanned at archive.org][https://archive.org/details/supplement-to-the-manual-of-orthic-shorthand-orthographic-cursive-by-hugh-l.-callendar]\
+[Scanned at archive.org](https://archive.org/details/supplement-to-the-manual-of-orthic-shorthand-orthographic-cursive-by-hugh-l.-callendar)\
+
 The Supplement has aged into Public Domain.\
 Rendered into Markdown and annotated by Jeremy W Sherman.\
 Jeremy's work is licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/).
@@ -52,7 +54,7 @@ W Stevens, 1896\
 [Teaching 1&2 in same file, Scanned at google books](https://www.google.ca/books/edition/The_teaching_of_orthic_shorthand/lGJlvMiWQfUC)\
 [Teaching 1, Scanned at orthic.shorthand.fun](https://orthic.shorthand.fun/orthic/teaching/pt1/Teaching%20of%20Orthic%20Pt%201%201896%20Stevens.pdf)\
 [Teaching 2, Scanned at orthic.shorthand.fun](https://orthic.shorthand.fun/orthic/teaching/pt2/Teaching%20of%20Orthic%20Pt%202%201896%20Stevens.pdf)\
-Teaching Part One is Fully Written, Ordinary and Abbreviated. Part Two is Reporting.  It has many examples of what happens if you don't follow the rules.\
+Teaching Part One is Fully Written, Ordinary and Abbreviated. Part Two is Reporting. It has many examples of what happens if you don't follow the rules.\
 <!-- cspell:disable-next-line -->Rendered into Markdown and annotated by Jacob Moena.\
 Teaching has aged into Public Domain.
 {: .teach1}
@@ -71,32 +73,43 @@ Stephens refers to this at the end of Teaching 1, but there are no issues online
 
 ## Modern Resources
 
+**Orthic Shorthand Website**\
+[orthic.shorthand.fun]()\
+Manual, Supplement and Teaching, all typed nicely; reading material both old and new; and links to other useful material. Created and maintained by Jeremy W. Sherman.
+
 **Dictionary**\
 [orthic.shorthand.fun](https://orthic.shorthand.fun/dictionary)\
-Clipped, assembled and programmed by Jeremy W. Sherman\
-Includes a notation that will encode Orthic text into ASCII. Contains all the example words from the Manual and the Supplement, and several examples from writing specimens in the Manual. 
+Clipped, assembled, programmed and maintained by Jeremy W. Sherman.\
+Includes a notation system to encode Orthic text into ASCII. Contains all the example words from the Manual and the Supplement, and several examples from writing specimens in the Manual.
 
+**Shorthand Reddit**\
+[www.reddit.com/r/shorthand/]()\
+A wide variety of shorthands are discussed here.
 
+**Orthic Reddit**\
+[www.reddit.com/r/orthic/]()\
+What you'd expect from the title.
 
-*If not stated, the rule comes from The Manual.* I have been careful to show where each rule is introduced, but less careful to show who said what. Note that, since it's difficult not to pick up the original accent, you cannot rely on that to separate my words from any other author's. (Cricket)
+**Discord, International Shorthand Society**\
+[discord.com/channels/1096011233892761720/1098789473640255528]()
 
-### Discrepancies
+## File Naming Conventions
 
-Often a writer will explain a rule, then break it on the next page. I think that happens for a few reasons:
-- They first learned Pitman, so spelling phonetically is automatic, even when they try to write orthographically (aka using standard English spelling).
+Image file names are mostly in the format `concept-book-page.file-type`.
 
-- They are so used to writing advanced levels that they forget the less obvious differences between that and FW.
+`cat-t105.jpg` : The word "cat", Teaching 1, page 5.
 
-- It's often difficult to explain a rule, so they over-simplify without realizing it (then intend to follow the rule as written but forget).
+`t102-ws` : Teaching 1, page 2, "ws". (Same information as before, but different order.)
 
-- They are used to writing for experienced readers who can fill in the blanks easily, and don't need perfect penmanship.
+`1abbrev-s03.jpg` : Multiple abbreviations from Supplement, page 3. Where several rules are combined in one image, the file name starts with a numeral.
 
-Don't worry about it. The only true test of shorthand quality is whether the intended reader can read it at the intended time, for the intended purpose. (I strongly suggest you define those each time you pick up the pen.)
+`m006.jpg` : Manual, page 6, the entire page.
 
+`006.jpg` : Page 6, the entire page, from book specified by other parts of the link.
 
+Book is one of:
 
-
-
-
-
-include link to discord iss and reddit orthic, reddit shorthand
+- m : Manual by Callendar
+- s : Supplement by Callendar
+- t1, t1 : Teaching 1 and 2 by Stephens
+- r : Revised..., by Clarey

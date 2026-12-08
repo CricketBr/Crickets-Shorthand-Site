@@ -21,6 +21,6 @@ Carry On -- begins with FW, and adds a few new rules on each page. In theory, ru
 
 ## Older Reading Material
 
-[Words from Examples](orth-consl-words-examples.md)
+[Words from Examples](orth-cnsl-words-examples.md)
 
 orthic.shorthand.fun/reading
